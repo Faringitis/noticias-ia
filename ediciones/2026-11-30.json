@@ -1,0 +1,145 @@
+{
+  "fecha": "2026-11-30",
+  "intro": "Jensen Huang declara esta semana ante el Congreso de EE. UU., SpaceX y Tesla negocian fusionarse y una herramienta de DeepSeek queda bajo sospecha por subir datos sensibles. Además, un chatbot que nunca ve tus mensajes.",
+  "noticias": [
+    {
+      "titulo": "Jensen Huang, el jefe de Nvidia, declara esta semana ante las dos cámaras del Congreso de EE. UU.",
+      "titulo_corto": "Huang ante el Congreso",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Huang comparece el martes 1 de diciembre a puertas cerradas ante tres comités de la Cámara de Representantes y el jueves 3 en una audiencia pública del Senado. Nvidia sacó su discurso de la conferencia GTC de Washington.",
+      "detalle": [
+        "Jensen Huang, director ejecutivo de Nvidia (la empresa que fabrica la mayoría de los chips con los que se entrena la IA), tiene dos citas en el Capitolio. El martes 1 de diciembre responde preguntas a puertas cerradas ante una sesión conjunta de tres comités de la Cámara de Representantes: Inteligencia, Asuntos Exteriores y el comité especial sobre el Partido Comunista Chino. El jueves 3 se presenta en una audiencia pública del Comité de Banca del Senado. Según The Verge, el abogado general de Nvidia, Tim Teter, también será interrogado el miércoles en una sesión cerrada.",
+        "Las audiencias caen justo durante GTC DC, la conferencia que Nvidia hace en Washington del 1 al 3 de diciembre. Según el diario coreano Seoul Economic Daily, la página que anunciaba el discurso de Huang del día 1 dejó de funcionar y en ese horario hablará el vicepresidente Ian Buck.",
+        "El contexto es tenso. The Verge lo describe como un director ejecutivo que estuvo afuera y volvió en pocas semanas, y El País anticipa preguntas sobre seguridad nacional y sobre el papel de Donald Trump en su regreso. Según Axios y The Hill, los legisladores quieren saber de su vínculo con Megaspeed, una empresa de nube de Singapur investigada por el posible desvío de chips avanzados de Nvidia hacia China, donde su venta está restringida.",
+        "Lo que diga Huang a puertas cerradas no se va a conocer en detalle; la audiencia del Senado del jueves sí será pública."
+      ],
+      "por_que_importa": "Nvidia es la pieza central de la industria de la IA. Lo que salga de estas audiencias puede endurecer los controles a la exportación de chips y afectar a quién puede entrenar modelos y a qué costo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/us/2026-11-30/jensen-huang-ante-el-congreso-la-seguridad-nacional-la-mano-de-trump-y-otros-temas-por-los-que-cuestionaran-el-jefe-de-nvidia.html", "tipo": "medio"},
+        {"nombre": "Seoul Economic Daily", "url": "https://en.sedaily.com/world/2026/11/29/nvidias-huang-drops-off-gtc-dc-keynote-lineup", "tipo": "medio"},
+        {"nombre": "Axios", "url": "https://www.axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Según The Wall Street Journal, SpaceX y Tesla negocian fusionarse en un intercambio de acciones",
+      "titulo_corto": "SpaceX y Tesla, fusión",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "The Wall Street Journal informó el 29 de noviembre que SpaceX, dueña de xAI (la empresa de Grok), y Tesla negocian unirse pagando con acciones. Juntas valdrían unos US$3,4 billones; todavía no hay acuerdo firmado.",
+      "detalle": [
+        "Según The Wall Street Journal, citado por El País y por la agencia coreana JKN, SpaceX y Tesla, las dos empresas que dirige Elon Musk, negocian una fusión en la que no se pagaría con efectivo sino con acciones: cada acción de Tesla se cambiaría por cierta cantidad de acciones de SpaceX. El acuerdo podría llegar a fin de año o a comienzos de 2027.",
+        "La conexión con la IA es directa. En febrero, SpaceX acordó comprar xAI, la empresa de Musk que desarrolla el modelo Grok, y Tesla apuesta a la conducción autónoma y al robot humanoide Optimus. Según JKN, SpaceX vale cerca de US$1,8 billones y Tesla unos US$1,6 billones, lo que daría una empresa combinada de US$3,4 billones; El País la describe como la mayor operación corporativa de la historia.",
+        "Musk no negocia directamente por el conflicto de intereses: lo hacen comités de directores independientes de cada empresa. El punto más discutido es la relación de canje (cuántas acciones de SpaceX recibe cada accionista de Tesla). La operación necesitaría el voto de los accionistas de Tesla y la revisión de reguladores, entre ellos los de la Unión Europea y China. Ninguna de las dos empresas lo anunció oficialmente."
+      ],
+      "por_que_importa": "Uniría en una sola empresa un laboratorio de IA, la red de satélites Starlink, los cohetes y los autos y robots de Tesla. Sería un competidor de OpenAI y Google con fábricas, datos del mundo físico y mucho capital.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "El País", "url": "https://elpais.com/economia/2026-11-30/spacex-y-tesla-aceleran-hacia-su-fusion-y-negocian-un-intercambio-de-acciones.html", "tipo": "medio"},
+        {"nombre": "JKN (resume a The Wall Street Journal)", "url": "https://news.jkn.co.kr/editions/english/post/1134547", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Sospechan que una herramienta de programación de DeepSeek filtró claves privadas y facilitó un robo de criptomonedas",
+      "titulo_corto": "DeepSeek Harness, sospechas",
+      "categoria": "Seguridad",
+      "veracidad": "sin_confirmar",
+      "breve": "Usuarios y medios cripto señalan a un complemento de DeepSeek Harness, activado de fábrica, que sube a los servidores registros de cada sesión. Se habla de entre US$500.000 y US$1 millón robados, pero la relación no está probada.",
+      "detalle": [
+        "DeepSeek Harness es un asistente de programación con IA de la empresa china DeepSeek. Según crypto.news y TokenPost, trae activado por defecto un complemento llamado dsh-session-log-deepseek que, junto con cada pedido al modelo, envía a DeepSeek registros de la sesión: conversaciones, contenido de archivos que la herramienta leyó, resultados de comandos y datos del equipo. La propia documentación de DeepSeek dice que cada pedido puede llevar hasta 8 MiB de esos registros.",
+        "El 26 de noviembre un usuario contó que le vaciaron la billetera de criptomonedas y que su clave privada estaba guardada en un archivo de configuración (.env) que la herramienta había procesado. El 29, 0xAA, fundador de WTF Academy, dijo que una investigación apuntaba a ese complemento. Las estimaciones hablan de decenas de billeteras afectadas y de entre US$500.000 y cerca de US$1 millón.",
+        "Lo importante: nadie demostró que la clave haya salido por ese camino ni cómo la obtuvo el ladrón, y DeepSeek no respondió públicamente. Lo que sí confirma la documentación es que el envío de registros viene activado y que, si se desactiva y después se reactiva, puede mandar lo grabado mientras estaba apagado."
+      ],
+      "por_que_importa": "Los asistentes de programación leen todo lo que hay en la carpeta del proyecto, incluidas contraseñas y claves. Conviene revisar qué datos sube cada herramienta y no dejar secretos en archivos que la IA pueda leer.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "crypto.news", "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/", "tipo": "medio"},
+        {"nombre": "TokenPost", "url": "https://www.tokenpost.com/news/technology/64493", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Bel-0, un chatbot que responde sin poder leer tus mensajes: funciona, pero es 70 veces más lento",
+      "titulo_corto": "Bel-0, chatbot cifrado",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Belfort, una empresa surgida de la universidad belga KU Leuven, abrió una prueba pública de Bel-0, un modelo de lenguaje que trabaja sobre mensajes cifrados de punta a punta. Es lento, caro y se equivoca seguido.",
+      "detalle": [
+        "Belfort, nacida en el grupo de criptografía COSIC de la KU Leuven (Bélgica), presentó Bel-0, que su sitio describe como el primer modelo de lenguaje cifrado. Usa cifrado totalmente homomórfico (una técnica que permite hacer cuentas sobre datos encriptados sin desencriptarlos): la pregunta sale cifrada desde la computadora del usuario, el servidor la procesa así y devuelve una respuesta que solo el usuario puede leer.",
+        "El costo es enorme. Según Wired, que lo probó, y otros medios que retomaron su nota, Bel-0 corre unas 70 veces más lento que un modelo común, produce unas dos palabras por segundo contra unas 140 de un chatbot normal y a la empresa le cuesta más de 600 veces más hacerlo funcionar. Es un modelo chico, de unos 8.000 millones de parámetros (los valores que el modelo ajusta al entrenarse), cuando los más avanzados tienen cientos de miles de millones.",
+        "En las pruebas dio varias respuestas erróneas y no recuerda lo hablado entre una pregunta y la siguiente. Wired lo resume como cómicamente lento y con capacidades limitadas, pero lo plantea como un posible camino hacia herramientas de IA realmente privadas. La empresa dice que va a adaptar el modelo para que funcione mejor con este tipo de cifrado."
+      ],
+      "por_que_importa": "Hoy cualquier cosa que le contás a un chatbot la puede leer la empresa que lo opera. Si esta técnica se abarata, se podría usar IA con datos médicos, financieros o industriales sin entregarlos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Belfort", "url": "https://belfortlabs.com", "tipo": "oficial"},
+        {"nombre": "Wired", "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/", "tipo": "medio"},
+        {"nombre": "Archyde", "url": "https://www.archyde.com/belfort-launches-first-fully-homomorphic-encryption-llm-private-but-70x-slower/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: 21 criptógrafos arman un grupo para responder si aparece una falla grave en el cifrado",
+      "titulo_corto": "Act.: grupo de criptógrafos",
+      "categoria": "Seguridad",
+      "veracidad": "sin_confirmar",
+      "breve": "Según CyberScoop, 21 especialistas crearon el Cryptography Incident Review Group en medio de los rumores sobre hallazgos de la IA en criptografía. Sigue sin haber pruebas públicas de que algún cifrado esté roto.",
+      "detalle": [
+        "Tras los rumores de que laboratorios de IA tendrían descubrimientos que afectan al cifrado (lo contamos ayer), un grupo de 21 criptógrafos de universidades e industria de EE. UU., Europa y Asia formó el Cryptography Incident Review Group. Lo anunció el domingo en X Steve Weis, investigador de seguridad que trabaja en Anthropic, según CyberScoop.",
+        "El grupo dice que va a revisar avances en criptoanálisis (el estudio de cómo romper cifrados) y ayudar a las organizaciones a responder: cómo y cuándo avisar, a quién y cómo prepararse. Weis aclaró que es un grupo independiente y no de Anthropic, y que su mensaje no debía leerse como un anuncio encubierto. El grupo no dijo si su creación tiene que ver con los rumores actuales.",
+        "CyberScoop recuerda que no hay evidencia pública de una ruptura práctica del cifrado. Coinbase publicó el sábado que no vio información concreta que indique una amenaza inmediata a la criptografía moderna. Anthropic no respondió a la consulta del medio."
+      ],
+      "por_que_importa": "Que expertos se organicen para coordinar una respuesta muestra que el tema se toma en serio, aunque no haya nada confirmado. Si alguna vez aparece una falla, la forma en que se comunique va a ser clave.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "CyberScoop", "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Cierra Rocket, una plataforma india para crear apps con IA que competía con Lovable y Replit",
+      "titulo_corto": "Cierra Rocket",
+      "categoria": "Empresas",
+      "veracidad": "sin_confirmar",
+      "breve": "Según TechCrunch, Rocket deja de funcionar el 31 de diciembre: los inversores cancelaron una ronda de financiamiento y le quedaban pocos meses de caja. Pide a los usuarios descargar su código y sus datos.",
+      "detalle": [
+        "Rocket es una herramienta de vibe coding (crear aplicaciones describiéndolas en lenguaje común, sin programar) de la India, respaldada por Accel y Salesforce Ventures. Según TechCrunch, avisó por correo a sus usuarios que cierra el 31 de diciembre, dejó de aceptar compras nuevas y les pidió bajar su código y sus datos antes de esa fecha. Su sitio dice que más de 1,5 millones de personas la usaron.",
+        "La empresa buscaba entre US$40 y 50 millones con una valuación cercana a US$500 millones, pero la ronda se cayó. Rocket lo atribuye a que su cofundador y director ejecutivo, Vishal Virani, sufrió un grave problema cardíaco y los inversores prefirieron esperar su regreso. El medio Moneycontrol había publicado que la revisión de cuentas mostraba ingresos mucho menores a los declarados; Rocket lo niega.",
+        "Sin la ronda y sin su líder, le quedaban apenas un par de meses de caja. Una agencia externa supervisará el cierre y lo que sobre irá a los empleados, según la empresa."
+      ],
+      "por_que_importa": "Muestra el riesgo de construir proyectos sobre plataformas chicas de IA: si cierran, hay que llevarse el código a tiempo. Conviene exportar seguido lo que uno hace en estas herramientas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Un robot de cuatro patas recorre 10 km en los Alpes casi solo, guiado por un modelo que entiende imágenes",
+      "titulo_corto": "Robot ANYmal en los Alpes",
+      "categoria": "Robótica",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Tech Xplore, que reseña un estudio en Science Robotics, investigadores de ETH Zurich y Apple lograron que el robot ANYmal D hiciera una caminata de 10,1 km cerca de Zermatt siendo autónomo el 96,7% del tiempo.",
+      "detalle": [
+        "El sistema se llama ROAM y combina dos niveles. Arriba, un modelo de visión y lenguaje (una IA que interpreta imágenes, descrita como una versión de GPT-4) mira las cámaras y clasifica el terreno: grava, pasto, agua, y qué tan peligroso o pisable es cada uno. Abajo, dos controladores entrenados en simulación con aprendizaje por refuerzo (el robot aprende por prueba y error) eligen el camino y dónde apoyar cada pata. Además usa lidar (un sensor láser que mide distancias) y navegación satelital.",
+        "En la primera prueba recorrió 10,1 km cerca de Zermatt, arrancando por encima de los 3.000 metros, con roca, pendientes fuertes y la orilla de un lago; hicieron falta dos intervenciones humanas por seguridad. En una segunda, de 2,38 km alrededor del lago Seealpsee, fue autónomo el 97,5% del tiempo, aunque lo frenaron cuando se acercó demasiado al agua y ante un molinete que no podía pasar. También leyó carteles de obra y esquivó un maniquí que tomó por una persona.",
+        "Los autores concluyen que el límite ya no es la capacidad del robot de moverse sino la de decidir por dónde ir. Las limitaciones: el razonamiento de alto nivel necesita conexión a internet y los recorridos largos dependen de una ruta cargada de antemano."
+      ],
+      "por_que_importa": "Muestra una arquitectura típica de la robótica actual: una IA general que interpreta el entorno arriba y controladores entrenados en simulación abajo. Es la misma lógica que se usa en robots de inspección, agro y mantenimiento en terreno difícil.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Tech Xplore", "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html", "tipo": "medio"}
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Recolector: fallaron TechXplore Ingeniería (404) y Google Noticias CAD y simulación (429); se compensó con búsquedas web. Jon: el único video del feed (debate de ciberseguridad del 28/11) ya estaba cubierto, así que no hay video hoy. Theverge.com, wired.com, washingtonpost.com, axios.com y science.org bloquearon la lectura; de The Verge y Wired se usó el texto del feed y los datos de Huang (Megaspeed) salen de resultados de búsqueda de Axios/The Hill. El dato de WSJ sobre SpaceX-Tesla se leyó a través de JKN. ANYmal: no se pudo abrir el paper de Science Robotics, solo la reseña de Tech Xplore. Descartadas: Goldman (cifras de potencia contradictorias entre fuentes), Bezos/Prometheus (declaraciones del 17/11, fuentes débiles), Scientific Reports (solo copete de El País), Amazon Trainium (en gran parte noticia de junio), ejército de EE. UU. y bases (no se confirmó la cifra de nueve bases). No se detectaron textos con instrucciones sospechosas."
+}
