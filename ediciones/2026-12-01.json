@@ -1,0 +1,228 @@
+{
+  "fecha": "2026-12-01",
+  "intro": "Anthropic frena seis semanas el entrenamiento de su próximo modelo y propone leyes para ponerle ritmo a la IA, se conocen por fin sus hallazgos sobre cifrado y Canadá y Reino Unido denuncian ataques informáticos hechos con ayuda de IA.",
+  "noticias": [
+    {
+      "titulo": "Anthropic atrasa seis semanas el entrenamiento de su próximo modelo y propone leyes para frenar la carrera de la IA",
+      "titulo_corto": "Anthropic frena y pide leyes",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Dario Amodei, jefe de Anthropic, pasó de noviembre a enero el entrenamiento de su próximo modelo para reforzar la seguridad, y propuso leyes con un tiempo de espera obligatorio antes de usar una IA para mejorar a la siguiente.",
+      "detalle": [
+        "El lunes 30 de noviembre, Amodei publicó un texto largo en el que explica que el preentrenamiento (la primera y más costosa etapa de entrenamiento) del próximo modelo de Anthropic se corre al menos seis semanas, de noviembre a enero. Dice que no hubo ningún incidente puntual: quieren arreglar fallas de seguridad internas, reemplazar código de terceros y armar centros de cómputo muy restringidos para que sea más difícil robar el modelo. Más de 100 empleados técnicos pasan a trabajar en alineación (que la IA haga lo que se pretende) y seguridad. Si en enero no cumplen las metas, el lanzamiento se atrasará más.",
+        "Además, Anthropic se impone un \"límite de velocidad\" experimental: después de entrenar un modelo nuevo, esperará 14 días antes de usarlo para investigar cómo mejorar los siguientes. Amodei pide que una ley fije una espera de 60 a 90 días, junto con evaluaciones de riesgo obligatorias, pruebas del gobierno o de terceros y la posibilidad de bloquear modelos que superen ciertos umbrales sin las protecciones adecuadas.",
+        "Horas después, Sam Altman y Greg Brockman, de OpenAI, propusieron límites cambiantes a cuán inteligente puede ser una superinteligencia respecto de las personas, pero sin decir quién los haría cumplir. Críticos citados por TechCrunch dicen que los plazos son cortos y que el lobby de Anthropic contradice su discurso; Ars Technica remarca que proteger los modelos también le da ventaja frente a los competidores chinos."
+      ],
+      "por_que_importa": "Es la primera vez que un laboratorio líder frena su propio calendario y pone números concretos a una ley para pausar la automejora de la IA. Si otros lo siguen, los modelos nuevos podrían llegar más espaciados.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Ars Technica", "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/", "tipo": "medio"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/", "tipo": "medio"},
+        {"nombre": "TechCrunch (OpenAI)", "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: Anthropic publica su hallazgo sobre cifrado y no rompe nada de lo que se usa hoy",
+      "titulo_corto": "Anthropic y el cifrado",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "Después de una semana de rumores, Anthropic publicó cuatro trabajos hechos por un modelo interno de Claude. El principal describe un ataque teórico, con computadoras cuánticas, contra la base matemática de dos estándares nuevos; hoy no es aplicable.",
+      "detalle": [
+        "El 30 de noviembre, Anthropic publicó cuatro trabajos matemáticos sobre retículas (estructuras de puntos ordenados en muchas dimensiones), la base de los cifrados \"poscuánticos\" pensados para resistir a las futuras computadoras cuánticas. Los resultados los descubrió un modelo interno de Claude, y otros modelos de IA escribieron las demostraciones en Lean 4 (un programa que verifica pruebas matemáticas): 132 enunciados principales que cualquiera puede revisar.",
+        "El trabajo principal presenta un algoritmo cuántico que, en teoría, resuelve más rápido ciertos problemas en los que se apoyan ML-KEM y ML-DSA, dos estándares del NIST de EE. UU. Pero el grupo independiente de 21 criptógrafos CIRG concluyó que, aplicado a esos estándares tal como existen, el ataque cuesta muchísimo más que los mejores ataques ya conocidos, que de por sí son impracticables. No afecta al cifrado actual como RSA, ni a bancos ni a criptomonedas.",
+        "Lo que cambia es la confianza a largo plazo: Anthropic dice que baja su confianza en las retículas \"estructuradas\" y que sus otros tres trabajos refuerzan las \"no estructuradas\". Tanto la empresa como el CIRG recomiendan seguir con la migración a cifrados poscuánticos, combinar métodos distintos y diseñar sistemas que permitan cambiarlos rápido."
+      ],
+      "por_que_importa": "Muestra que la IA ya produce matemática nueva en un tema crítico para la seguridad de internet. No hay peligro inmediato, pero obliga a revisar los planes de cifrado para las próximas décadas.",
+      "jon_opina": "Según Jon, viendo lo que la IA está logrando en matemáticas, el rumor era verosímil; aclaró que al grabar el video todavía no se había publicado nada.",
+      "jon_segundo": 25,
+      "fuentes": [
+        {"nombre": "Anthropic (repositorio de los trabajos)", "url": "https://github.com/anthropics/formal-math/tree/main/lattices", "tipo": "oficial"},
+        {"nombre": "Cryptography Incident Review Group", "url": "https://cirg.org/statements/1/", "tipo": "especialista"},
+        {"nombre": "Wired", "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/", "tipo": "medio"},
+        {"nombre": "The Hacker News", "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html", "tipo": "medio"},
+        {"nombre": "Xataka", "url": "https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Canadá y Reino Unido denuncian ataques informáticos al Estado hechos con ayuda de IA; también cayó el College Board",
+      "titulo_corto": "Ciberataques con IA",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "Canadá detectó intrusos que usan herramientas de IA en sus redes y avisó que podría bajar sitios públicos. El primer ministro británico dijo que la IA facilitó el ataque a su ministerio de pensiones, y el College Board reportó una filtración similar.",
+      "detalle": [
+        "El lunes 30 de noviembre, el gobierno de Canadá informó que en las últimas semanas detectó actividad no autorizada en sus redes que parece hecha con herramientas de IA, y que algunos sitios y servicios públicos podrían quedar fuera de línea por precaución mientras instala parches. La canciller Anita Anand dijo que el 25 de noviembre se descubrió una intrusión en el sistema de permisos de exportación, que estuvo apagado hasta el sábado. No se sabe quién fue ni si se robaron datos.",
+        "El mismo día, el primer ministro británico Andy Burnham afirmó que herramientas de IA permitieron el ataque que la semana pasada sacó de servicio partes del ministerio de Trabajo y Pensiones, y advirtió que las capacidades de la IA podrían superar la capacidad humana de controlarlas. Prometió llevar el tema a la agenda del G20, que Reino Unido presidirá el año próximo.",
+        "En EE. UU., el College Board (que organiza el examen SAT) contó que un atacante, posiblemente con \"herramientas sofisticadas de IA\", accedió a nombres y correos de estudiantes. Según la entidad, tiene las marcas de ARTEX, una plataforma abierta de ataque automatizado; no hay evidencia de acceso a las notas. Suspendió la creación de cuentas y su formulario de ayuda financiera."
+      ],
+      "por_que_importa": "La IA abarata y acelera los ataques informáticos, y ya golpea a gobiernos y servicios que usa cualquiera. Conviene activar la verificación en dos pasos y desconfiar de pedidos de cambio de contraseña inesperados.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "NPR (AP)", "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Amazon lanza sus propios Docs, Sheets y Slides con agentes de IA que editan junto a las personas",
+      "titulo_corto": "Oficina con IA de Amazon",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "AWS presentó Quick Docs, Quick Sheets y Quick Slides, una alternativa a Microsoft 365 y Google Workspace donde agentes de IA comentan y modifican los archivos. Docs entra en prueba en diciembre y el resto en enero.",
+      "detalle": [
+        "El lunes 30 de noviembre, Amazon Web Services sumó tres apps a su espacio de trabajo AWS Quick: documentos, planillas y presentaciones pensadas para que empleados y agentes de IA (programas que hacen tareas por su cuenta) trabajen sobre el mismo archivo en la nube.",
+        "Los agentes pueden actualizar datos, dejar comentarios, responder observaciones y hacer cambios con control de versiones. Tienen su propio cursor, así que se ve dónde están trabajando. Cada persona puede sumar su contexto (proyectos, charlas, decisiones previas): por ejemplo, pedir que se reescriba un párrafo de una presentación usando un mail de un cliente de la semana anterior. El sistema también puede sugerir cambios cuando aparece información nueva, como un comentario de un compañero.",
+        "Quick Docs entra en vista previa en diciembre; Quick Sheets y Quick Slides, en enero de 2027. AWS Quick arranca en US$ 20 por usuario por mes. No es el primer intento de Amazon: su servicio anterior, WorkDocs, nunca despegó."
+      ],
+      "por_que_importa": "Las herramientas de oficina se están rediseñando para que la IA sea un compañero más dentro del archivo. Más competencia puede bajar precios y acelerar funciones nuevas en Word, Excel o Google.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides", "tipo": "medio"},
+        {"nombre": "Ars Technica", "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Cursor pasa a llamarse Grok Build y une fuerzas con las herramientas de programación de SpaceX",
+      "titulo_corto": "Cursor ahora es Grok Build",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "Cursor, uno de los editores de código con IA más usados, ahora se llama Grok Build. SpaceX lo compró en agosto y unificó la marca con sus propias herramientas; estrena una ventana de agentes reescrita, tres veces más ágil.",
+      "detalle": [
+        "El 30 de noviembre, SpaceX anunció que sus productos de programación con IA y los de Cursor quedan bajo un solo nombre: Grok Build. La app de escritorio de Cursor pasa a ser la app de Grok Build, y la versión de terminal de Grok Build ahora usa el sistema de agentes de Cursor. Según el anuncio, el editor, las sesiones y los modelos de otras empresas siguen funcionando igual.",
+        "La novedad principal es la \"Agents Window\", la pantalla para manejar agentes que programan solos. Fue reescrita desde cero, ya no depende del código de VS Code y, según la empresa, carga más rápido, usa menos memoria y responde tres veces mejor. Está pensada para coordinar decenas o cientos de agentes a la vez y está en beta abierta.",
+        "También suma trabajo en equipo en un espacio compartido, publicación de lo que se programa como app con un link, y agentes capaces de manejar programas de escritorio. En la terminal se pueden usar modelos de Anthropic, Google y modelos abiertos. Todo esto lo dice la propia empresa; todavía no hay pruebas independientes."
+      ],
+      "por_que_importa": "Cursor es una de las herramientas preferidas para programar con IA, y ahora queda dentro del grupo de Elon Musk. Muestra la concentración del sector y la carrera por los agentes que programan solos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Grok (anuncio oficial)", "url": "https://grok.com/news/cursor-is-now-grok-build", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "Apple firma acuerdos con más de 20 medios para que Siri responda con noticias actualizadas",
+      "titulo_corto": "Siri con noticias",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Apple anunció acuerdos con medios como AP, BBC, CNN y The Washington Post para que Siri AI use sus notas al responder, con links a la fuente. No se conocen los montos.",
+      "detalle": [
+        "El lunes 30 de noviembre, Apple anunció una serie de acuerdos comerciales con medios periodísticos para que Siri AI, su asistente renovado con IA, pueda responder con información actual y reciente sacada de esas notas. No se dieron a conocer los términos económicos.",
+        "La lista inicial incluye a Associated Press, The Atlantic, ABC de Australia, Axios, BBC, CNN, Condé Nast, The Guardian, Hearst, Los Angeles Times, The Washington Post, USA Today y varios diarios locales de EE. UU., entre otros. Cuando Siri use esa información, mostrará links a las fuentes.",
+        "Apple llega tarde a un camino que ya recorrieron OpenAI, Meta, Anthropic, Microsoft, Amazon y Perplexity, mientras otras empresas de IA enfrentan juicios de medios por usar sus textos sin permiso. Elige pagar en vez de pelear."
+      ],
+      "por_que_importa": "Que los asistentes paguen por el periodismo y citen la fuente puede mejorar la calidad de las respuestas sobre temas de actualidad y darle un ingreso a los medios.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Google da marcha atrás: se podrá guardar el historial de búsqueda sin que entrene su IA",
+      "titulo_corto": "Google y tus búsquedas",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "Google suma un ajuste para seguir guardando el historial de Búsqueda, Maps y Shopping pero impedir que esa actividad futura se use para entrenar su IA generativa. Antes había que apagar el historial entero.",
+      "detalle": [
+        "El 30 de noviembre, Google anunció un control nuevo en el \"Historial de servicios de Búsqueda\": se puede dejar el historial activado y, a la vez, pedir que la actividad futura en Búsqueda, Maps y Shopping no se use para entrenar modelos de IA generativa. El ajuste llegará a todo el mundo en los próximos meses.",
+        "Hasta ahora era todo o nada: para que Google no usara esos datos en su IA había que apagar el historial completo y perder sus ventajas. Google no explicó por qué cambió, pero la política había sido criticada por grupos como la Electronic Frontier Foundation, y en agosto un estudio de abogados de EE. UU. había abierto una investigación sobre esas prácticas.",
+        "El cambio vale para la actividad de ahora en adelante: el anuncio no dice nada sobre los datos que ya se usaron."
+      ],
+      "por_que_importa": "Da más control sobre qué datos personales alimentan a la IA. Cuando llegue a tu cuenta, vale la pena revisar ese ajuste en la configuración de Google.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Google", "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: Nvidia crea cargos de control y exigirá rastrear sus chips antes de que Huang declare en el Congreso",
+      "titulo_corto": "Nvidia endurece controles",
+      "categoria": "Hardware",
+      "veracidad": "confirmada",
+      "breve": "Nvidia suma un jefe de cumplimiento, un jefe de seguridad y un área de seguridad nacional, y obligará a sus clientes de nube fuera de EE. UU. a usar un software que permite verificar dónde están sus chips.",
+      "detalle": [
+        "El 30 de noviembre, Nvidia anunció más controles para que sus chips de IA más avanzados no lleguen a países prohibidos. Crea tres puestos nuevos: director de cumplimiento normativo, director de seguridad y vicepresidente de inteligencia global y seguridad nacional.",
+        "Además, todos sus clientes de nube (\"neoclouds\") fuera de EE. UU. deberán usar Fleet Intelligence, un programa de código abierto que monitorea las placas ya instaladas y puede dar datos para verificar su ubicación. No le envía la información a Nvidia: la idea es que sea más fácil de revisar para los reguladores, como la oficina de EE. UU. que controla las exportaciones.",
+        "El anuncio llega días después de la vuelta de Jensen Huang como CEO y antes de sus declaraciones en el Congreso: este martes ante comités de la Cámara de Representantes enfocados en China y el jueves en audiencia pública ante el comité bancario del Senado."
+      ],
+      "por_que_importa": "Nvidia fabrica la mayoría de los chips que entrenan a la IA. Que tenga que rastrearlos muestra cómo los chips se volvieron un tema de seguridad nacional, igual que el petróleo o las armas.",
+      "jon_opina": "Jon cuenta, como rumor, que Trump y JD Vance habrían presionado a la junta de Nvidia para que Huang volviera, después de que el propio Huang pidiera esa intervención.",
+      "jon_segundo": 682,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/economia/2026-12-01/nvidia-amplia-sus-controles-de-seguridad-y-exportaciones-tras-la-polemica-de-su-ceo-por-el-supuesto-espionaje.html", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "China restringe la exportación de robots con patas, articulaciones, manos diestras y su software de IA",
+      "titulo_corto": "China frena robots",
+      "categoria": "Robótica",
+      "veracidad": "confirmada",
+      "breve": "Desde el 29 de diciembre, exportar ciertos robots, sus articulaciones integradas y el software para entrenarlos y simularlos requerirá licencia del gobierno chino. Fabricantes de todo el mundo dependen de esas piezas.",
+      "detalle": [
+        "El 30 de noviembre, el Ministerio de Comercio y la Aduana de China anunciaron controles a la exportación de robots de \"doble uso\" (civil y militar): robots con patas y con ruedas y patas según su peso (por ejemplo, más de 65 kg sin batería), velocidad, salto, capacidad de trepar, comunicación por radio o satélite y operación en frío o calor extremos. Los robots bípedos quedan exentos de la parte de hardware.",
+        "También alcanza a componentes como las articulaciones integradas (motor, reductor y control en una sola pieza) y las manos diestras, y a un abanico de software: sistemas operativos de robots, entornos de simulación, recolección de datos y entrenamiento de modelos de IA, control de brazos y articulaciones, navegación y coordinación entre robots. Desde el 29 de diciembre, cada exportación necesitará licencia.",
+        "El impacto puede ser grande: según un informe citado por Ars Technica, los actuadores para un humanoide costaban unos US$ 22.000 comprados en China en 2025 contra US$ 58.000 fuera de ese país. Empresas como Tesla dependen de esa cadena. La medida llega cuatro meses después de que EE. UU. limitara la importación de robots nuevos fabricados en el exterior."
+      ],
+      "por_que_importa": "China domina la fabricación de actuadores y piezas de robótica. Para un ingeniero mecánico, muestra que diseñar un robot hoy también depende de la geopolítica: el acceso a componentes y a software de simulación puede cambiar de un día para otro.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Ars Technica", "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/", "tipo": "medio"},
+        {"nombre": "The Robot Report", "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/", "tipo": "especialista"}
+      ]
+    },
+    {
+      "titulo": "XPeng empezará a fabricar en serie su humanoide Iron en enero, en una línea automatizada con inspección por IA",
+      "titulo_corto": "XPeng fabrica humanoides",
+      "categoria": "Manufactura",
+      "veracidad": "confirmada",
+      "breve": "La automotriz china XPeng arrancará en enero de 2027 la producción en serie de Iron, un humanoide con 76 grados de libertad. Primero trabajará en sus concesionarias y desde el segundo trimestre se venderá a empresas.",
+      "detalle": [
+        "Anunciado en su AI Day de fines de noviembre, XPeng confirmó que la producción en masa de Iron empieza en enero de 2027. Su CEO, He Xiaopeng, ya había dicho el 16 de noviembre que la fecha sería el 1 de enero. La línea de montaje, inaugurada el 8 de septiembre, tiene más del 80% de sus procesos centrales automatizados; según Robotics & Automation News, incluye más de 600 puntos de control de calidad con IA y apunta a producir un robot cada dos minutos y medio a plena capacidad.",
+        "El robot tiene 76 grados de libertad (movimientos independientes), manos de 21 grados de libertad, más de 1.500 puntos de sensado táctil, visión 3D y tres chips de IA propios. Su arquitectura separa la planificación de tareas, las decisiones en tiempo real y el control directo de los motores.",
+        "Primero hará de asistente en las concesionarias de XPeng durante el primer trimestre de 2027, y desde el segundo trimestre se entregará a clientes empresariales. Todavía no hay precio."
+      ],
+      "por_que_importa": "Muestra cómo una automotriz aplica lo que sabe de fabricar autos en serie a un producto nuevo. Es un caso de estudio de diseño para manufactura, control de calidad automatizado y mecatrónica.",
+      "jon_opina": "Según Jon, los movimientos de Iron son muy naturales y están a la altura de los mejores robots estadounidenses.",
+      "jon_segundo": 1343,
+      "fuentes": [
+        {"nombre": "Robotics & Automation News", "url": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/", "tipo": "especialista"},
+        {"nombre": "KrASIA", "url": "https://kr-asia.com/xpeng-targets-iron-robot-deliveries-in-second-quarter-of-2027", "tipo": "medio"}
+      ]
+    }
+  ],
+  "jon_video": {"id": "e3bEMlEpoLI", "titulo": "NOTICIAS IA: La IA podría haber roto las matemáticas que protegen internet", "resumen_url": "https://www.jonhernandez.education/noticias-ia/criptografia-clave-publica-ia-matematicas/"},
+  "jon_resumen": {
+    "base": "resumen_escrito",
+    "de_que_trata": "El repaso semanal de Jon, grabado antes de que Anthropic publicara nada: el rumor de que un laboratorio de IA habría roto la criptografía, el salto de la IA en matemáticas y cómo OpenAI empezaría a cobrar más por el uso intensivo.",
+    "explicacion": [
+      "Jon arranca con un rumor: según un artículo de la revista Nature, un laboratorio de IA estaría por anunciar que rompió la criptografía de clave pública, la que protege bancos, comercio y privacidad. Se dice que sería Anthropic y que lo habría mostrado en una reunión reservada en el MIT. Un profesor que habría estado ahí explicó, sin dar detalles, que ese cifrado se considera seguro porque ciertos problemas matemáticos se suponen casi imposibles de resolver. Según Jon, sería más un aviso que un peligro inmediato, y al grabar todavía no se había publicado nada.",
+      "Después habla de matemáticas: se viralizó un gráfico de problemas resueltos desde 1880 que crece parejo durante un siglo y se dispara desde 2023. Richard Borcherds, medalla Fields en 1998, dijo que la IA ya lo supera investigando y enseñando. Jon lo toma como señal para todas las profesiones: antes fueron traductores, fotógrafos y programadores; ahora matemáticos, abogados y editores de video. La salida, dice, es encontrar formas nuevas de aportar valor.",
+      "METR, que mide cuántas horas de trabajo autónomo completan los modelos, actualizó su gráfico con datos hasta Astra 6. Su proyección indica que en julio de 2027 llegarían a 200 horas, el tope de sus pruebas, aunque la propia METR la llama una estimación ingenua.",
+      "Sobre Nvidia, Jon repasa versiones todavía no confirmadas: Trump y JD Vance habrían presionado a la junta para que Jensen Huang volviera, a pedido del propio Huang. La acción subió más de 30% con el anuncio, aunque sigue lejos de su máximo de octubre, cerca de US$ 240. También cuenta que EE. UU. autorizó a SpaceX a lanzar un millón de satélites para centros de datos en el espacio, con plazos hasta 2033 y 2038, y que Amazon lo considera absurdo.",
+      "En la parte de negocios, una página de ayuda de OpenAI muestra que desde febrero de 2027 los sitios hechos con ChatGPT se pagarían con créditos: uno con base de datos costaría 25 créditos por mes, así que una cuenta Plus tendría como mucho cinco. El consejo de Jon es aprovechar ahora, cuando la IA está muy subsidiada. OpenAI además corrigió un error en el conteo de uso: ahora se llega al límite de Astra 40% antes y al de Sol 25% antes.",
+      "Cierra con dos casos: el Instituto Nacional de Estadística de España publicó un servidor MCP para que los agentes de IA consulten sus datos directo, algo poco común en un organismo público, y XPeng empezará en enero a fabricar en serie su humanoide Iron, que primero atenderá en sus concesionarias."
+    ],
+    "puntos_clave": [
+      {"texto": "El rumor sobre criptografía rota se planteaba como aviso, no como amenaza inmediata; al grabar no había nada publicado.", "segundo": 25},
+      {"texto": "La cantidad de problemas matemáticos resueltos se dispara desde 2023, y un medalla Fields admite que la IA ya lo supera.", "segundo": 214},
+      {"texto": "METR proyecta que los modelos podrían trabajar solos hasta 200 horas en julio de 2027.", "segundo": 434},
+      {"texto": "La vuelta de Huang a Nvidia habría tenido apoyo de Trump y Vance, según versiones no confirmadas.", "segundo": 682},
+      {"texto": "OpenAI cobraría con créditos los sitios hechos en ChatGPT desde febrero de 2027.", "segundo": 952},
+      {"texto": "Un error de conteo hacía que los usuarios llegaran más tarde al límite; corregido, Astra se agota 40% antes.", "segundo": 1107},
+      {"texto": "El INE español abrió sus datos a los agentes de IA con un servidor MCP.", "segundo": 1223},
+      {"texto": "XPeng empezará a fabricar en serie su humanoide Iron en enero.", "segundo": 1343}
+    ]
+  },
+  "notas_internas": "Video de Jon: el crudo traía resumen_plaud_url en null porque la descripción dice \"Resumen Plaud: resumen plaud: <link>\" (texto duplicado que el script no reconoce); se tomó el link de la propia descripción. WebFetch lo devolvió vacío y se leyó con curl: base resumen_escrito. Se ignoraron los segmentos de Hostinger y Plaud. Falló el feed TechXplore Ingeniería (404). WebFetch no pudo abrir arstechnica.com ni wired.com; se leyeron con curl. La nota del Anthropic oficial en el crudo era un link de Google Noticias sin título: la fuente oficial del hallazgo sobre cifrado es el repositorio de GitHub de Anthropic (se leyó su README) y el comunicado del CIRG. El texto de Amodei y el de OpenAI no se abrieron directo (darioamodei.com no apareció con la fecha); se verificó con Ars Technica y TechCrunch. Burnham y Canadá: la nota de AP en NPR cubre ambos; Reuters y SCMP no se pudieron abrir. Grok Build: solo el anuncio oficial (Mac Observer bloqueó). XPeng: el dato de un robot cada 2,5 minutos y los 600 controles con IA salen solo de Robotics & Automation News; la fecha de enero está confirmada también por KrASIA. Descartadas: química autónoma de Google y Molecule.one (solo TechCrunch), OpenAI con problemas para cerrar US$ 20.000 millones (FT vía Reuters, sin abrir), METR como noticia aparte (el informe del 20 de noviembre no menciona las 200 horas en lo leído; queda en el resumen de Jon), límites de ChatGPT y satélites de SpaceX (ya contados el 26 de noviembre), Caelus (ronda chica, ingeniería civil), Godela Godel-1 y SimScale (no se encontró la fuente original), Steam Next Fest cancelado. No se detectaron instrucciones sospechosas en las fuentes."
+}
