@@ -1,0 +1,247 @@
+{
+  "fecha": "2026-12-03",
+  "intro": "El gobierno de EE. UU. y ocho gigantes tecnológicos piden acelerar el cambio a un cifrado resistente a computadoras cuánticas. Además: el agente Dots llega a ChatGPT Plus y a Europa, Google acelera su voz con Gemini 4 Live y Jeff Dean levanta US$ 1.200 millones.",
+  "noticias": [
+    {
+      "titulo": "Actualización: EE. UU. y ocho tecnológicas piden pasar ya al cifrado poscuántico tras hallazgos de empresas de IA",
+      "titulo_corto": "Cifrado poscuántico ya",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "La NSA y otras dos agencias dicen que empresas de IA les avisaron de descubrimientos que afectan a parte del cifrado actual. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle apoyan acelerar el cambio.",
+      "detalle": [
+        "El 2 de diciembre, la NSA, la agencia de ciberseguridad CISA y la Oficina del Director Nacional de Ciberseguridad de EE. UU. publicaron un comunicado conjunto: empresas de IA les informaron \"descubrimientos recientes\" que afectan la seguridad de algunos sistemas de cifrado en uso. Aclararon que eso no es una amenaza inmediata ni generalizada, pero la NSA pidió a las redes militares y clasificadas acelerar \"de inmediato\" el paso al cifrado poscuántico (algoritmos diseñados para resistir a futuras computadoras cuánticas).",
+        "El mismo día, ocho empresas (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle) firmaron una declaración breve en la que apoyan adoptar \"lo antes posible\" los estándares poscuánticos del NIST, el organismo de normas de EE. UU. No dijeron cuál de ellas hizo los hallazgos ni en qué consisten.",
+        "La guía oficial pide retirar varios métodos de cifrado no aprobados para uso del gobierno, pero no dice que estén rotos. Para equipos que todavía no se pueden actualizar sugiere, como parche, claves más largas (por ejemplo RSA de 3.072 bits). Los plazos de una orden de junio siguen: migración completa en 2035 en el gobierno federal.",
+        "Según The Record, no está confirmado que el aviso se refiera al trabajo que Anthropic publicó la semana pasada, y varios expertos recordaron que las computadoras cuánticas útiles todavía están a años de distancia."
+      ],
+      "por_que_importa": "El cifrado protege compras con tarjeta, bancos online y casi todo internet: que el gobierno y las grandes empresas pidan cambiarlo con apuro indica que la IA ya empuja a renovar la seguridad básica de la red.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI (declaración conjunta)", "url": "https://openai.com/index/joint-statement-post-quantum-cryptography", "tipo": "oficial"},
+        {"nombre": "The Record", "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Dots, el agente de ChatGPT que trabaja por su cuenta, llega al plan Plus y a Europa",
+      "titulo_corto": "Dots llega a ChatGPT Plus",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "OpenAI habilitó Dots en ChatGPT Plus (US$ 20 por mes); antes estaba solo en Pro, desde US$ 100. También llega al Espacio Económico Europeo, Reino Unido y Suiza, de forma escalonada.",
+      "detalle": [
+        "Dots es el agente de OpenAI (un asistente que hace tareas solo, no solo responde) lanzado en septiembre. Tiene su propia computadora virtual, recuerda tus preferencias a partir de tus charlas previas con ChatGPT y Codex, y se conecta con más de 10.000 complementos, como Gmail, Google Drive, Slack o Figma.",
+        "Desde el 2 de diciembre lo pueden usar los suscriptores de Plus, y también usuarios del Espacio Económico Europeo, Reino Unido y Suiza. Puede reservar mesas, pedir compras, redactar correos o vigilar una página por si baja un precio. Suma una vista de actividad para ver y frenar las tareas en curso, y puede iniciar sesión en sitios con contraseñas guardadas en gestores como 1Password. En EE. UU., los usuarios Plus pueden dejarlo comprar con la billetera de ChatGPT.",
+        "La app de celular se rediseña con una pestaña propia para Dots, que empieza a probarse con usuarios Pro. Según Xataka, el despliegue es progresivo, hace falta ser mayor de 18 años, no está en los planes gratuito ni Go y solo se puede tener un Dot por cuenta. OpenAI anunció que más adelante cada Dot tendrá su propio correo."
+      ],
+      "por_que_importa": "Por primera vez un agente de este tipo queda al alcance del plan pago más común: la IA pasa de responder preguntas a hacer trámites por vos, con el riesgo de darle acceso a tu correo y tus cuentas.",
+      "jon_opina": "Según Jon, la idea de fondo es simple: dejar de hacer cosas con la IA para pasar a delegárselas.",
+      "jon_segundo": 100,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign", "tipo": "medio"},
+        {"nombre": "Xataka", "url": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente", "tipo": "medio"},
+        {"nombre": "OpenAI", "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "Google presenta Gemini 4 Live: su IA de voz responde tres veces más rápido y avisa sola si algo cambia en la cámara",
+      "titulo_corto": "Gemini 4 Live de Google",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "El nuevo modelo de voz de Google tarda 0,39 segundos en empezar a hablar, contra más de un segundo del anterior. Llega con una versión para traducción simultánea en más de 70 idiomas.",
+      "detalle": [
+        "Google anunció el 2 de diciembre Gemini 4 Live, el modelo que maneja las conversaciones por voz. Según la empresa, el tiempo hasta el primer sonido baja de más de un segundo a 0,39 segundos. Además, los desarrolladores pueden elegir cuánto \"piensa\" antes de responder; en el modo más alto, marca 79,6% en Tau Voice v2, un benchmark (prueba estandarizada) de agentes de voz, contra 65,1% de la versión anterior.",
+        "Una función nueva, el video proactivo, mira la cámara o la pantalla y habla por su cuenta cuando la escena cambia, sin esperar una pregunta. Por ahora está en vista previa para desarrolladores.",
+        "Gemini 4 Live Translate, la versión para traducir, reduce la espera inicial de más de tres segundos a menos de dos y cubre más de 70 idiomas. Se está desplegando en la app Google Traductor (Android e iOS, con cualquier auricular) y en Google Meet para algunos suscriptores.",
+        "El modelo ya está en la app de Gemini y llega a la búsqueda por voz. También va a impulsar los anteojos inteligentes de Google, que salen el 10 de diciembre en EE. UU. y Corea del Sur. Las cifras de velocidad y rendimiento son de Google y no fueron medidas por terceros."
+      ],
+      "por_que_importa": "Una voz que contesta casi sin demora y traduce en vivo hace que hablarle a la IA se parezca más a hablar con una persona, algo clave para usarla en el celular o en anteojos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/", "tipo": "oficial"},
+        {"nombre": "9to5Google", "url": "https://9to5google.com/2026/12/02/gemini-4-live/", "tipo": "medio"},
+        {"nombre": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Discovery Loop, la empresa de Jeff Dean y Oriol Vinyals, levanta US$ 1.200 millones en su primera ronda",
+      "titulo_corto": "US$ 1.200 M para Dean",
+      "categoria": "Empresas",
+      "veracidad": "oficial",
+      "breve": "La startup que fundaron en agosto cuatro investigadores históricos de Google cerró una ronda semilla de US$ 1.200 millones, una cifra rarísima para una empresa sin producto. Quiere una IA que haga investigación científica.",
+      "detalle": [
+        "Discovery Loop anunció el 2 de diciembre que cerró una ronda semilla (la primera inversión fuerte de una empresa nueva) de US$ 1.200 millones, liderada por Radical Ventures y Khosla Ventures, con Lightspeed, Kleiner Perkins, Doerr Capital y Alphabet, la dueña de Google. También pusieron plata más de 200 personas, entre ellas Geoffrey Hinton, Yann LeCun y Fei-Fei Li.",
+        "La fundaron en agosto Jeff Dean, ex científico jefe de Google, Sanjay Ghemawat, Oriol Vinyals y Quoc Le. Su objetivo es construir una IA que resuelva problemas de aprendizaje automático, ciencia e ingeniería, mejorándose en ciclos automáticos: dice haber corrido más de 5.000 de esos ciclos y que comparte primeros resultados con un grupo chico de empresas.",
+        "Tiene 43 empleados y es una corporación de beneficio público (una figura legal que la obliga a tener en cuenta un fin social además de la ganancia). No informó a qué valuación se hizo la ronda ni tiene todavía un producto a la venta."
+      ],
+      "por_que_importa": "Que inviertan esa cifra en una empresa de cuatro meses muestra cuánto se apuesta a que la IA pueda acelerar la investigación científica y de ingeniería.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Discovery Loop", "url": "https://www.discoveryloop.com/blog/our-seed-round/", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/economia/2026-12-02/la-start-up-de-oriol-vinyals-y-el-ex-cientifico-jefe-de-google-levanta-1100-millones-para-su-ia-de-aprendizaje.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Claude, la IA de Anthropic, se podrá instalar por primera vez dentro de los centros de datos de las empresas, vía Amazon",
+      "titulo_corto": "Claude en servidores propios",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Amazon Web Services anunció que sus \"AI Factories\", equipos que instala y administra en el edificio del cliente, podrán correr los modelos Claude. Hasta ahora Claude solo funcionaba en la nube.",
+      "detalle": [
+        "En su conferencia re:Invent, AWS y Anthropic anunciaron que las empresas podrán usar Claude dentro de sus propios centros de datos. Funciona a través de AWS AI Factories: el cliente pone el edificio y la electricidad, y Amazon instala y gestiona las computadoras, con chips propios (Trainium) o de Nvidia.",
+        "Según iTWire, el servicio incluye los modelos Opus, Sonnet, Haiku y Fable; la instalación lleva entre tres y seis meses y el precio se define caso por caso. Nombra como primeros clientes al banco turco Akbank y a la petrolera brasileña Petrobras, que todavía evalúa si le conviene. Cada instalación sigue conectada a una región de AWS, así que no queda totalmente aislada de internet.",
+        "Amazon dice que su hardware Nitro v7 impide que AWS o Anthropic vean las preguntas, respuestas o archivos del cliente, y que eso fue clave para que Anthropic aceptara. También presentaron en vista previa Claude Managed Agents para Bedrock, para correr agentes de Claude dentro de la infraestructura de cada empresa."
+      ],
+      "por_que_importa": "Bancos, petroleras o gobiernos que no pueden sacar sus datos de sus instalaciones ahora tienen acceso a un modelo de primera línea sin depender de modelos abiertos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/", "tipo": "medio"},
+        {"nombre": "iTWire", "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "El Foro Económico Mundial prevé 89 millones de empleos netos más hasta 2032, con la IA creando casi tantos como destruye",
+      "titulo_corto": "Empleo e IA hasta 2032",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Según la encuesta a más de 1.500 empresas, se crearían 217 millones de puestos y se perderían 128 millones. La IA sumaría unos 19 millones y quitaría unos 18 millones.",
+      "detalle": [
+        "El Foro Económico Mundial publicó su informe Future of Jobs 2027, basado en una encuesta a más de 1.500 empresas de 55 economías, hecha entre mayo y septiembre de 2026. No son predicciones sino lo que esperan los empleadores: 217 millones de puestos nuevos y 128 millones perdidos hasta 2032, un saldo de 89 millones.",
+        "Para la IA, el saldo es casi neutro: unos 19 millones de empleos creados y 18 millones desplazados. Las mayores subas absolutas serían trabajadores agrícolas (12 millones), oficios de la construcción (10 millones) y enfermería (8 millones); las mayores bajas, cajeros (11 millones), empleados de depósito y asistentes administrativos (5 millones cada uno).",
+        "En porcentaje, lo que más crece son los especialistas en seguridad (44%), en automatización de procesos (43%) y en IA (38%). Lo que más cae son los desarrolladores web (-22%) y los testers de software (-16%), en ambos casos sobre todo por la IA.",
+        "El 64% de los trabajadores necesitará capacitarse antes de 2032, y uno de cada siete probablemente no la reciba."
+      ],
+      "por_que_importa": "Muestra hacia dónde se mueve el trabajo: menos tareas de oficina repetitivas y más demanda de quienes automatizan procesos, un perfil cercano al de un ingeniero mecánico.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "El País", "url": "https://elpais.com/economia/2026-12-03/la-mutacion-del-empleo-en-tiempos-de-la-ia-16-millones-menos-de-puestos-de-oficina-y-30-millones-mas-en-sanidad-y-construccion.html", "tipo": "medio"},
+        {"nombre": "Euronews (vía AOL)", "url": "https://www.aol.co.uk/articles/world-economic-forum-projects-89-053047000.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Ocho grandes empresas europeas se comprometen en París a proyectos conjuntos de IA para no depender de EE. UU. y China",
+      "titulo_corto": "Alianza europea de IA",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP y Siemens anunciaron proyectos de cómputo, chips y aviones diseñados con IA, en una cumbre encabezada por Macron.",
+      "detalle": [
+        "El 2 de diciembre, el presidente francés Emmanuel Macron y el primer ministro neerlandés Rob Jetten encabezaron en el Palacio del Elíseo una cumbre con ocho grandes empresas europeas, que se comprometieron a trabajar juntas en IA.",
+        "Los proyectos: Mistral AI y ASML van a desarrollar capacidad de cómputo europea para entrenar y correr modelos avanzados; BMW, Siemens, Airbus y ASML van a crear centros de diseño de chips de alto rendimiento para IA en autos, aviones y robots; y Airbus con Mistral van a usar IA para diseñar una nueva generación de aviones de bajas emisiones.",
+        "Según el Elíseo, estos proyectos podrían sumar hasta 150.000 millones de euros por año al PBI europeo hacia 2030-2035, una estimación propia. Ursula von der Leyen, presidenta de la Comisión Europea, pidió invertir donde el riesgo de depender de otros es mayor. No se informaron montos de inversión concretos de cada empresa."
+      ],
+      "por_que_importa": "Europa intenta armar su propia cadena de IA, desde chips hasta aplicaciones industriales como el diseño de aviones, en lugar de depender de proveedores de EE. UU. y China.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Euronews", "url": "https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/tecnologia/2026-12-02/lideres-de-la-ue-y-grandes-tecnologicas-sellan-en-paris-una-alianza-para-impulsar-la-soberania-digital-europea-en-ia.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Instagram dejará de recomendar imágenes realistas hechas con IA que no estén etiquetadas",
+      "titulo_corto": "Instagram y la IA oculta",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Meta exige marcar como IA cualquier foto o video que pueda pasar por real. Si no se etiqueta, el contenido deja de recomendarse a gente nueva, y las cuentas que reincidan también.",
+      "detalle": [
+        "Meta anunció el 2 de diciembre que en Instagram todo contenido hecho con IA que pueda confundirse con una foto real tiene que llevar la etiqueta de IA. Los dibujos, el arte digital claramente estilizado y los retoques menores quedan afuera.",
+        "Si una publicación realista no está etiquetada, deja de aparecer en las recomendaciones para personas que no siguen a la cuenta. Las cuentas que lo hagan seguido pierden por completo la posibilidad de ser recomendadas. El creador recibe un aviso y puede agregar la etiqueta o pedir una revisión si cree que es un error. Instagram también va a avisar antes de publicar si el archivo trae marcas técnicas estándar de que fue hecho con IA.",
+        "En Facebook, las páginas que publiquen personas generadas con IA tendrán la etiqueta \"Página generada con IA\"; las que no la pongan pueden perder alcance. Meta no detalló cómo detecta el contenido sin marcas ni desde qué fecha rige."
+      ],
+      "por_que_importa": "Es una de las medidas más concretas de una red social grande contra las imágenes falsas que circulan como reales.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: OpenAI no corta el acceso a Grok Build (ex Cursor) tras un nuevo acuerdo con SpaceX",
+      "titulo_corto": "OpenAI sigue en Grok Build",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "OpenAI había anunciado que dejaría sin sus modelos a Cursor, comprada por SpaceX. Ahora firmó un acuerdo que los mantiene en la herramienta, rebautizada Grok Build.",
+      "detalle": [
+        "En agosto, cuando SpaceX compró Cursor (una de las herramientas de programación con IA más usadas) por US$ 60.000 millones, OpenAI avisó que le cortaría el acceso a sus modelos el 12 de noviembre. Después estiró ese plazo mientras negociaba.",
+        "El 2 de diciembre, OpenAI dijo que llegó a un nuevo acuerdo con SpaceX que mantiene sus modelos disponibles en Grok Build, el nuevo nombre de Cursor. El acuerdo suma controles más estrictos sobre cómo se usan los modelos y sus respuestas. Grok Build confirmó que ofrecerá la familia GPT-6.",
+        "No se conocieron los montos. TechCrunch interpreta que a OpenAI no le conviene perder un canal tan popular entre programadores mientras busca aumentar ingresos antes de salir a la bolsa."
+      ],
+      "por_que_importa": "Los usuarios de Grok Build van a poder seguir eligiendo entre modelos de distintas empresas, pese a la rivalidad entre Musk y OpenAI.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/", "tipo": "medio"},
+        {"nombre": "Techzine", "url": "https://www.techzine.eu/news/applications/146267/openai-makes-llms-available-again-for-cursor-following-spacex-deal/", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "OmniAct: una IA entrenada con un millón de robots virtuales maneja brazos reales que nunca había visto",
+      "titulo_corto": "Un control, mil robots",
+      "categoria": "Robótica",
+      "veracidad": "oficial",
+      "breve": "Investigadores de la Universidad de Washington y otras instituciones entrenaron un solo controlador con un millón de diseños de robot simulados. Sin reentrenar, completó 13 de 20 y 14 de 20 tareas en dos brazos reales.",
+      "detalle": [
+        "Normalmente cada robot necesita su propio controlador (el sistema que decide cómo mover cada articulación). OmniAct, desarrollado por la Universidad de Washington, la Universidad de Carolina del Norte, el Allen Institute for AI y la Universidad Nacional de Singapur, busca que un solo modelo sirva para cualquier brazo.",
+        "Para eso generaron por computadora un millón de diseños de robot físicamente posibles, con distintas cantidades de articulaciones, y los entrenaron en simulación con más de un millón de demostraciones. El modelo recibe un grafo cinemático (un esquema de cómo están unidas las piezas y articulaciones del robot) y calcula los movimientos de cada articulación.",
+        "En 2.000 pruebas simuladas con robots y escenas nuevas logró 63% de éxito, contra 57,9% del mejor método anterior. En el mundo real, sin entrenamiento extra, completó 13 de 20 intentos con un brazo OpenYAM y 14 de 20 con un Franka Panda.",
+        "Es un preprint (artículo todavía sin revisión de otros científicos) y las pruebas reales se limitaron a tareas sobre una mesa con dos brazos."
+      ],
+      "por_que_importa": "Si un mismo control sirve para brazos de distinta geometría, diseñar un robot nuevo dejaría de exigir programar su control desde cero: la cinemática que se estudia en la carrera pasa a ser la entrada de la IA.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "arXiv (artículo OmniAct)", "url": "https://arxiv.org/abs/2611.33158", "tipo": "oficial"},
+        {"nombre": "TechXplore", "url": "https://techxplore.com/news/2026-12-million-virtual-robots-ai-real.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Un usuario prueba GPT-6 para diseñar un separador impreso en 3D: tardó tres horas en algo de diez minutos",
+      "titulo_corto": "GPT-6 y una pieza simple",
+      "categoria": "Diseño y simulación",
+      "veracidad": "sin_confirmar",
+      "breve": "En un relato personal, un usuario cuenta que ChatGPT con GPT-6 sí llegó a una pieza que funcionó, pero se equivocó de cota y no pidió las medidas que le faltaban.",
+      "detalle": [
+        "El autor, que publica como Fyodor en la plataforma DEV, necesitaba un separador para montar un ventilador Arctic P12 en un disipador de CPU, usando los clips originales. Es una pieza simple: un perfil plano con un agujero y una ranura, extruido a una altura. Calcula que a mano le habría llevado de 5 a 10 minutos.",
+        "Según su relato, ChatGPT encontró el plano del fabricante pero no detectó que faltaba el espesor de un nervio interno ni lo preguntó; propuso soportes que nadie había pedido e hizo dibujos con aspecto técnico pero cotas que se contradecían. También tomó la deformación de perspectiva de una foto como si fuera geometría real.",
+        "La altura fue el error clave: la IA propuso 7,5 mm, la mitad del hueco interno de 15 mm, cuando la correcta era 11 mm. Solo avanzó al pasar a un modelo paramétrico en OpenSCAD (un programa de CAD que define las piezas con código). La segunda versión encajó y se imprimió.",
+        "Es una sola experiencia, no una prueba controlada. El autor concluye que el problema no fue generar la geometría sino entender los requisitos."
+      ],
+      "por_que_importa": "Para quien diseña en SolidWorks, la lección es directa: la IA puede dibujar, pero las medidas y los requisitos los tiene que fijar y verificar el ingeniero.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "DEV Community (relato del autor)", "url": "https://dev.to/kroxut/a-10-minute-cad-task-took-3-hours-with-gpt-6-heres-what-went-wrong-5djn", "tipo": "especialista"}
+      ]
+    }
+  ],
+  "jon_video": {"id": "RhbstRPDO-4", "titulo": "¡DOTS YA ESTÁ AQUÍ! Ya puedes tenerlo en tu ChatGPT, incluso con Plus", "resumen_url": null},
+  "jon_resumen": {
+    "base": "descripcion",
+    "de_que_trata": "Jon cuenta que Dots, el agente proactivo de ChatGPT, ya llegó a España y Europa y también a las cuentas Plus, y explica qué puede hacer y qué límites tiene.",
+    "explicacion": [
+      "Según la descripción del video, Jon arranca con la novedad: OpenAI habilitó Dots para Europa, y en particular para España, y no solo en el plan más caro sino también en las cuentas Plus. Aclara que el despliegue es gradual y que, si todavía no aparece en la cuenta, debería llegar en los próximos días.",
+      "Jon lo presenta como un agente proactivo que trabaja para el usuario: con acceso al correo y al calendario, avisa de cosas sin que se le haya preguntado nada. Además, se lo puede llamar por teléfono para encargarle tareas.",
+      "Por los capítulos del video, después explica cómo funcionan los agentes personales, las tareas que hace solo y el seguimiento que hace por iniciativa propia, el uso por voz y en otros dispositivos, una demostración real con un agente llamado Jarvis y cómo maneja el correo y el calendario. Cierra con las integraciones y las limitaciones de Dots y con su mirada sobre el futuro de los agentes proactivos.",
+      "La idea central que plantea es que vamos a dejar de hacer cosas con la IA para pasar a delegárselas. La descripción no detalla qué limitaciones menciona ni qué muestra en la demostración."
+    ],
+    "puntos_clave": [
+      {"texto": "Dots ya está disponible en España y Europa, también para usuarios de ChatGPT Plus.", "segundo": 100},
+      {"texto": "El despliegue es gradual: si no aparece en tu cuenta, llegaría en los próximos días.", "segundo": null},
+      {"texto": "Es un agente proactivo: con acceso a tu correo y calendario, te avisa de cosas sin que le preguntes.", "segundo": 200},
+      {"texto": "Se le pueden encargar tareas hablando, incluso llamándolo por teléfono.", "segundo": 325},
+      {"texto": "El video incluye una demostración real con un agente llamado Jarvis.", "segundo": 435},
+      {"texto": "Repasa con qué servicios se integra Dots y cuáles son sus limitaciones.", "segundo": 645},
+      {"texto": "Para Jon, el cambio de fondo es pasar de usar la IA a delegarle trabajo.", "segundo": 835}
+    ]
+  },
+  "notas_internas": "Fuente caída: TechXplore Ingeniería (404); se compensó con TechXplore IA y búsquedas. Las búsquedas web devolvieron mayormente resultados viejos; se priorizó el crudo y búsquedas específicas. El País, The Verge y Ars Technica no se pudieron leer: se usó el texto de su feed y se confirmó con otros medios. Descartadas: recorte del 25% en Business Insider (solo titular de Reuters vía Google Noticias, sin poder leerlo) y el ataque con IA a Perplexity (un solo medio leído, con datos contradictorios entre coberturas secundarias). El titular de El País sobre '16 millones menos de puestos de oficina' no se pudo verificar en otra fuente y no se usó. AWS/Claude: hay discrepancia de fecha (1 o 2 de diciembre) entre medios. Video de Jon RhbstRPDO-4: es_noticias false, pero es análisis de un lanzamiento (no masterclass ni venta); sin resumen Plaud, base descripción; se ignoró la publicidad de Hostinger. No se encontraron instrucciones sospechosas en las fuentes."
+}
