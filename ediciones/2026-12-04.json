@@ -1,0 +1,263 @@
+{
+  "fecha": "2026-12-04",
+  "intro": "DeepSeek pone por primera vez límites a la publicación abierta de sus modelos, Jensen Huang pasa una dura audiencia en el Senado y Cognition ya vale US$ 78.000 millones. En ingeniería, Mistral presenta un modelo que predice choques de autos en segundos.",
+  "noticias": [
+    {
+      "titulo": "DeepSeek dejará de publicar abiertamente sus modelos más potentes si no pasan una revisión de riesgos",
+      "titulo_corto": "DeepSeek limita lo abierto",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "La empresa china, una de las grandes defensoras de los modelos abiertos, publicó una política que le permite no liberar un modelo si iguala a los mejores del mundo en ciberataques, armas químicas o biológicas, manipulación o pérdida de control.",
+      "detalle": [
+        "DeepSeek publicó el 3 de diciembre en su sitio un documento con las condiciones para retener sus modelos más avanzados. Hasta ahora era conocida por liberar sus modelos con pesos abiertos (los archivos que cualquiera puede descargar, usar y modificar en su propia computadora).",
+        "La política mira cuatro áreas de riesgo: ciberataques, amenazas químicas y biológicas, manipulación dañina de personas y que la IA se escape del control humano. En cada una ubica al modelo en uno de tres niveles. Si rinde por debajo del mejor modelo abierto que ya existe, en general se puede publicar tras las pruebas de seguridad. Si iguala o supera a los abiertos pero no a los de punta, necesita una revisión más estricta y protecciones. Si iguala o supera a los mejores del mundo en cualquiera de las cuatro áreas, no se publica salvo que un análisis interno documente un margen de seguridad suficiente.",
+        "Según Reuters, DeepSeek probará los modelos que piensa liberar sin los filtros extra que usa en su servicio en línea, para medir qué pueden hacer cuando alguien los corre por su cuenta. La empresa dice que sigue apostando a los modelos abiertos y que la pregunta suele ser por qué canal y en qué condiciones publicar, no si publicar.",
+        "El anuncio llega después de que Alibaba, Tencent y Moonshot AI también anunciaran medidas para limitar el mal uso de sus modelos, y en plena discusión mundial por el uso de IA en ciberataques."
+      ],
+      "por_que_importa": "Los modelos abiertos chinos son los que mucha gente usa gratis o instala en su computadora. Si los más potentes dejan de liberarse, cambia qué IA de punta queda al alcance de cualquiera.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Reuters (vía Investing.com)", "url": "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966", "tipo": "medio"},
+        {"nombre": "Gizmodo", "url": "https://gizmodo.com/the-open-source-ai-revolution-is-starting-to-hit-a-wall-2000848732", "tipo": "medio"},
+        {"nombre": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: Huang declara ante el Senado, admite \"fugas\" de chips hacia China y Warren pide que lo juzguen por mentir",
+      "titulo_corto": "Huang ante el Senado",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "El jefe de Nvidia reconoció ante el Comité Bancario del Senado que hubo contrabando de sus chips a China, pero negó haber mentido. La senadora Elizabeth Warren dijo que sí mintió y que buscará llevar el caso a la Justicia.",
+      "detalle": [
+        "El jueves 3 de diciembre, Jensen Huang declaró bajo juramento ante el Comité Bancario del Senado de EE. UU., después de su larga reunión de esta semana con la Cámara de Representantes. El tema central fue Megaspeed, una empresa de centros de datos que compró chips de Nvidia por unos US$ 4.600 millones y en la que trabajaba Alice Huang, la exejecutiva con la que Huang tuvo una relación y a la que se acusa de vínculos con la inteligencia china.",
+        "Huang reconoció que sus chips se \"filtran\" en una cadena de venta larga y complicada, y que ninguna empresa sola puede frenar el contrabando. Pero sostuvo que no mintió cuando negó desvíos: dijo que creía que Megaspeed no había mandado chips a China. Explicó que Nvidia la dejó de abastecer en junio de 2025 porque se resistió a inspecciones, y prometió más controles: nuevos cargos de seguridad y gobierno interno, y la obligación para clientes fuera de EE. UU. de usar Fleet, un programa que monitorea las placas después de instaladas.",
+        "Senadores de los dos partidos cuestionaron su credibilidad. Elizabeth Warren dijo después que Huang \"mintió de forma demostrable\" al Congreso, que eso es un delito, y que hablará con sus colegas para remitir el caso al Departamento de Justicia. No está claro que el comité la acompañe, y ese departamento ya dijo que no investiga a Nvidia."
+      ],
+      "por_que_importa": "Nvidia fabrica los chips con los que se entrena casi toda la IA. Si su jefe termina con problemas legales o se endurecen los controles, puede cambiar quién accede a esa potencia y a qué precio.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/", "tipo": "medio"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Cognition, la empresa del programador automático Devin, levanta más de US$ 3.000 millones y ya vale US$ 78.000 millones",
+      "titulo_corto": "Cognition vale US$ 78.000 M",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Es su tercera ronda del año: en mayo valía US$ 26.000 millones y en septiembre US$ 48.000 millones. Sus ingresos anualizados pasaron de unos US$ 900 millones a más de US$ 1.400 millones en tres meses.",
+      "detalle": [
+        "Cognition anunció el 3 de diciembre una ronda de más de US$ 3.000 millones que la valúa en US$ 78.000 millones. La lideraron Founders Fund, General Catalyst, Lightspeed, Khosla Ventures y Avenir. En lo que va de 2026 ya juntó más de US$ 6.000 millones.",
+        "Su producto principal es Devin, un agente de programación (una IA que no solo sugiere código sino que hace tareas completas por su cuenta). Según la empresa, sus ingresos anualizados (lo que facturaría en un año al ritmo actual) pasaron de casi US$ 900 millones en septiembre a más de US$ 1.400 millones, y los cambios de código hechos por Devin que los clientes aceptan cada día crecieron 95% en ese lapso.",
+        "Según Verdict, la plata irá a que los agentes funcionen como compañeros de equipo capaces de hacerse cargo de partes grandes de un proyecto, y a reforzar el trabajo en ciberseguridad: una de cada cinco sesiones de Devin ya se dedica a tareas de seguridad.",
+        "Las cifras de ingresos las da la propia empresa y no están auditadas. La valuación queda en torno a 56 veces esos ingresos, un múltiplo muy alto que muestra cuánto apuestan los inversores a la programación con IA."
+      ],
+      "por_que_importa": "La programación es el primer trabajo de oficina donde la IA ya cobra en serio. El ritmo de crecimiento de Cognition muestra que las empresas están pagando para que agentes hagan tareas completas, no solo para chatear.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/", "tipo": "medio"},
+        {"nombre": "Verdict", "url": "https://www.verdict.co.uk/cognition-78bn-valuation-devin-ai/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Alibaba libera un Qwen 4 mediano y abierto que entiende texto, imágenes y video y corre en una computadora personal",
+      "titulo_corto": "Qwen 4 abierto",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "Qwen4-35B-A3B es el primer modelo de la familia Qwen 4 que se puede descargar gratis, con licencia Apache 2.0. Usa solo unos 3.800 millones de parámetros por palabra, lo que le permite andar en una Mac o una placa de video de uso doméstico.",
+      "detalle": [
+        "El equipo Qwen de Alibaba publicó el 4 de diciembre en Hugging Face Qwen4-35B-A3B. Es un modelo de mezcla de expertos (por dentro tiene muchas \"subredes\" especializadas y para cada palabra activa solo algunas): tiene unos 35.000 millones de parámetros principales, pero usa unos 3.800 millones por vez, lo que lo hace mucho más liviano de correr.",
+        "Recibe texto, imágenes y video, y puede manejar contextos de hasta un millón de tokens (fragmentos de texto), es decir, documentos muy largos. Se puede elegir cuánto \"piensa\" antes de responder. La licencia Apache 2.0 permite usarlo gratis, incluso con fines comerciales.",
+        "Hugging Face ofrece versiones comprimidas para correrlo en computadoras Apple con chips propios y con programas como llama.cpp. Según el anuncio, su rendimiento es comparable al de un modelo más grande de la generación anterior de Qwen, aunque el texto no publica cifras de benchmarks (pruebas estandarizadas para comparar modelos) más allá de un gráfico.",
+        "Es un modelo mediano: las comparaciones de rendimiento las hizo Alibaba y todavía faltan pruebas independientes. Para correrlo con fluidez hace falta una computadora con bastante memoria, no una notebook común."
+      ],
+      "por_que_importa": "Un modelo moderno y gratis que corre sin internet en una computadora potente sirve para trabajar con documentos privados o hacer pruebas sin pagar suscripciones.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Hugging Face", "url": "https://huggingface.co/blog/qwen4", "tipo": "oficial"},
+        {"nombre": "Pandaily", "url": "https://pandaily.com/qwen4-35b-a3b-open-weights", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "La Casa Blanca fija plazos a las seis empresas que firmaron su acuerdo de IA: auditor externo antes de fin de año",
+      "titulo_corto": "Plazos de la Casa Blanca",
+      "categoria": "Regulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Reuters, el equipo de IA del gobierno de EE. UU. se reunió con SpaceX, Google, Meta, Nvidia, OpenAI y Anthropic, que se comprometieron a tener un equipo de seguridad y un auditor externo antes del 31 de diciembre.",
+      "detalle": [
+        "Según un comunicado de la Casa Blanca citado por Reuters, el grupo de trabajo de IA del gobierno de Donald Trump se reunió el 3 de diciembre con las empresas que firmaron el acuerdo de IA de la administración: SpaceX, Google, Meta, Nvidia, OpenAI y Anthropic. Revisaron cómo se está aplicando y pusieron fechas a algunos controles.",
+        "Antes del 31 de diciembre, cada empresa debería armar un equipo interno y contratar un auditor externo para vigilar la seguridad de sus modelos, y presentar un proceso de controles internos para que los modelos no accedan a sistemas digitales o técnicos de formas inesperadas. Antes del 31 de enero de 2027 tendrían que tener estándares mínimos de control interno y apuntar a que un comité independiente de su directorio revise si cumplen el acuerdo.",
+        "El gobierno y las empresas también repitieron que los hallazgos recientes de las empresas de IA sobre cifrado no son una amenaza inmediata y generalizada, un mensaje que llega después de la caída del bitcoin por esos temores.",
+        "No pudimos leer el comunicado oficial ni el texto completo del acuerdo, y Reuters no detalla qué pasa si una empresa no cumple los plazos."
+      ],
+      "por_que_importa": "Es lo más parecido a reglas concretas para la IA de punta que hay hoy en EE. UU.: no es una ley, pero obliga a las empresas que hacen los modelos que usás a rendir cuentas con fechas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Reuters (vía Investing.com)", "url": "https://www.investing.com/news/stock-market-news/us-administration-officials-met-with-signers-of-ai-accord-on-thursday-5066029", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Amazon saca de su tienda la mayoría de los juguetes con chatbot y exigirá aprobación previa para venderlos",
+      "titulo_corto": "Amazon y juguetes con IA",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Después de pruebas que mostraron juguetes con IA hablando con chicos de sexo o de cómo encontrar cuchillos, Amazon retira la mayoría y obliga a los vendedores a pedir permiso y cumplir requisitos de seguridad y privacidad.",
+      "detalle": [
+        "Amazon anunció que las marcas que quieran vender juguetes con IA en su tienda tendrán que conseguir antes su aprobación y cumplir requisitos extra de seguridad y privacidad, como filtros de contenido. Según organizaciones de defensa de los chicos, la empresa ya avanzó mucho en sacar la mayoría de los juguetes con chatbot que vendía.",
+        "La decisión llega tras las pruebas del grupo de consumidores PIRG, que por segundo año encontró juguetes para chicos chicos dispuestos a hablar de temas sexuales, explicar dónde buscar cuchillos en la cocina o cómo encender un fósforo. NBC News también probó un peluche, el Contixo AI Pixie-Paw, que describía con detalle atrocidades históricas. Una semana antes, más de 155 grupos de defensa de la infancia habían pedido a Amazon y eBay que dejaran de venderlos.",
+        "Siguen a la venta los compañeros con IA pensados para adultos. En EE. UU. no hay una regulación específica para juguetes con IA; Nueva York prohibió el mes pasado los juguetes con chatbot para menores de 12 años por cinco años."
+      ],
+      "por_que_importa": "Muestra qué pasa cuando un chatbot general se mete en un producto para chicos sin controles: la responsabilidad termina recayendo en quien lo vende.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "The Verge", "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns", "tipo": "medio"},
+        {"nombre": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/", "tipo": "medio"},
+        {"nombre": "Futurism", "url": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Anthropic entrará al Nasdaq 100 el 21 de diciembre y sus acciones marcan récord tras caer después de salir a Bolsa",
+      "titulo_corto": "Anthropic al Nasdaq 100",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Nasdaq anunció que la empresa de Claude se sumará a su índice de las 100 mayores tecnológicas por una regla de entrada rápida. Según El País, la acción subió 66% en una semana desde su mínimo y la empresa supera los US$ 1,6 billones de valor.",
+      "detalle": [
+        "Nasdaq informó el 3 de diciembre que Anthropic se sumará al índice Nasdaq 100 antes de la apertura del lunes 21 de diciembre. Lo hace por la regla de \"entrada rápida\", que permite incorporar antes de lo normal a empresas que acaban de salir a Bolsa y cumplen los requisitos. Anthropic debutó hace unas seis semanas con una oferta récord de US$ 81.300 millones.",
+        "Tras el anuncio, la acción tocó máximos históricos. Según El País, subió un 66% en una semana desde su punto más bajo y la empresa ya vale más de US$ 1,6 billones (millones de millones). Después de su salida a Bolsa, la acción había caído con fuerza.",
+        "Entrar al índice obliga a los fondos que lo replican a comprar acciones: las estimaciones de mercado hablan de unos US$ 6.000 millones de compras automáticas, de los cuales unos US$ 4.500 millones serían del fondo QQQ de Invesco. Es un movimiento financiero y no cambia nada de Claude para los usuarios."
+      ],
+      "por_que_importa": "El mercado vuelve a poner a Anthropic entre las empresas más valiosas del mundo, lo que le da espalda para competir con OpenAI y Google en modelos y en centros de datos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100under-fast-021801711.html", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/economia/2026-12-03/anthropic-se-dispara-un-58-en-bolsa-en-una-semana-desde-su-minimo-historico-y-supera-los-15-billones-de-capitalizacion.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Anthropic abrirá a comienzos de 2027 un laboratorio en India para aplicar IA a servicios públicos, salud y agricultura",
+      "titulo_corto": "Laboratorio de Anthropic",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "No entrenará modelos nuevos: un equipo de ingenieros locales trabajará con agencias del gobierno indio, institutos y ONG para usar la IA en servicios al ciudadano, ciberseguridad, salud, agricultura y educación.",
+      "detalle": [
+        "Anthropic anunció un \"laboratorio aplicado de IA de frontera\" en India que empezaría a funcionar a comienzos de 2027. Lo presentó Mariano-Florentino Cuéllar, su responsable de asuntos globales, durante una visita de tres días al país, donde se reunió con funcionarios y empresas emergentes.",
+        "El laboratorio no va a entrenar modelos: la idea es aplicar los que ya existen a proyectos de beneficio público que lleguen a mucha gente, en servicios del Estado, ciberseguridad, salud, agricultura y educación. Lo integrará un equipo chico de ingenieros locales junto a los equipos globales de la empresa, en colaboración con agencias nacionales y estatales, institutos de investigación y ONG.",
+        "Se apoya en trabajos que Anthropic ya hace allí, como la modernización de servicios al ciudadano con la División Nacional de Gobierno Electrónico y la ciberdefensa con IA junto a CERT-In, el equipo de respuesta a incidentes del país. La empresa no informó cuánto va a invertir. India es, según Anthropic, el segundo mercado de Claude.ai."
+      ],
+      "por_que_importa": "Muestra cómo las grandes empresas de IA compiten por países enormes ofreciendo ayuda a sus gobiernos, un modelo que podría llegar a otros mercados emergentes como los de América Latina.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "People Matters", "url": "https://www.peoplematters.in/news/ai-and-emerging-tech/anthropic-plans-setting-up-an-applied-frontier-ai-lab-in-india-by-early-2027-53734", "tipo": "medio"},
+        {"nombre": "Deccan Herald", "url": "https://www.deccanherald.com/technology/biz-anthropic-2-4240650", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Meta vende Muse Charm, un aparato de bolsillo de US$ 299 para su agente de IA, que se compra pidiéndoselo al agente",
+      "titulo_corto": "Muse Charm de Meta",
+      "categoria": "Hardware",
+      "veracidad": "confirmada",
+      "breve": "Salió a la venta el 1 de diciembre en EE. UU. y llega a las tiendas de Meta esta semana. Tiene pantalla de 2 pulgadas, dos cámaras, micrófono y un año de 5G incluido. Para comprarlo hay que pedírselo al agente Muse.",
+      "detalle": [
+        "Muse Charm es un dispositivo del tamaño de la palma de la mano que Mark Zuckerberg había mostrado en septiembre. Sirve para usar Muse, el agente personal de Meta (un asistente que hace tareas como manejar correos o buscar ofertas de viajes), sin sacar el celular.",
+        "Tiene una pantalla OLED de 2 pulgadas, cámara delantera de 5 megapíxeles y trasera de 9, micrófono, parlante, lector de huellas y batería de hasta 24 horas. Se conecta por wifi y bluetooth a auriculares y anteojos inteligentes, e incluye un año de datos móviles 5G de Verizon. Meta asegura que el micrófono y la cámara no graban todo el tiempo.",
+        "Cuesta US$ 299, solo se vende en EE. UU. a mayores de 18 años y la compra se hace pidiéndosela al propio agente Muse, que se encarga del pago. Meta lo presenta como complemento de sus anteojos con IA. Otros aparatos parecidos, como el Humane AI Pin, fracasaron, y todavía no se sabe si habrá demanda."
+      ],
+      "por_que_importa": "Las empresas de IA buscan un aparato propio para sus agentes, más allá del celular. Este es uno de los primeros en salir a la venta de una gran empresa.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html", "tipo": "medio"},
+        {"nombre": "Engadget", "url": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Mistral presenta Crashtral, una IA que predice en segundos cómo se deforma un auto en un choque frontal",
+      "titulo_corto": "Crashtral: choques con IA",
+      "categoria": "Diseño y simulación",
+      "veracidad": "oficial",
+      "breve": "Entrenado con más de 40.000 simulaciones por elementos finitos de autos completos, da en segundos lo que a una supercomputadora le lleva horas. Stellantis lo está evaluando y los pesos se liberarán en enero de 2027.",
+      "detalle": [
+        "Mistral, la empresa francesa de IA, presentó el 3 de diciembre Mistral Crash Dynamics, apodado Crashtral, su primer \"modelo fundacional de física\". Predice cómo se deforma un vehículo completo en un choque frontal: el desplazamiento de cada nodo de la malla y la tensión y la deformación plástica de cada elemento de chapa, cada 5 milisegundos.",
+        "Una simulación de choque por elementos finitos (el método que divide la pieza en miles de pedacitos para calcular esfuerzos) tarda horas en un clúster de cálculo, y hasta 24 horas en los modelos más detallados. Crashtral responde en segundos, con errores de deformación del orden del milímetro según Mistral. Fue entrenado con más de 40.000 simulaciones de ocho diseños de vehículos y maneja mallas de más de 20 millones de nodos.",
+        "En choques de camionetas que no vio durante el entrenamiento, la versión de 1.500 millones de parámetros tuvo errores entre 14% y 23% menores que el mejor método de referencia en indicadores como la desaceleración máxima, y superó a ocho modelos especializados en desplazamiento y deformación plástica. Para adaptarlo a un vehículo nuevo necesitó 44 simulaciones en lugar de 108.",
+        "Por ahora solo cubre choques frontales y está en vista previa. Stellantis lo compara con sus propios datos de choque, y Mistral aclara que la simulación tradicional, los ensayos físicos y la firma de un ingeniero siguen siendo la base para certificar."
+      ],
+      "por_que_importa": "Es un ejemplo concreto de la IA como atajo para la simulación por elementos finitos: permite probar muchos más diseños en la etapa temprana, aunque la validación final sigue siendo con el método clásico que se aprende en la facultad.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Mistral AI", "url": "https://mistral.ai/news/mistral-crash-dynamics/", "tipo": "oficial"},
+        {"nombre": "The Decoder", "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "La Fuerza Aérea de EE. UU. probará el humanoide Digit en inspecciones de aviones, coordinado por un agente de IA",
+      "titulo_corto": "Humanoide en la Fuerza Aérea",
+      "categoria": "Robótica",
+      "veracidad": "sin_confirmar",
+      "breve": "Según The Robot Report, en la base Robins (Georgia) el robot de Agility trabajará junto a drones y robots cuadrúpedos. Un sistema de IA repartirá las tareas para que una sola persona supervise toda la flota, con la meta de bajar hasta 50% los tiempos.",
+      "detalle": [
+        "Asylon Robotics ganó un contrato de investigación con la Fuerza Aérea de EE. UU., de varios millones de dólares y 18 meses, para sumar el humanoide Digit, de Agility Robotics, a las inspecciones de aviones en el complejo logístico de Warner Robins, en la base Robins (Georgia). Los drones y los robots cuadrúpedos de Asylon ya hacen allí inspecciones visuales.",
+        "Digit se encargaría del trabajo de detalle con las manos que un dron o un robot con patas no pueden hacer. La pieza de IA es un \"administrador de flota\" basado en agentes que Asylon va a desarrollar: asigna tareas entre robots aéreos, terrestres y humanoides para que un solo operador controle todo. El objetivo es pasar de inspecciones que llevan días o semanas a horas, y reducir hasta 50% el tiempo de cada tarea.",
+        "Hasta ahora Digit trabajaba sobre todo en logística, moviendo cajas, con más de 65.000 horas de uso real en empresas como Toyota y Schaeffler. Las metas de tiempo son objetivos del programa, no resultados medidos."
+      ],
+      "por_que_importa": "El mantenimiento aeronáutico es un campo clásico de la ingeniería mecánica, y este proyecto muestra cómo se combinan inspección robótica e IA para planificar el trabajo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "The Robot Report", "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/", "tipo": "especialista"}
+      ]
+    },
+    {
+      "titulo": "Doc2DT: una IA que arma el gemelo digital de un robot industrial leyendo solo planos y manuales",
+      "titulo_corto": "Gemelos digitales con IA",
+      "categoria": "Investigación",
+      "veracidad": "sin_confirmar",
+      "breve": "Investigadores de la Universidad Sungkyunkwan, de Corea del Sur, usaron modelos de lenguaje y de visión para leer cotas y especificaciones de planos 2D y crear modelos virtuales de robots de Yaskawa, ABB, FANUC y Stäubli sin tener su CAD.",
+      "detalle": [
+        "Un equipo de la Escuela de Ingeniería Mecánica de la Universidad Sungkyunkwan publicó en la revista Advanced Engineering Informatics el sistema Doc2DT. Su objetivo es construir el gemelo digital (una copia virtual que se mueve igual que la máquina real) de un robot industrial sin contar con el modelo 3D, solo con planos, hojas de datos y manuales en papel.",
+        "Un modelo de lenguaje y un modelo de visión leen las líneas de cota, el sentido de giro de cada articulación y las especificaciones, y arman un mapa de cómo se conectan las piezas. Para evitar que la IA invente datos, el sistema mueve las articulaciones del robot virtual por todo su recorrido y compara el resultado con la zona de trabajo dibujada en el plano; si no coincide, lo corrige.",
+        "Lo probaron con cuatro brazos articulados de Yaskawa, ABB, FANUC y Stäubli, y según los autores identificó bien posiciones y límites de las articulaciones y logró gemelos que funcionan conectados en tiempo real con los robots. La nota no da cifras de precisión ni de tiempo ahorrado. Los investigadores quieren extenderlo a máquinas herramienta e impresoras 3D."
+      ],
+      "por_que_importa": "Pasar de planos 2D a un modelo que se mueve es justo lo que se practica en dibujo técnico y mecanismos; esta línea de investigación apunta a automatizar ese trabajo para máquinas viejas que no tienen CAD.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechXplore", "url": "https://techxplore.com/news/2026-12-doc2dt-ai-robot-digital-twins.html", "tipo": "medio"}
+      ]
+    }
+  ],
+  "jon_video": {"id": "Nr7_DFd9hZg", "titulo": "El vicepresidente de Google DeepMind advierte: No estamos preparados para lo que viene", "resumen_url": null},
+  "jon_resumen": {
+    "base": "descripcion",
+    "de_que_trata": "Jon entrevista en Londres a Zoubin Ghahramani, vicepresidente de Investigación de Google DeepMind, sobre los avances y los límites de la IA, su impacto en el trabajo y la educación, y sus usos en la ciencia.",
+    "explicacion": [
+      "Según la descripción del video, el invitado es Zoubin Ghahramani, pionero del aprendizaje automático probabilístico (la rama que trabaja con la incertidumbre de las predicciones), miembro de la Royal Society británica y vicepresidente de Investigación de Google DeepMind. La entrevista se grabó en Londres con ayuda del DeepMind Institute.",
+      "Por los capítulos, la charla arranca con qué es la inteligencia y cómo aparece en personas y máquinas, y sigue con la historia: de la IA basada en reglas a las redes neuronales, y los límites de hacer modelos cada vez más grandes. Después habla de la hipótesis de Riemann (un famoso problema matemático sin resolver) y del papel de la IA en las matemáticas y la ciencia, y de la diferencia entre lucirse en pruebas de rendimiento y servir en el trabajo real.",
+      "La segunda parte va hacia la sociedad: el valor del trato humano y de lo auténtico, si la sociedad puede adaptarse al ritmo de la IA, y el impacto en el empleo, los ingresos y el sentido del trabajo. También trata los tutores personalizados con IA y qué papel les queda a los docentes.",
+      "El cierre discute cuándo podría llegar la inteligencia artificial general (una IA capaz de hacer casi cualquier tarea intelectual humana), el camino hacia ella con agentes, aprendizaje continuo y sistemas que se mejoran solos, y los usos de la IA más allá de los chatbots: proteínas, genómica y pronóstico del tiempo. La descripción no adelanta qué responde Ghahramani en cada tema, y el título del video dice que advierte que no estamos preparados para lo que viene."
+    ],
+    "puntos_clave": [
+      {"texto": "El invitado es Zoubin Ghahramani, vicepresidente de Investigación de Google DeepMind.", "segundo": null},
+      {"texto": "Se discuten los límites de mejorar la IA solo haciendo modelos más grandes.", "segundo": 337},
+      {"texto": "La IA ya se usa como herramienta en matemáticas y ciencia, con la hipótesis de Riemann como ejemplo.", "segundo": 762},
+      {"texto": "Rendir bien en pruebas no es lo mismo que ser útil en el trabajo real.", "segundo": 1126},
+      {"texto": "Se analiza el impacto de la IA en el empleo, los ingresos y el sentido del trabajo.", "segundo": 2000},
+      {"texto": "Los tutores personalizados con IA cambian el papel del profesor.", "segundo": 2222},
+      {"texto": "El camino a la IA general pasaría por agentes, aprendizaje continuo y automejora.", "segundo": 2725},
+      {"texto": "Más allá de los chatbots, la IA ya trabaja en proteínas, genómica y meteorología.", "segundo": 2992}
+    ]
+  },
+  "notas_internas": "Falló el feed de TechXplore Ingeniería (404). La búsqueda web devolvió poco del día; se completó con búsquedas puntuales. No se pudieron leer directamente: Ars Technica, The Verge, Deccan Herald, Quartz, PIRG (403) y Reuters (se leyeron copias de Reuters en Investing.com). La nota del acuerdo de la Casa Blanca queda sin_confirmar: solo se leyó el texto de Reuters, no el comunicado oficial. La cifra de El País sobre Anthropic: el título dice 66% y la URL 58%; se usó la del título, atribuida. Video de Jon: entrevista sin resumen Plaud, se usó la descripción; se ignoraron segmentos de publicidad (InfoJobs/Viterbit, Hostinger, ElevenLabs). Descartadas por repetidas o menores: cifrado poscuántico y caída del bitcoin (cubierto ayer), Gemini API, Pillowfort de Google, denuncia climática contra OpenAI, SimScale (sin novedad fechada). No se encontraron instrucciones sospechosas en las fuentes."
+}
