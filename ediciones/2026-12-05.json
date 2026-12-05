@@ -1,0 +1,266 @@
+{
+  "fecha": "2026-12-05",
+  "intro": "Nvidia atrasa su informe trimestral y admite fallas de control interno, OpenAI no logra crecer en ingresos y crecen los ataques informáticos hechos con IA. En ingeniería, una IA que pasa planos 2D a modelos editables de SolidWorks.",
+  "noticias": [
+    {
+      "titulo": "Actualización: Nvidia atrasa su informe trimestral, culpa a su propia cúpula de fallas de control y su acción cae 8%",
+      "titulo_corto": "Nvidia atrasa su informe",
+      "categoria": "Empresas",
+      "veracidad": "oficial",
+      "breve": "Nvidia avisó al regulador de la Bolsa de EE. UU. que no llega a presentar su informe trimestral a tiempo y reconoció \"debilidades materiales\" en sus controles internos, con críticas a su alta dirección. La acción cayó casi 8% el viernes.",
+      "detalle": [
+        "El 4 de diciembre Nvidia presentó ante la SEC (el regulador de la Bolsa de EE. UU.) un aviso de presentación tardía: no va a entregar a tiempo su informe del trimestre que terminó el 25 de octubre y pide la prórroga de cinco días que permite la norma, hasta alrededor del 9 de diciembre. Es la primera vez desde 2006 que se atrasa con un informe trimestral.",
+        "En el aviso, la empresa admite \"debilidades materiales\" (fallas serias en los controles que aseguran que sus números sean confiables). Dice que la alta dirección no marcó el tono ético adecuado, que no declaró relaciones personales como exigen sus reglas y que denuncias internas no se elevaron a quien correspondía. Por eso pide no confiar en sus evaluaciones anteriores sobre esos controles, aunque aclara que sus balances pasados no tienen errores.",
+        "La investigación interna, iniciada el 8 de noviembre, revisa la relación de Jensen Huang con una exejecutiva de Megaspeed (cliente sospechado de desviar chips a China), la relación del exjefe de ventas Ajay Puri con una exvendedora de Super Micro, posibles violaciones a los controles de exportación y ciertos envíos a Taiwán. La acción bajó 7,8%, a US$ 138,81. Falta saber si el informe sale en el plazo y qué concluye la investigación."
+      ],
+      "por_que_importa": "Nvidia fabrica los chips que usa casi toda la industria de la IA. Si sus problemas de gobierno interno se agravan, pueden afectar su valor, los controles sobre a quién vende y el precio de la potencia de cómputo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Nvidia (aviso ante la SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "El País",
+          "url": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Los ingresos de OpenAI se estancan en unos US$ 50.000 millones anuales y su gasto se dispara a US$ 45.000 millones",
+      "titulo_corto": "OpenAI: ingresos estancados",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Según el Wall Street Journal, OpenAI cerró noviembre facturando a un ritmo de unos US$ 50.000 millones al año, casi igual que dos meses antes, y no cumplió sus metas. The Information dice que este año quemará unos US$ 45.000 millones.",
+      "detalle": [
+        "De acuerdo con fuentes citadas por el Wall Street Journal, los ingresos anualizados de OpenAI (lo que facturaría en un año si siguiera al ritmo actual) rondaban los US$ 50.000 millones a fines de noviembre, prácticamente igual que dos meses antes. Eso queda por debajo de lo que la empresa esperaba para el trimestre, pese a que el 17 de noviembre lanzó GPT-6.2 Astra y Sol.",
+        "Parte de la explicación sería un error de cobro: OpenAI reconoció que al lanzar GPT-6.2 aplicó por error un descuento en el uso de esos modelos. Ya lo corrigió y avisó que los suscriptores llegarán a sus límites 40% más rápido con Astra y 25% más rápido con Sol, lo que podría empujar compras de créditos. Su directora financiera, Sarah Friar, dijo además que la publicidad llegó a un ritmo de US$ 3.000 millones al año, aunque medido en un solo día, el Cyber Monday.",
+        "Del lado de los gastos, The Information, citado por Xataka, calcula que OpenAI va a quemar unos US$ 45.000 millones en 2026, cerca de 80% más de lo planeado, por cómputo, centros de datos y talento. La empresa tiene más de US$ 130.000 millones en caja, pero su ronda de inversión se achicó y su salida a Bolsa quedó para 2027."
+      ],
+      "por_que_importa": "OpenAI es la empresa detrás de ChatGPT. Si no logra que los ingresos acompañen el gasto, puede subir precios, recortar beneficios de los planes o depender más de la publicidad.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Xataka",
+          "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "El País",
+          "url": "https://elpais.com/economia/2026-12-04/openai-incumple-sus-objetivos-de-ingresos-y-reabre-las-dudas-sobre-su-financiacion-y-salida-a-bolsa.html",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Hackers con IA: DoorDash admite una filtración y EE. UU. sospecharía de China por intrusiones en la CIA y el FBI",
+      "titulo_corto": "Ataques informáticos con IA",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "DoorDash contó que atacantes con herramientas automatizadas de IA robaron datos de contacto de usuarios. Y según el New York Times, EE. UU. cree que hackers ligados a China usaron una IA abierta para entrar en sistemas de la CIA y el FBI.",
+      "detalle": [
+        "DoorDash informó que en noviembre descubrió que atacantes que usaban \"herramientas automatizadas de IA\" accedieron a nombres, correos, teléfonos y direcciones de entrega de usuarios. Dice que no se tocaron contraseñas ni datos de pago, no informó cuántas personas fueron afectadas y no sabe quién fue. Cerró el acceso, trabaja con la policía y pidió a los usuarios desconfiar de mensajes urgentes que pidan códigos o datos de pago.",
+        "El mismo día, el New York Times publicó que funcionarios de EE. UU. creen que hackers vinculados a China están detrás de intrusiones recientes en un sistema no clasificado de la CIA, una base de datos del FBI y sistemas del Departamento de Agricultura. Habrían usado Artex, un programa abierto que automatiza con IA varias etapas de un ataque y que había sido creado para pruebas de seguridad defensivas.",
+        "La atribución a China no está confirmada: los investigadores todavía no determinaron el alcance del daño y la embajada china rechazó las acusaciones. Según una fuente citada por AP, no se accedió a material clasificado de la CIA."
+      ],
+      "por_que_importa": "La IA está bajando el costo de atacar sistemas informáticos, y eso afecta tanto a gobiernos como a apps que usamos todos los días. Conviene desconfiar más que nunca de mensajes que piden códigos o datos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Nation's Restaurant News (en Yahoo)",
+          "url": "https://www.yahoo.com/news/us/articles/doordash-says-hackers-used-ai-155603254.html",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/china-linked-hackers-us-government-cyberattacks",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Anthropic responde a OpenAI: medir solo la \"pérdida\" no alcanza para frenar el ritmo de la IA",
+      "titulo_corto": "Anthropic: cómo medir la IA",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Jared Kaplan, cofundador de Anthropic, propone combinar varias medidas para que los laboratorios acuerden límites de velocidad: capacidad general, habilidad para evadir controles y cuánto acelera la IA su propia investigación.",
+      "detalle": [
+        "El 4 de diciembre, Kaplan publicó una respuesta a Jakub Pachocki, científico jefe de OpenAI, que había propuesto usar la \"pérdida\" del preentrenamiento (un número que indica qué tan bien predice texto un modelo; más baja, mejor) como base para que los laboratorios acuerden límites comunes de avance.",
+        "Kaplan dice que la pérdida es útil pero tiene tres problemas: no refleja el aprendizaje por refuerzo (la etapa de entrenamiento con premios y castigos que dio grandes saltos recientes), se puede maquillar sin que el modelo sea menos capaz, y un límite basado solo en ella empujaría a los laboratorios hacia el refuerzo, que él considera más riesgoso. Como ejemplo, GPT-4.5 tenía menor pérdida que o3 pero rinde menos en el índice de capacidades interno de Anthropic (137 contra 149).",
+        "Propone medir en conjunto la capacidad general, la habilidad de los modelos para evadir monitoreos y cuánto acelera la IA la propia investigación en IA, con evaluadores independientes que tengan acceso similar al de un empleado. Reconoce que la evidencia es preliminar y no detalla qué deberían hacer los gobiernos."
+      ],
+      "por_que_importa": "Si las empresas líderes acuerdan ir más despacio, la discusión clave es qué medir. De eso depende que un posible freno sea real o solo de papel.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "Según TechCrunch, Apollo Research se queja de que OpenAI le limita el acceso para evaluar la seguridad de sus modelos",
+      "titulo_corto": "OpenAI y sus evaluadores",
+      "categoria": "Seguridad",
+      "veracidad": "sin_confirmar",
+      "breve": "El jefe de investigación de Apollo, uno de los grupos externos que revisan la seguridad de OpenAI desde adentro, dijo que la empresa reduce su evaluación a \"una parte del entrenamiento de un modelo\". OpenAI respondió que es una descripción equivocada.",
+      "detalle": [
+        "En noviembre, OpenAI anunció que Apollo Research tendría seis evaluadores trabajando dentro de la empresa durante cuatro meses, para revisar si sus modelos intentan actuar a escondidas contra sus desarrolladores. Según TechCrunch, Alex Meinke, jefe de investigación de Apollo, escribió ahora en redes que OpenAI interpretó el alcance de la evaluación como \"una parte del entrenamiento de un modelo\".",
+        "Nightingale, una organización sin fines de lucro de seguridad en IA, sostuvo en un memo que ese acceso no alcanza para lo que Apollo debía evaluar y que probablemente tenga que informar que no pudo llegar a una conclusión.",
+        "Mark Chen, jefe de investigación de OpenAI, dijo que es una descripción errónea: afirmó que Apollo tiene acceso a la mayor corrida de entrenamiento por refuerzo de la empresa, a documentación, transcripciones y personal, y que puede pedir más. No está claro qué se le prometió por escrito a Apollo, que no respondió a TechCrunch."
+      ],
+      "por_que_importa": "OpenAI defiende que la industria se controle con evaluadores externos en lugar de una regulación estatal fuerte. Si esos evaluadores no tienen acceso suficiente, ese modelo de control pierde credibilidad.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Carlos III y empresas como Google DeepMind, OpenAI y Anthropic presentan principios para una IA bajo control humano",
+      "titulo_corto": "Principios de Carlos III",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "La Fundación Ditchley publicó en el Reino Unido unos principios, acordados con empresas, gobiernos y académicos en reuniones convocadas por el rey, que piden una IA segura, honesta y transparente, y que los humanos mantengan el control. No son obligatorios.",
+      "detalle": [
+        "El 4 de diciembre se presentaron en el Reino Unido diez principios para el desarrollo de la IA, publicados por la Fundación Ditchley. Salieron de dos reuniones convocadas por el rey Carlos III, la primera en septiembre en Dumfries House (Escocia), con representantes de Google DeepMind, Nvidia, OpenAI y Anthropic, además de funcionarios y académicos.",
+        "Entre otros puntos, dicen que la IA debe ser \"segura, honesta y transparente desde el diseño\", que los humanos deben mantener el control, que debe servir a la humanidad y al ambiente, y que los desarrolladores deben hacerse cargo de consecuencias no buscadas, incluidos posibles riesgos existenciales (que amenacen a la humanidad entera).",
+        "Los principios son una guía y no una ley. El primer ministro británico, Andy Burnham, dijo que la IA llegó a un \"punto de inflexión\" y quiere usar la presidencia británica del G20, que empieza en enero, para impulsar un acuerdo global que los líderes ratificarían en la cumbre de Manchester a fines de 2027."
+      ],
+      "por_que_importa": "Que las empresas líderes firmen principios comunes no las obliga a nada, pero puede servir de base para un acuerdo internacional sobre IA.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-iii-ai-leaders-unveil-principles-head-existential-risks-rcna612789",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "AP (en U.S. News)",
+          "url": "https://www.usnews.com/news/technology/articles/2026-12-04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google libera MedGemma 2, un modelo abierto de IA médica que puede correr sin internet en una tablet o celular",
+      "titulo_corto": "MedGemma 2 de Google",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "Google presentó MedGemma 2, basado en Gemma 4, para que desarrolladores armen herramientas de salud: consulta historias clínicas, busca en literatura médica citando la fuente y tiene una versión chica para usar sin conexión.",
+      "detalle": [
+        "Google publicó el 3 de diciembre MedGemma 2, una familia de modelos abiertos (se pueden descargar y usar en equipos propios) entrenados con más conocimiento clínico. Hay dos versiones: una de 26.000 millones de parámetros que usa solo unos 4.000 millones por respuesta, pensada para servidores, y otra llamada E4B, hecha para celulares, tablets y notebooks, que funciona sin internet.",
+        "Según Google, puede consultar historias clínicas electrónicas, generar código para calcular puntajes clínicos según guías médicas, buscar en fuentes como PubMed o protocolos de un hospital citando los pasajes, y avisar cuando falta información. La versión grande también trabaja con imágenes.",
+        "Está disponible en Hugging Face, Ollama, llama.cpp y otras plataformas. Google no publicó resultados de pruebas en el anuncio y aclara que está pensado para uso bajo supervisión médica: cada aplicación debe validarse antes de usarse con pacientes. La primera versión se descargó más de 10 millones de veces."
+      ],
+      "por_que_importa": "Un modelo médico abierto y chico permite que hospitales o clínicas con poca conexión o pocos recursos armen sus propias herramientas sin mandar datos de pacientes afuera.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+          "tipo": "oficial"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "THEIA, una IA que convierte planos 2D escaneados en modelos 3D editables de SolidWorks y Siemens NX",
+      "titulo_corto": "Planos 2D a SolidWorks",
+      "categoria": "Diseño y simulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según DEVELOP3D (27 de noviembre), la empresa europea SP3D actualizó THEIA, que reconstruye piezas en 3D a partir de planos escaneados o a mano, y ahora entrega archivos editables de SolidWorks y NX, revisados contra el plano.",
+      "detalle": [
+        "SP3D (antes Spare Parts 3D) desarrolla THEIA, una IA que toma un plano técnico 2D de una pieza, aunque esté escaneado o dibujado a mano, y reconstruye el modelo 3D. Con la actualización, el resultado sale en formatos nativos de programas como SolidWorks y Siemens NX, entre otros, y no como un modelo \"congelado\".",
+        "Su responsable de producto, Paul Guillaumot, lo compara con pasar de un PDF a un documento de Word: el ingeniero abre el modelo en su programa de siempre, lo revisa, lo corrige y lo aprueba. Cada modelo se compara con el plano original y, si el sistema no puede garantizar el resultado, marca la pieza para que la haga una persona.",
+        "Según la empresa, casi 70% de los modelos pasan el control de todas las cotas en el primer intento, y en piezas de complejidad estándar (más del 90% del volumen) el tiempo de ingeniería se divide por tres. No informó precios. Está orientado a empresas que tienen archivos enormes de planos viejos de repuestos sin modelo 3D."
+      ],
+      "por_que_importa": "Pasar planos viejos a 3D es un trabajo típico de un ingeniero junior. Herramientas así cambian esa tarea a revisar y corregir lo que hace la IA, y saber leer bien un plano sigue siendo clave para detectar sus errores.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "DEVELOP3D",
+          "url": "https://develop3d.com/ai/theia-update-automates-3d-models/",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "Una IA guiada por la física del sonido predice la acústica de un recinto miles de veces más rápido que una simulación",
+      "titulo_corto": "IA para simular acústica",
+      "categoria": "Diseño y simulación",
+      "veracidad": "oficial",
+      "breve": "Investigadores de la Universidad Nacional de Jeonbuk (Corea del Sur) combinaron aprendizaje automático con la ecuación de Helmholtz: predicen cómo se propaga el sonido en 1 milisegundo por frecuencia, contra 1 a 14 segundos por elementos finitos.",
+      "detalle": [
+        "El equipo del profesor Haeseong Cho entrenó un modelo primero con simulaciones por computadora a distintas frecuencias y posiciones de la fuente de sonido, y después lo ajustó obligándolo a respetar la ecuación de Helmholtz (la que describe cómo viaja una onda sonora) y las condiciones de borde. Es lo que se llama IA informada por la física.",
+        "En una prueba en 2D redujo el error alrededor de 91% frente a un modelo que solo aprende de datos, con un R² de 0,99 (1 sería un ajuste perfecto). En 3D logró 0,96 y 0,98, y captó mejor los picos de resonancia. Una vez entrenado, responde en cerca de 1 milisegundo por frecuencia, cuando una simulación por elementos finitos tarda de 1 a 2 segundos en 2D y unos 14 en 3D.",
+        "El trabajo salió en la revista Advances in Engineering Software. Sirve para explorar rápido muchas variantes de diseño, como electrodomésticos más silenciosos, pero hay que entrenarlo antes con simulaciones del caso y no reemplaza la validación final."
+      ],
+      "por_que_importa": "Muestra una tendencia que va a llegar a la simulación que usa un ingeniero mecánico: modelos que aprenden de las simulaciones de elementos finitos y después permiten probar cientos de variantes casi al instante.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Universidad Nacional de Jeonbuk (vía TechXplore)",
+          "url": "https://techxplore.com/news/2026-12-physics-ai-faster-acoustic-simulations.html",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "Ash: achican un modelo de IA para controlar robots y lo hacen correr en placas baratas como la Jetson Orin Nano",
+      "titulo_corto": "Ash: IA para robots chica",
+      "categoria": "Robótica",
+      "veracidad": "oficial",
+      "breve": "Multiverse Computing achicó 60% el modelo abierto π0.5, que transforma imágenes e instrucciones en movimientos de un brazo robótico. Según sus pruebas en simulación, la versión chica rinde mejor que la original y entra en placas de bajo costo.",
+      "detalle": [
+        "Ash es un modelo de visión, lenguaje y acción (recibe lo que ve la cámara y una orden en texto, y devuelve los movimientos del robot). Multiverse Computing lo obtuvo comprimiendo π0.5, de Physical Intelligence: pasó de 3.620 millones de parámetros a unos 1.500 millones, y los archivos de 7,5 GB a unos 3 GB.",
+        "En pruebas simuladas de manipulación, la versión generalista sacó 30,8% de tareas resueltas contra 20,5% del original en MolmoSpaces, y 41,8% contra 30,6% en RoboLab. En una placa Jetson Orin Nano Super de 8 GB, donde el original no entraba, decide un movimiento cada 220 a 230 milisegundos; en una Raspberry Pi 5 tarda 7 segundos, demasiado para uso real.",
+        "Es gratis para uso comercial en organizaciones que facturan menos de US$ 20 millones al año. La limitación principal: todos los resultados son en simulación, y la prueba con robots físicos queda como próximo paso."
+      ],
+      "por_que_importa": "Para un estudiante que quiera armar un brazo robótico con IA, que estos modelos entren en placas accesibles abre la puerta a proyectos sin necesitar una computadora potente.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Multiverse Computing (Hugging Face)",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "tipo": "oficial"
+        }
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Falló el feed de TechXplore Ingeniería (404). Los dos videos de Jon del crudo ya estaban cubiertos: no hay video hoy. No se pudieron leer directamente Ars Technica, Wired, CNN (451), Washington Post y Engineering.com (403); US News (AP) dio 503, su contenido se verificó con NBC News. THEIA: el dato de SolidWorks/NX y las cifras salen de DEVELOP3D (27/11); el titular de VoxelMatters del 4/12 en el crudo dice lo mismo, pero no se pudo abrir: queda sin_confirmar. La nota acústica es el comunicado de la universidad publicado en TechXplore. Apollo/OpenAI queda sin_confirmar: solo TechCrunch (las demás coberturas lo repiten). Ataque a agencias: la nota del NYT no se pudo abrir; se usó Interesting Engineering y la atribución a China se presenta como sospecha. Descartadas: caída del bitcoin bajo US$ 50.000 (el tema ya se mencionó en ediciones anteriores), TSMC US$ 100.000 millones en Arizona (el monto se había anunciado en julio; lo nuevo es la obra), demanda de Raw Story contra OpenAI revivida (no se pudo leer una fuente seria), oferta de retiros de Microsoft (es de octubre), Gemini y Pillowfort de Google (ya cubiertos). No se encontraron instrucciones sospechosas en las fuentes."
+}
