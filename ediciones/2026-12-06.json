@@ -1,0 +1,188 @@
+{
+  "fecha": "2026-12-06",
+  "intro": "OpenAI y Anthropic confirman que sus modelos encontraron fallas en el cifrado de internet y Chrome pone fecha para dejar de confiar en un tipo de clave. Además, OpenAI publica una prueba matemática ambiciosa y YouTube deja de pagar la música hecha solo con IA.",
+  "noticias": [
+    {
+      "titulo": "Actualización: OpenAI y Anthropic confirman que sus modelos encontraron fallas en el cifrado de internet",
+      "titulo_corto": "Cifrado: OpenAI y Anthropic",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "En un comunicado conjunto, las dos empresas admiten que fueron ellas quienes avisaron al gobierno de EE. UU.: probando modelos todavía no lanzados, hallaron debilidades en parte del cifrado actual. Dicen que no es una amenaza inmediata.",
+      "detalle": [
+        "El 5 de diciembre, OpenAI y Anthropic publicaron una declaración conjunta. Cuentan que, en los últimos meses, sus investigadores encontraron por separado debilidades en parte de la criptografía que protege internet, mientras probaban modelos que todavía no salieron al público. Según el texto, las fallas están en la matemática de fondo de esos sistemas y existieron siempre: la IA no las creó, las encontró.",
+        "Es la pieza que faltaba de la historia del 2 de diciembre, cuando la NSA (la agencia de inteligencia de señales de EE. UU.) habló de descubrimientos de empresas de IA sin decir cuáles. Las dos compañías dicen que avisaron al gobierno apenas los detectaron y acordaron con él qué contar y cuándo.",
+        "Aclaran que los hallazgos no afectan a los estándares poscuánticos del NIST (algoritmos nuevos, basados en otra matemática) y que no tienen relación con los trabajos que Anthropic publicó hace poco sobre cifrado con retículos. Como respuesta, adelantan la migración de sus propios sistemas a esos estándares: de varios años a la primera mitad de 2027, con los sistemas críticos antes.",
+        "No publican ni los métodos ni las fechas exactas de los hallazgos, restringieron el acceso a los resultados y suman controles para que sus modelos no ayuden a desarrollar ataques nuevos. Tampoco dicen qué algoritmos están afectados. Según TechCrunch, el jefe de Cloudflare, Matthew Prince, sugirió asumir que cualquier sistema con RSA o curvas elípticas (dos de las bases más usadas del cifrado actual) podría estar comprometido."
+      ],
+      "por_que_importa": "Es la primera vez que laboratorios de IA reconocen que sus modelos encontraron fallas en la seguridad que protege bancos, mensajes y compras online. Ilustra lo rápido que la IA puede cambiar la ciberseguridad, para bien y para mal.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Anthropic: declaración conjunta con OpenAI", "url": "https://anthropic.com/news/joint-statement-cryptography", "tipo": "oficial"},
+        {"nombre": "OpenAI: declaración conjunta con Anthropic", "url": "https://openai.com/index/joint-statement-recent-advances-cryptography", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Chrome dejará de confiar en certificados con claves P-256 desde marzo, y el bitcoin toca su mínimo desde 2024",
+      "titulo_corto": "Chrome abandona P-256",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "Google avisó que Chrome mostrará una advertencia de página completa en los sitios cuyo certificado dependa de una autoridad con claves P-256. En paralelo, el bitcoin cayó a unos US$ 40.900 por el temor a que la IA debilite el cifrado.",
+      "detalle": [
+        "El 3 de diciembre, Google anunció que a partir del 15 de marzo de 2027 Chrome dejará de confiar en las claves de autoridades de certificación (las entidades que garantizan que un sitio es quien dice ser) que usen ECDSA P-256, un tipo de firma digital muy extendido. Quien entre a un sitio que dependa de una de ellas verá una advertencia que tapa toda la página. Los dueños de sitios tienen que conseguir un certificado nuevo antes de esa fecha.",
+        "Google no dice que P-256 esté roto ni menciona a la IA: habla de urgencia y de acelerar el paso al cifrado poscuántico. Pero el anuncio llegó un día después del aviso de la NSA sobre hallazgos de empresas de IA, y medios especializados como The Hacker News lo leen en ese contexto. Ese medio cita un análisis según el cual cerca de 27,5% de los certificados nuevos de noviembre fueron firmados por autoridades con claves P-256. Mozilla (Firefox) todavía no puso fecha propia.",
+        "El temor también llegó a los mercados. Según CNBC, el bitcoin cayó el 5 de diciembre hasta unos US$ 40.900, su nivel más bajo desde enero de 2024, y vale cerca de la mitad que a principios de noviembre. Su red es difícil de actualizar porque no tiene un dueño central, y Standard Chartered recortó a la mitad su pronóstico para 2027.",
+        "No hay ninguna demostración pública de un ataque práctico contra P-256; por ahora es una medida preventiva."
+      ],
+      "por_que_importa": "Es la primera consecuencia concreta para la web en general: millones de sitios van a tener que cambiar certificados en unos 100 días. Muestra cómo un hallazgo hecho con IA puede mover a la vez la infraestructura de internet y los mercados.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Google (blog de seguridad)", "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/", "tipo": "oficial"},
+        {"nombre": "The Hacker News", "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html", "tipo": "medio"},
+        {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "OpenAI publica seis manuscritos hechos por su IA que dicen encontrar una \"esfera exótica\" de cuatro dimensiones",
+      "titulo_corto": "OpenAI y la esfera exótica",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "OpenAI sumó a su repositorio de matemática seis trabajos, generados por un modelo interno, que construyen una esfera de cuatro dimensiones \"exótica\". Si se confirma, refutaría una gran conjetura abierta de la topología. Falta revisión externa.",
+      "detalle": [
+        "El 4 de diciembre, OpenAI agregó seis manuscritos a su repositorio público de matemática bajo el título \"Esferas exóticas de cuatro dimensiones y la conjetura suave de Poincaré\". Según la propia empresa, los resultados del repositorio los produce un modelo interno que no identifica. Proponen dos caminos distintos para construir el objeto, con herramientas avanzadas de topología.",
+        "Para entenderlo: una esfera exótica es una forma que, mirada \"de lejos\", es igual a una esfera, pero que no se puede deformar suavemente en una esfera común. En cuatro dimensiones nunca se encontró una, y la conjetura suave de Poincaré dice justamente que no existe. Encontrarla la refutaría, algo que muchos matemáticos buscaron durante décadas sin éxito.",
+        "OpenAI dice que acompañó el trabajo con una prueba en Lean (un programa que verifica demostraciones paso a paso) que establece la existencia de ese objeto. Pero el repositorio advierte que sus manuscritos son \"datos crudos de investigación\" y no artículos revisados, y en octubre la empresa tuvo que retirar tres trabajos por un error de signo. Hasta ahora no encontramos que matemáticos externos hayan evaluado este resultado."
+      ],
+      "por_que_importa": "Si resiste la revisión, sería uno de los resultados matemáticos más importantes atribuidos a una IA. Aunque no resista, muestra que estos modelos ya trabajan sobre problemas que ocuparon a especialistas durante generaciones.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI: historial del repositorio de matemática (GitHub)", "url": "https://github.com/openai/math/blob/main/history.md", "tipo": "oficial"},
+        {"nombre": "OpenAI: repositorio de matemática (GitHub)", "url": "https://github.com/openai/math", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "YouTube dejará de repartir el dinero de las suscripciones con la música hecha completamente con IA",
+      "titulo_corto": "YouTube y la música con IA",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Las canciones generadas por completo con IA podrán seguir en YouTube, pero no cobrarán de lo que pagan los suscriptores. Además, los artistas tendrán una herramienta para encontrar y pedir que se bajen imitaciones de su voz.",
+      "detalle": [
+        "YouTube anunció varias medidas para proteger a los músicos frente a la IA. La principal: la música hecha íntegramente con IA queda afuera del reparto de lo que pagan los suscriptores de YouTube Music. La empresa lo justificó diciendo que ese dinero tiene que beneficiar a quienes hacen la música. Las canciones que solo usan algunos elementos de IA no están alcanzadas.",
+        "No es una prohibición: esa música puede seguir en la plataforma y, según Xataka, cobrar por publicidad. YouTube también lanza una herramienta para que los artistas busquen canciones que imiten su voz con IA y pidan retirarlas, y dice que va a priorizar en sus recomendaciones la música de calidad hecha por personas.",
+        "El contexto: según Deezer, en junio las canciones hechas con IA ya eran más de la mitad de lo que se subía cada día a su plataforma, unas 90.000, y buena parte de sus reproducciones serían fraudulentas. Tidal decidió prohibir la música hecha por completo con IA, y Spotify la etiqueta y exige un mínimo de reproducciones para pagar regalías.",
+        "Falta saber cómo va a detectar YouTube qué canción es \"completamente\" de IA y desde qué fecha rige el cambio."
+      ],
+      "por_que_importa": "Es una de las plataformas más grandes del mundo poniendo un límite económico al contenido generado con IA. La pregunta de quién cobra cuando una máquina produce el trabajo va a repetirse en muchas otras industrias.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/", "tipo": "medio"},
+        {"nombre": "Xataka", "url": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: se publica la declaración de Huang ante la Cámara de Representantes, donde dijo \"no recuerdo\" 138 veces",
+      "titulo_corto": "Huang: \"no recuerdo\"",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "El comité de Asuntos Exteriores de la Cámara de Representantes difundió la transcripción de su entrevista a puertas cerradas con el jefe de Nvidia: respondió \"no recuerdo\" 138 veces y \"no sé\" 122 veces.",
+      "detalle": [
+        "Antes de declarar en el Senado, Jensen Huang, fundador y jefe de Nvidia, tuvo esta semana una entrevista a puertas cerradas con el Comité de Asuntos Exteriores de la Cámara de Representantes de EE. UU. El comité publicó la transcripción casi completa. Según TechCrunch, Huang dijo \"no recuerdo\" 138 veces y \"no sé\" 122 veces. El presidente del comité, el republicano Brian Mast, lo acusó de \"ceguera deliberada\".",
+        "Las preguntas giraron en torno a Megaspeed, la empresa de Singapur sospechada de desviar chips a China, donde trabajaba Alice Huang, con quien él reconoció haber tenido una relación. Dijo no recordar haber visto los controles que Nvidia hizo sobre ese cliente ni las fechas de sus encuentros con ella, que nunca la consideró una espía china y que no tenía claro qué autorización de seguridad del gobierno tiene. Negó haber recibido instrucciones de la Casa Blanca sobre qué declarar.",
+        "Según El País, el caso abre grietas entre los republicanos y Donald Trump, que mantiene su apoyo a Huang pero con más matices. Los presidentes del comité pidieron aprobar antes de fin de año una ley de controles de exportación de chips."
+      ],
+      "por_que_importa": "Nvidia fabrica la mayoría de los chips con los que se entrena la IA. La credibilidad de su jefe y una posible ley de exportaciones más dura pueden afectar el precio y el acceso a ese hardware en todo el mundo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/us/2026-12-06/las-contradicciones-de-jensen-huang-en-el-congreso-y-el-senado-comprometen-su-futuro-en-nvidia.html", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/us/2026-12-05/el-caso-de-nvidia-abre-grietas-entre-los-republicanos-y-trump.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Encuesta CEP en Chile: 70% cree que la IA destruirá más empleos de los que va a crear",
+      "titulo_corto": "Chile y el miedo a la IA",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "La encuesta del Centro de Estudios Públicos muestra que 55% de los chilenos ya usó IA, pero 70% cree que eliminará más trabajos de los que genere y 39% de los ocupados teme perder el suyo en dos años.",
+      "detalle": [
+        "La Encuesta CEP 97, del Centro de Estudios Públicos de Chile, se hizo entre octubre y noviembre e incluyó un bloque de preguntas sobre IA. El 55% dice haberla usado alguna vez, con mucha diferencia por edad: 87% entre los 18 y 29 años y apenas 17% entre los mayores de 60. Los usos más comunes son buscar información (80%), el trabajo (52%) y el estudio (48%).",
+        "El 70% cree que la IA destruirá más empleos de los que va a crear, 22% piensa que se compensarán y solo 6% que creará más. Entre los que trabajan, 39% está muy o bastante preocupado de que la IA reemplace su puesto en los próximos dos años. Según El País, esa inquietud es mayor entre las mujeres, en zonas rurales y entre quienes no terminaron la escuela, en un país con un desempleo cercano al 10%.",
+        "También hay beneficios percibidos: entre los ocupados que la usan, 56% dice que hace sus tareas más rápido y 47% que mejora la calidad de su trabajo. Pero 82% cree que la IA hace que la gente piense menos y 80% rechaza que el gobierno la use para tomar decisiones."
+      ],
+      "por_que_importa": "Es una foto de cómo vive la IA un país vecino, con un mercado laboral parecido al argentino. Muestra que el uso crece rápido entre los jóvenes, mientras crece también el miedo a perder el trabajo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Radio Agricultura", "url": "https://www.radioagricultura.cl/noticias/nacional/encuesta-cep-70-cree-que-la-inteligencia-artificial-destruira-mas-empleos-de-los-que-creara-en-chile_20261201/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/chile/2026-12-05/la-ia-inquieta-mas-a-las-chilenas-al-mundo-rural-y-a-quienes-no-terminaron-el-colegio.html", "tipo": "medio"},
+        {"nombre": "El Dínamo", "url": "https://www.eldinamo.cl/pais/2026/12/02/el-temor-de-los-chilenos-a-la-ia-70-cree-que-eliminara-mas-empleos-de-los-que-creara/", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Un brazo robótico guiado por IA alcanza herramientas en obra tomándolas del lado seguro y dejando libre el mango",
+      "titulo_corto": "Robot que pasa herramientas",
+      "categoria": "Robótica",
+      "veracidad": "oficial",
+      "breve": "Investigadores de la Universidad Nacional de Taiwán combinaron un modelo de lenguaje y uno de visión para que un brazo robótico entienda un pedido hablado y entregue la herramienta con la punta hacia afuera. Subió la tasa de éxito de 60% a 76%.",
+      "detalle": [
+        "En una obra, bajar del andamio a buscar una llave o que se caiga una herramienta desde altura cuesta tiempo y es peligroso. Un equipo de Ingeniería Civil de la Universidad Nacional de Taiwán, junto con la Universidad Stony Brook (EE. UU.), desarrolló un sistema para que un brazo robótico alcance herramientas de forma segura. Lo publicaron en la revista Automation in Construction.",
+        "Funciona en pasos: un modelo de lenguaje interpreta el pedido hablado del trabajador, identifica la herramienta y qué parte debería agarrar la persona; un modelo de visión ubica esa parte en la imagen de la cámara. Después el robot evalúa muchos agarres posibles y elige uno estable, sin chocar con otros objetos y con la punta lejos del trabajador.",
+        "Probaron 10 herramientas comunes (martillo, destornillador, pinza, cuchillo, taladro). Con una sola herramienta, el éxito subió de 60% con un método de agarre estándar a 76%; con cinco herramientas mezcladas en la mesa, de 51% a 69%. En todas las entregas exitosas el mango quedó libre, contra cerca de 40% con el método común. Cada decisión tarda unos seis segundos.",
+        "Todavía le cuestan los objetos finos o transparentes (como anteojos de seguridad) y los pesados como el taladro, y usa una sola cámara cenital. El próximo paso es sumar sensores de tacto y probarlo en obras reales."
+      ],
+      "por_que_importa": "Es un buen ejemplo de cómo se combinan IA y mecánica del agarre en un problema de seguridad industrial concreto. Los números muestran también cuánto falta para que un robot colaborativo sea confiable en un entorno real.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Universidad Nacional de Taiwán (comunicado vía TechXplore)", "url": "https://techxplore.com/news/2026-12-ai-robots-tools-safe.html", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "Una IA entrena en menos de 10 minutos a microrobots para moverse dentro de vasos sanguíneos simulados",
+      "titulo_corto": "Microrobots entrenados",
+      "categoria": "Robótica",
+      "veracidad": "oficial",
+      "breve": "Un equipo de la Universidad Politécnica de Hong Kong bajó de horas o días a menos de 10 minutos el entrenamiento de la IA que guía a microrobots, usando más de 10.000 vasos sanguíneos virtuales. Por ahora, todo es en simulación.",
+      "detalle": [
+        "Los microrobots podrían llevar medicamentos a un punto exacto del cuerpo, pero para eso tienen que navegar por vasos sanguíneos llenos de curvas y bifurcaciones. Un equipo de la Universidad Politécnica de Hong Kong, liderado por Lidong Yang, presentó dos trabajos sobre cómo enseñarles a hacerlo, publicados en Nature Machine Intelligence y Science Advances.",
+        "El primero acelera el aprendizaje por refuerzo (la IA aprende probando y recibiendo premios o castigos): un simulador con más de 10.000 vasos artificiales corre miles de escenarios a la vez, a unos 190.000 pasos de aprendizaje por segundo, y el entrenamiento baja a menos de 10 minutos. Con un nuevo sistema de premios, los movimientos innecesarios bajaron al menos 33,7%.",
+        "El segundo mete leyes físicas y reglas de seguridad dentro de la red neuronal, para que el robot no aprenda desde cero y evite acciones peligrosas como chocar con las paredes del vaso. Así sus decisiones son más fáciles de explicar.",
+        "La limitación es grande: todo se probó en simulación, no en el cuerpo. Los autores dicen que falta usar imágenes 3D reales de vasos y combinarlo con rayos X o ecografía."
+      ],
+      "por_que_importa": "Mezcla dinámica de fluidos, control y aprendizaje automático, y muestra una idea útil para cualquier ingeniero: meter la física conocida dentro del modelo de IA lo vuelve más rápido de entrenar y más confiable.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Universidad Politécnica de Hong Kong (comunicado vía TechXplore)", "url": "https://techxplore.com/news/2026-12-ai-microrobots-simulated-blood-vessels.html", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "Con aprendizaje automático, hallan una regla oculta que podría abaratar catalizadores de celdas de combustible",
+      "titulo_corto": "IA y celdas de combustible",
+      "categoria": "Energía",
+      "veracidad": "oficial",
+      "breve": "Un equipo liderado por la Universidad de Tohoku analizó más de 200 catalizadores de dos átomos con simulaciones y aprendizaje automático, y encontró que su rendimiento tiene dos picos en lugar de uno. Eso ayudaría a buscar catalizadores más baratos.",
+      "detalle": [
+        "Las celdas de combustible de hidrógeno necesitan un catalizador para la reacción de reducción de oxígeno, y su costo es uno de los frenos de esta tecnología. Una opción que se estudia son los catalizadores de dos átomos metálicos. Un equipo liderado por el instituto WPI-AIMR de la Universidad de Tohoku (Japón) publicó en Angewandte Chemie que estos catalizadores no siguen el modelo clásico de \"volcán\" con un solo punto óptimo: tienen dos.",
+        "Para llegar ahí, partieron de datos experimentales de una plataforma abierta de catálisis y analizaron más de 200 catalizadores con simulaciones, modelos de cinética y aprendizaje automático interpretable (modelos que además de predecir muestran qué variables pesan). Con eso armaron un marco para predecir qué estructuras conviene probar.",
+        "Hay que tomarlo con cautela: el trabajo se basa en datos existentes y simulaciones, sin nuevos ensayos de laboratorio, y no da cifras de cuánto bajaría el costo. El \"más baratas\" del título es una posibilidad, no un resultado medido."
+      ],
+      "por_que_importa": "Muestra cómo el aprendizaje automático se usa en materiales y energía para achicar la lista de candidatos antes de ir al laboratorio, una forma de trabajo que se está volviendo común en ingeniería.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Universidad de Tohoku (comunicado vía ScienceDaily)", "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm", "tipo": "oficial"}
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Sin video nuevo de Jon: el único video largo del crudo (entrevista a Zoubin Ghahramani) ya estaba cubierto. Errores del recolector: TechXplore Ingeniería (404) y Google Noticias CAD y simulación (503); se compensó con búsquedas. No se pudieron abrir wired.com, elpais.com, engineering.com, ptc.com, bleepingcomputer.com ni neowin.net (bloqueados); para El País se usó el texto del feed y los datos se confirmaron en Radio Agricultura y TechCrunch. El dato de El País sobre mujeres, mundo rural y educación sale de su titular en el feed. Declaración de OpenAI: openai.com bloqueado, se leyó la versión de Anthropic y el texto del feed. Esfera exótica: solo fuente oficial (repositorio de OpenAI en GitHub); no se encontró cobertura de medios ni evaluación externa, por eso el texto lo presenta con cautela. Ingeniería: TechXplore y ScienceDaily reproducen los comunicados de las universidades (por eso 'oficial'). Descartadas: PTC NEXT (ya cubierto el 2/12), Doc2DT, Digit y acústica (ya cubiertos), gasto de OpenAI (cubierto 5/12), Bill Gates (declaraciones de noviembre), MI6 y Binance US$ 10 millones (no se encontró la fuente original), TSMC Arizona (cifras contradictorias entre fuentes), Xing4.1 de China Telecom (del 23/11), investigación de la UE a OpenAI y Anthropic (sin novedad verificable), Zhipu y chips Nvidia (sin fuente seria), columna de IEEE Spectrum sobre jailbreaks de Claude (opinión de un solo investigador), tensión superficial UH Mānoa (no se encontró la fuente), Datasette Agent (menor). No se detectaron textos con instrucciones sospechosas."
+}
