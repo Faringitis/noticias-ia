@@ -1,0 +1,149 @@
+{
+  "fecha": "2026-12-07",
+  "intro": "Según Reuters, la NSA analiza exigir autorizaciones de seguridad a quienes investiguen criptografía con IA. Además, el fiscal general de EE. UU. defiende a Nvidia mientras Taiwán investiga envíos de servidores a China, y la jefa del MI6 pide probar los modelos antes de lanzarlos.",
+  "noticias": [
+    {
+      "titulo": "Actualización: según Reuters, la NSA estudia exigir autorizaciones de seguridad para investigar criptografía con IA",
+      "titulo_corto": "NSA y criptografía con IA",
+      "categoria": "Regulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Reuters, la agencia de espionaje de EE. UU. propuso a las empresas de IA exigir autorizaciones de seguridad para ese trabajo y ver primero los hallazgos importantes. Sam Altman dijo que el gobierno debe poner las reglas.",
+      "detalle": [
+        "El 6 de diciembre, la agencia Reuters publicó en exclusiva, citando a dos fuentes anónimas, que la NSA (la agencia de inteligencia de señales de EE. UU.) compartió con empresas de IA varias propuestas: que la gente de la industria que haga trabajo sensible de criptografía tenga una autorización de seguridad del gobierno (como la que se pide para manejar información clasificada), que la NSA vea antes que nadie los hallazgos importantes para romper cifrados, y que se limite la capacidad de los clientes comerciales de usar la IA para buscar debilidades en algoritmos de cifrado.",
+        "Reuters no pudo saber si las propuestas se convertirán en reglas obligatorias, quién las haría cumplir ni a quién alcanzarían. Según sus fuentes, Google, OpenAI y Anthropic ya frenaron su investigación de criptografía con IA a pedido de la agencia: Google en noviembre y Anthropic, según una fuente, desde octubre. Sería la restricción más fuerte a la criptografía en EE. UU. desde los intentos fallidos de controlarla en los años 90.",
+        "Sam Altman, jefe de OpenAI, dijo en un podcast que la criptografía es un tema enorme de seguridad nacional y que cree que el gobierno va a fijar las reglas de esa investigación. El especialista en ciberseguridad Christopher Soghoian advirtió que no funcionaría, porque empresas de otros países pueden seguir investigando libremente: no hay forma de tener el monopolio de la matemática, dijo. Tampoco queda claro si la NSA usaría los hallazgos para corregir fallas o para espiar.",
+        "La NSA, Anthropic y Google no respondieron a Reuters; OpenAI remitió a la declaración conjunta del 5 de diciembre, en la que ambas empresas dicen que frenar la investigación legítima no impide que otros países lleguen a lo mismo."
+      ],
+      "por_que_importa": "Es la continuación de la historia más grande de la semana: si avanza, el gobierno de EE. UU. tendría control directo sobre qué puede investigar la IA en un área científica entera, algo que casi no tiene antecedentes.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Reuters (vía HuffPost)", "url": "https://www.huffpost.com/entry/nsa-weighs-restrictions-cryptography-work_n_6b16765de4b0c02cc4eb7dfe", "tipo": "medio"},
+        {"nombre": "Reuters", "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/", "tipo": "medio"},
+        {"nombre": "Unite.AI", "url": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/", "tipo": "especialista"}
+      ]
+    },
+    {
+      "titulo": "Actualización: el fiscal de EE. UU. no ve delitos de Nvidia y Taiwán investiga envíos de servidores de IA a China",
+      "titulo_corto": "Nvidia: fiscal y Taiwán",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Todd Blanche dijo el 6 de diciembre que no hay evidencia de que Nvidia ni Jensen Huang violaran la ley. Ese mismo día, Taiwán anunció que coopera con EE. UU. para investigar servidores de IA desviados a China, y su Bolsa cayó.",
+      "detalle": [
+        "El fiscal general de EE. UU., Todd Blanche, pasó el domingo 6 de diciembre por varios programas de televisión. En Meet the Press (NBC) dijo que el Departamento de Justicia no tiene pruebas de que Nvidia esté violando las leyes penales y que, por lo que vio de las audiencias, no cree que la empresa ni su jefe, Jensen Huang, hayan cometido delitos. Según El País, también dijo que no hay indicios de que Huang sea un riesgo para la seguridad nacional. Aclaró que Justicia investiga a las empresas que hacen llegar servidores a China, algo que, según él, exige engañar a Nvidia. Sobre Alice Huang, la ejecutiva de Megaspeed con quien Huang admitió una relación, dijo no saber si es una espía. TechCrunch recuerda que Blanche fue abogado defensor de Donald Trump, aliado de Huang.",
+        "Ese mismo domingo, el Ministerio de Economía de Taiwán informó que trabaja con autoridades de EE. UU. para investigar posibles envíos ilegales de servidores de IA a China a través de terceros países, y que varios casos ya están en la Justicia, sin dar detalles. Nvidia dijo que revisa algunos envíos de productos controlados en Taiwán por posibles violaciones a las reglas de exportación.",
+        "El lunes 7, según Bloomberg citado por Seeking Alpha, la Bolsa de Taiwán llegó a caer 5% durante la jornada y TSMC (el mayor fabricante de chips del mundo) perdió más de 4%. Las empresas de tecnología pesan más del 70% del índice taiwanés."
+      ],
+      "por_que_importa": "La defensa del gobierno alivia la presión legal sobre Nvidia, pero la investigación en Taiwán muestra que el problema de los chips que llegan a China sigue abierto y ya golpea a los mercados de la cadena de suministro de la IA.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/us/2026-12-06/el-fiscal-general-de-ee-uu-dice-que-no-hay-indicios-de-que-jensen-huang-represente-un-riesgo-para-la-seguridad-nacional.html", "tipo": "medio"},
+        {"nombre": "Reuters (vía WTVB)", "url": "https://wtvbam.com/2026/12/06/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china/", "tipo": "medio"},
+        {"nombre": "Seeking Alpha (vía TradingView)", "url": "https://www.tradingview.com/news/seekingalpha:e436caa33094b:0-taiwan-shares-slide-as-nvidia-shipment-review-deepens-ai-concerns/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "La jefa del MI6 pide probar los modelos de IA antes de lanzarlos y advierte que su automejora es inminente",
+      "titulo_corto": "MI6 advierte sobre la IA",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "En un discurso del 5 de diciembre en Doha, Blaise Metreweli, jefa del espionaje británico, propuso que evaluadores independientes prueben todos los modelos de frontera antes de lanzarlos y planteó una línea directa con China para crisis de IA.",
+      "detalle": [
+        "Blaise Metreweli, jefa del MI6 (el servicio de inteligencia exterior del Reino Unido), habló el 5 de diciembre en el Foro de Doha, en Qatar. Dijo que la IA ya se usa para acelerar conflictos, para campañas de manipulación personalizadas y para ciberataques, y que los defensores corren para tapar vulnerabilidades que la propia IA encuentra. Advirtió que se viene un período de interrupciones informáticas amplias y que su servicio sigue riesgos catastróficos: armas químicas, biológicas o autónomas, ataques a infraestructura crítica y a la criptografía.",
+        "También afirmó que la automejora recursiva (cuando una IA ayuda a crear versiones mejores de sí misma) es inminente, y pidió que el compromiso de los laboratorios de mantener supervisión humana se vuelva concreto.",
+        "Sus propuestas: que evaluadores independientes accedan a todo modelo de frontera antes de su lanzamiento, incluidos los de pesos abiertos; que se priorice a los defensores cuando un modelo tenga capacidades ofensivas serias; y que siempre haya una persona responsable en las decisiones importantes. Comparó la inversión mundial en IA, más de £2 billones (millones de millones) por año, con los £80 millones anuales del instituto británico de seguridad de IA. Dijo que el Reino Unido buscará un acuerdo global durante su presidencia del G20 en 2027 y que el diálogo con China debería incluir líneas directas para crisis."
+      ],
+      "por_que_importa": "Que la jefa de un servicio de inteligencia pida en público pruebas obligatorias antes de lanzar modelos muestra que los gobiernos ya ven a la IA como un tema de seguridad nacional, no solo de tecnología.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Gobierno del Reino Unido: discurso de la jefa del MI6", "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "MiniMax lanza M4, un modelo chino gigante que corre en chips de Huawei y cuesta mucho menos que los de EE. UU.",
+      "titulo_corto": "MiniMax M4",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "Anunciado el 3 de diciembre, M4 tiene 2,74 billones de parámetros y memoria de un millón de tokens. Por ahora solo se usa pagando: la empresa promete liberar los pesos en unas semanas.",
+      "detalle": [
+        "La empresa china MiniMax presentó el 3 de diciembre M4, un modelo de tipo MoE (mezcla de expertos: solo una parte del modelo trabaja en cada paso) con 2,74 billones de parámetros en total y unos 66.000 millones activos por palabra. Puede leer hasta un millón de tokens (unidades de texto) de una vez y entiende imágenes.",
+        "Está optimizado para chips chinos, como el Ascend 950DT de Huawei y los de T-Head, de Alibaba, una forma de esquivar las restricciones de EE. UU. a los chips de Nvidia. Cuesta US$ 0,80 por millón de tokens de entrada y US$ 3,10 de salida; según VentureBeat, la salida es unas 6,5 veces más barata que Claude Opus 5.5.",
+        "MiniMax dice que M4 tiene el mejor resultado entre los modelos abiertos en 27 de 30 benchmarks (pruebas estandarizadas para comparar modelos), pero reconoce que todavía queda una brecha importante con los mejores modelos de EE. UU. Por ejemplo, en una prueba de tareas largas de programación saca 44 puntos contra 72,5 de Claude Opus 5.5. Todas las cifras son de la empresa.",
+        "Los pesos (el archivo del modelo para descargarlo y correrlo por cuenta propia) todavía no salieron: MiniMax dice que los publicará tras evaluaciones de seguridad, dentro de las próximas semanas."
+      ],
+      "por_que_importa": "Muestra que China puede entrenar y servir modelos casi de punta con chips propios y a precios muy bajos, lo que presiona los precios de toda la industria.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "MiniMax", "url": "https://www.minimax.io/blog/m4", "tipo": "oficial"},
+        {"nombre": "VentureBeat", "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Anthropic: casi 10% de las charlas con Claude fueron sobre política el día de las elecciones de EE. UU.",
+      "titulo_corto": "Claude y las elecciones",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "oficial",
+      "breve": "En un informe del 3 de diciembre, Anthropic cuenta cómo se usó Claude en las elecciones de medio término: la gente pidió más ayuda para decidir su voto en cargos poco conocidos, como jueces, que en el Senado.",
+      "detalle": [
+        "Anthropic publicó el 3 de diciembre un análisis de cómo se usó Claude durante las elecciones de medio término de EE. UU. El día de la votación, cerca de 9,6% de las conversaciones de usuarios estadounidenses en Claude.ai tocaron temas políticos y 5,3% fueron sobre las elecciones, lo más alto que la empresa registró en una elección.",
+        "La mayoría buscaba información práctica: cómo registrarse, qué documento llevar o qué piensa cada candidato. Pero el pedido de ayuda para elegir cambió mucho según el cargo: en conversaciones sobre jueces, 73% pedía ayuda para sopesar opciones; sobre cargos locales, 53%; sobre el Senado, solo 11%. Es decir, la gente recurre más a la IA donde hay menos información en los medios.",
+        "La empresa dice que bloqueó cientos de cuentas por intentar usos prohibidos, como armar sitios de noticias locales falsos, inventar notas y guiones para canales con publicidad, crear perfiles falsos en redes o escribir publicidad encubierta para influencers. Según Anthropic, casi todo tuvo poco alcance. Como medidas, Claude mostró un aviso hacia el servicio TurboVote y, la noche de la elección, resultados en vivo de la agencia AP."
+      ],
+      "por_que_importa": "Es uno de los primeros datos concretos sobre cómo la gente usa los chatbots para votar, y muestra que la IA ya llena huecos de información en decisiones cívicas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Anthropic", "url": "https://www.anthropic.com/research/2026-midterms", "tipo": "oficial"},
+        {"nombre": "The Decoder", "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/", "tipo": "especialista"}
+      ]
+    },
+    {
+      "titulo": "Según Bloomberg, Apple analiza crear una tienda de aplicaciones para agentes de IA",
+      "titulo_corto": "Apple y tienda de agentes",
+      "categoria": "Empresas",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Bloomberg, Apple discutió internamente armar un App Store para agentes de IA de otras empresas que funcionen con Siri. Apple no lo confirmó y no hay fecha.",
+      "detalle": [
+        "Según el periodista Mark Gurman, de Bloomberg, Apple tuvo discusiones internas sobre crear un App Store para agentes de IA (programas que hacen tareas de varios pasos por su cuenta). The Verge, que retomó el dato, recuerda que Apple trabaja en convertir a Siri en un chatbot capaz de actuar y en conectarla con servicios de terceros, y que ya se especulaba con una sección propia para esas extensiones; lo nuevo es que la idea podría ir más allá, hacia un mercado de agentes.",
+        "La idea encaja con otro proyecto: según Bloomberg en noviembre, Apple desarrolla su propio agente, en una etapa temprana, que podría llegar recién a fines de 2027. El trasfondo es que los agentes que usan las apps por el usuario podrían quitarle negocio al App Store, una de las grandes fuentes de ingresos de Apple.",
+        "Apple no hizo comentarios. Que la empresa lo discuta no significa que vaya a lanzarlo pronto."
+      ],
+      "por_que_importa": "Si Apple abre una tienda de agentes, decidiría qué asistentes de IA pueden actuar en cientos de millones de iPhones y con qué reglas, como hoy pasa con las apps.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store", "tipo": "medio"},
+        {"nombre": "Crypto Briefing", "url": "https://cryptobriefing.com/apple-app-store-ai-agents-bloomberg/", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Universal Robots suma a sus cobots una visión 3D con IA que aprende una pieza desde su CAD en menos de 10 minutos",
+      "titulo_corto": "Visión 3D con IA en cobots",
+      "categoria": "Robótica",
+      "veracidad": "oficial",
+      "breve": "Anunciado el 24 de noviembre, el software de Inbolt ahora corre dentro del controlador de los robots colaborativos de Universal Robots: usa el modelo CAD de la pieza para ubicarla y corregir la trayectoria del brazo.",
+      "detalle": [
+        "Universal Robots (UR), el mayor fabricante de cobots (robots colaborativos, que trabajan al lado de personas), anunció el 24 de noviembre en la feria SPS de Núremberg que el software de visión 3D de la francesa Inbolt corre directamente en el controlador CB7 de su generación 7, sin una computadora industrial aparte. The Robot Report lo detalló el 4 de diciembre.",
+        "Cómo funciona: una cámara 3D en la muñeca del robot mira la pieza y la IA compara lo que ve con el modelo CAD para saber dónde está y cómo está girada. Con eso corrige la trayectoria que se le enseñó al robot, lo que reduce la necesidad de dispositivos de sujeción de precisión. El entrenamiento usa solo el archivo CAD, sin juntar ni etiquetar fotos, y tarda menos de 10 minutos por pieza.",
+        "Según UR, la repetibilidad de la ubicación es de 0,5 a 0,7 mm con la pieza quieta, y un mismo programa puede alternar entre más de 80 piezas distintas. En una estación de ajuste de motores de Stellantis, las fallas de ajuste bajaron 91%, con medio segundo de procesamiento por motor. Sirve para atornillar, alimentar máquinas, cargar racks o despaletizar.",
+        "Las cifras son de las empresas. Funciona en piezas que llegan en una orientación más o menos repetible, no en piezas mezcladas al azar."
+      ],
+      "por_que_importa": "Muestra un uso concreto del CAD más allá del diseño: el mismo modelo que se dibuja en SolidWorks sirve para que un robot reconozca la pieza en planta. La tolerancia de 0,5 mm da una idea de qué precisión se puede esperar hoy.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Universal Robots", "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-and-inbolt-make-ai-powered-3d-vision-guidance-easier-to-deploy-and-scale-with-native-gen-7-robot-integration", "tipo": "oficial"},
+        {"nombre": "The Robot Report", "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/", "tipo": "medio"}
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Recolector: 60 notas, 0 videos de Jon y 3 errores (TechXplore Ingeniería 404, Google Noticias CAD y simulación 503, Meta AI 503); YouTube no figura entre los errores, así que no hay video nuevo de Jon y no se revisó el feed. No se pudieron abrir reuters.com, theguardian.com, bbc.co.uk, livemint.com, forbes.com, business-standard.com ni x.com. La exclusiva de Reuters sobre la NSA se leyó en la reproducción de HuffPost (texto completo con firma de Reuters) y se marca sin_confirmar porque las propuestas tienen una sola fuente original; la cita de Altman sale del mismo texto. La noticia de Taiwán se leyó en la copia de Reuters de WTVB; la caída de la Bolsa de Taiwán viene de Bloomberg vía Seeking Alpha (no se halló cierre confirmado; un sitio menor da -5,07%, no se usó). Apple: The Verge bloqueado, se usó el texto de su feed más Crypto Briefing; sin confirmación de Apple. Descartadas: Anything cierra su creador de apps (solo TechCrunch), Pangram (solo TechCrunch), Tidal borra 29 millones de canciones (anunciado a fines de noviembre y mencionado el 6/12), ensayo de Nadella (solo Xataka, no se pudo leer el original), Reino Unido rechaza ley de IA (no se pudo leer la entrevista de la BBC), estudio del MIT sobre muertes por centros de datos (publicado el 19/11), OpenAI Foundation US$ 100 millones (3/12, menor), ley de California de atención humana (firmada en septiembre), Etsy (noviembre), FBI/Artex (cubierto el 5/12). Ingeniería: UH Mānoa y tensión superficial no se pudo verificar; vehículos autónomos de USF sin datos concretos; acústica, microrobots y celdas de combustible ya cubiertos. No se encontraron textos con instrucciones sospechosas."
+}
