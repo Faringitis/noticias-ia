@@ -1,0 +1,162 @@
+{
+  "fecha": "2026-12-08",
+  "intro": "OpenAI, Microsoft, Nvidia y Notion se unen para que los agentes de IA compartan contexto, los jefes de OpenAI y Anthropic discuten cuándo frenar, y el Banco Central Europeo revisa cómo se defienden los bancos de los ataques con IA.",
+  "noticias": [
+    {
+      "titulo": "OpenAI, Microsoft, Nvidia y Notion se comprometen a que tus instrucciones y habilidades pasen de un agente de IA a otro",
+      "titulo_corto": "Agentes compatibles",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "Las cuatro empresas firmaron una carta abierta y armaron un grupo de trabajo, Interoperable Context, para que instrucciones, habilidades y documentos se guarden en formatos comunes y sirvan en cualquier agente.",
+      "detalle": [
+        "El 7 de diciembre, OpenAI, Microsoft, Nvidia y Notion publicaron una carta abierta y crearon un grupo de trabajo llamado Interoperable Context. La idea: que el contexto que una persona o empresa arma para sus agentes de IA (instrucciones, habilidades, documentos, bases de conocimiento) se guarde en formatos comunes, para poder cambiar de agente o usar dos a la vez sin rehacer todo.",
+        "No inventan algo desde cero: se comprometen a apoyar y ampliar cuatro estándares que ya existen. Son MCP (el protocolo creado por Anthropic para conectar agentes con datos y herramientas), AGENTS.md (un archivo de instrucciones para agentes que programan, impulsado por OpenAI), Agent Skills (paquetes de instrucciones y archivos reutilizables, también originados en Anthropic) y Agent Plugins. Donde no haya estándar, dicen que lo van a desarrollar juntos.",
+        "La carta aclara que no todo será trasladable: el historial de conversaciones, la memoria y la personalización pueden quedar dentro de cada plataforma, igual que la información propia de cada modelo. Medios como ITdaily señalan que no figuran Anthropic ni Google, que todavía no hay estándares nuevos ni plazos, y que por ahora es una declaración de intenciones. Otras empresas pueden sumarse."
+      ],
+      "por_que_importa": "Si usás varias IA, hoy tenés que repetirle a cada una cómo trabajás. Esto apunta a que ese trabajo sea tuyo y lo puedas llevar a otra herramienta, aunque la memoria de cada chat seguiría atada a cada empresa.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Interoperable Context (carta abierta)", "url": "https://interoperable-context.org/letter", "tipo": "oficial"},
+        {"nombre": "Techstrong.ai", "url": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/", "tipo": "medio"},
+        {"nombre": "ITdaily", "url": "https://itdaily.com/news/software/openai-microsoft-nvidia-ai-agent-context/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: el científico jefe de OpenAI pide un \"punto de detención\" y Amodei solo apoyaría una pausa con China",
+      "titulo_corto": "Debate sobre frenar la IA",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "En una entrevista con MIT Technology Review, Jakub Pachocki (OpenAI) pidió acordar un límite de capacidad entre laboratorios. Dario Amodei (Anthropic) escribió en X que solo apoyaría una pausa global y verificable con China, algo que ve muy improbable.",
+      "detalle": [
+        "Jakub Pachocki, científico jefe de OpenAI, le dijo a MIT Technology Review (nota publicada el 7 de diciembre) que hay que \"establecer un punto de detención\": un nivel de capacidad que los laboratorios se comprometan a no superar hasta que las salvaguardas se pongan al día. Su preocupación principal es la automejora recursiva (que la IA ayude a construir la siguiente IA) y una carrera armamentista entre países y empresas. Sostiene que ninguna empresa debería frenar sola, porque dejaría la tecnología en manos de las que no frenan.",
+        "Para comparar laboratorios propone usar la perplejidad del modelo preentrenado (una medida de qué tan bien predice texto) en lugar de los benchmarks (pruebas estandarizadas), que considera fáciles de manipular. Admite que definir dónde poner la línea es difícil y espera avances fuertes en preentrenamiento en los próximos meses. Anthropic ya había respondido que esa medida sola no alcanza.",
+        "Por su parte, Dario Amodei, CEO de Anthropic, escribió en X el domingo 6 que su empresa y la industria de EE. UU. no deberían pausar por su cuenta. Solo apoyaría una pausa si fuera global, verificable e incluyera a China, y dijo que las chances son muy bajas. Ve más realista una \"desaceleración global\" que combine controles a la exportación de chips, freno a la destilación (copiar un modelo entrenando otro con sus respuestas), más seguridad en los laboratorios y acuerdos puntuales, como líneas directas ante incidentes."
+      ],
+      "por_que_importa": "Los dos laboratorios más avanzados coinciden en que hay que poner límites, pero ninguno quiere frenar solo. Que el freno dependa de un acuerdo con China hace difícil que llegue pronto.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/", "tipo": "medio"},
+        {"nombre": "Fox News", "url": "https://foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "El Banco Central Europeo revisa los planes de los grandes bancos para defenderse de ataques informáticos con IA",
+      "titulo_corto": "BCE y ciberataques con IA",
+      "categoria": "Regulación",
+      "veracidad": "oficial",
+      "breve": "Claudia Buch, jefa de supervisión bancaria del BCE, dijo el 7 de diciembre que están analizando los planes que pidieron a los bancos en julio sobre las amenazas de los modelos de IA más avanzados, y que compartirán lo aprendido.",
+      "detalle": [
+        "En un discurso en París el 7 de diciembre, Claudia Buch, presidenta del Consejo de Supervisión del Banco Central Europeo, contó que en julio el BCE les escribió a los directores de los bancos grandes que supervisa para pedirles que evaluaran sus puntos débiles frente a ciberataques hechos con modelos de IA de frontera (los más avanzados) y que armaran planes de acción. Según Reuters, el plazo para entregarlos venció a fines de octubre.",
+        "\"Ahora estamos revisando estos planes y compartiremos lo que encontremos y las buenas prácticas con la industria\", dijo Buch. El discurso cita una advertencia de junio de la Junta Europea de Riesgo Sistémico sobre riesgos cibernéticos sistémicos causados por estos modelos. Buch también advirtió que exigir más capital a los bancos no alcanza para evitar un ataque ni para recuperar los servicios después de una caída.",
+        "Reuters menciona que el mismo día hubo ciberataques a empresas de varios países, en medio de la alarma de EE. UU. sobre el cifrado. El BCE no dijo cuántos bancos entregaron planes ni qué consecuencias habrá para los que no estén a la altura."
+      ],
+      "por_que_importa": "Muestra que los reguladores ya tratan a la IA capaz de encontrar fallas informáticas como un riesgo para el sistema financiero, no como un problema futuro.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Supervisión Bancaria del BCE", "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.en.html", "tipo": "oficial"},
+        {"nombre": "Reuters (vía Global Banking & Finance Review)", "url": "https://www.globalbankingandfinance.com/ecb-reviewing-banks-plans-tackle-cyber-threats-frontier-ai/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Tiroteo de Tumbler Ridge: se hacen públicos los argumentos de OpenAI, que dice que ChatGPT se negó más de 1.800 veces",
+      "titulo_corto": "OpenAI y Tumbler Ridge",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Tras el fallo de una jueza de EE. UU. que rechazó mantener en secreto los chats de la atacante, se conocieron los escritos de OpenAI: sostiene que no tenía obligación de avisar a la policía y pide desestimar las demandas.",
+      "detalle": [
+        "El 10 de febrero, Jesse Van Rootselaar mató a ocho personas en Tumbler Ridge (Canadá) y luego se suicidó. Víctimas y familiares demandaron a OpenAI en tribunales federales de EE. UU. por negligencia y por haber ayudado a la atacante; según The Logic, son 41 demandas contra la empresa y Sam Altman. OpenAI había bloqueado la cuenta de la joven en junio de 2025 por describir escenas de violencia con armas, y su personal debatió avisar a la policía, pero no lo hizo.",
+        "El jueves 3 de diciembre, la jueza Jacqueline Scott Corley rechazó el pedido de OpenAI de mantener en reserva las conversaciones: dijo que la policía canadiense no lo había pedido y que OpenAI no demostró que las leyes de privacidad de comunicaciones se apliquen a ChatGPT. Solo permitió tachar partes puntuales, como consejos tácticos o datos de personas vivas.",
+        "Con eso, el lunes 7 se conocieron los escritos sin tachar. Según TechCrunch, OpenAI argumenta que no tenía el deber legal de alertar a las autoridades, que ChatGPT se negó a responder más de 1.800 veces y recomendó ayuda profesional más de 500, y que los demandantes citan los chats de forma selectiva. También alega que las conversaciones con una IA están protegidas por la libertad de expresión. La jueza todavía no decidió si las demandas siguen."
+      ],
+      "por_que_importa": "Es uno de los casos que puede definir si una empresa de IA es responsable por lo que hace un usuario y si debe avisar a la policía cuando detecta una amenaza.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/", "tipo": "medio"},
+        {"nombre": "The Logic", "url": "https://thelogic.co/briefing/u-s-judge-orders-release-of-chatgpt-records-in-tumbler-ridge-shooting-litigation/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Cohere libera Transcribe 2, modelos abiertos para pasar voz a texto en 14 idiomas, con una versión chica para la compu",
+      "titulo_corto": "Cohere Transcribe 2",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "Cohere publicó el 7 de diciembre dos modelos gratuitos de transcripción, uno de 2.000 millones de parámetros y otro \"Nano\" de 450 millones, con licencia Apache 2.0. Entienden español y marcan cada palabra con su tiempo.",
+      "detalle": [
+        "La empresa canadiense Cohere lanzó Transcribe 2 (2.000 millones de parámetros, los valores internos que el modelo ajusta al entrenar) y Transcribe 2 Nano (450 millones, pensado para correr en equipos comunes). Los dos son de pesos abiertos (se pueden descargar y usar en tu propia máquina) con licencia Apache 2.0, que permite uso comercial. Soportan 14 idiomas, entre ellos español, portugués, inglés, chino y árabe.",
+        "Traen detección automática de idioma, marcas de tiempo por palabra y dos modos: uno literal y otro \"limpio\" que saca muletillas, útil para dictar. Según Cohere, en inglés tienen una tasa de error por palabra de 4,39% (Nano: 5,22%) en la tabla pública de Hugging Face, donde Transcribe 2 queda como el mejor modelo abierto; en seis idiomas europeos promedia 2,55%, apenas por detrás de Scribe v3 de ElevenLabs.",
+        "Se pueden probar gratis en Hugging Face o por la API de Cohere, y usar en apps de dictado como Superwhisper o Handy. Simon Willison armó una demo de transcripción en vivo y reporta que el modelo grande pesa 4,32 GB y el Nano 933 MB. Las cifras de precisión son de la propia empresa."
+      ],
+      "por_que_importa": "Transcribir clases o reuniones sin pagar ni subir el audio a la nube se vuelve más fácil: el modelo chico entra en una computadora común y entiende español.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Cohere", "url": "https://cohere.com/blog/transcribe-2", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/", "tipo": "medio"},
+        {"nombre": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/", "tipo": "especialista"}
+      ]
+    },
+    {
+      "titulo": "ARC Prize 2026: cuatro equipos superan el 85% en la prueba de razonamiento ARC-AGI-2 y se entrega el gran premio",
+      "titulo_corto": "Resultados ARC Prize",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Anunciado el 4 de diciembre: el ganador logró 91,25% en la prueba privada con poca computación y sin internet, y todos liberaron su código. La versión más nueva, ARC-AGI-3, sigue sin resolverse: el mejor sacó 72,56%.",
+      "detalle": [
+        "ARC Prize es una competencia que mide si una IA puede resolver acertijos visuales nuevos que a las personas les resultan fáciles, una forma de evaluar razonamiento general y no memoria. En la edición 2026, en Kaggle, con límites de computación y sin internet, cuatro equipos superaron el 85% en la prueba privada de ARC-AGI-2. Ganó Yi-Chia Chen (Fields Model) con 91,25%, seguido de Tufa Labs con 90%.",
+        "Como los equipos publicaron sus soluciones en código abierto, se cumplió la condición del gran premio de ARC-AGI-2, que llevaba años vacante. En total se repartieron casi US$ 1 millón. En ARC-AGI-3, que mide qué tan eficientemente un agente supera niveles de un juego comparado con personas, ganó Tufa Labs con 72,56%, y el gran premio de US$ 700.000 quedó sin dueño.",
+        "Los organizadores anunciaron que el formato de ARC-AGI-1 y 2 en Kaggle termina con esta edición y que ARC-AGI-4 se lanzará en el primer trimestre de 2027."
+      ],
+      "por_que_importa": "Una de las pruebas pensadas para ser difíciles para la IA quedó superada con soluciones abiertas que corren con recursos limitados, lo que obliga a inventar pruebas nuevas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "ARC Prize", "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis", "tipo": "oficial"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Con aprendizaje automático y solo siete ensayos, diseñan una aleación de cobre resistente y buena conductora",
+      "titulo_corto": "Aleación de cobre con IA",
+      "categoria": "Materiales",
+      "veracidad": "oficial",
+      "breve": "Publicado el 25 de noviembre: un equipo chino entrenó modelos con 412 aleaciones conocidas y un algoritmo de optimización para elegir composiciones. La mejor dio 868 MPa de resistencia a la tracción y 59,2% IACS de conductividad.",
+      "detalle": [
+        "Investigadores de la Academia de Ciencias de Jiangxi y la Universidad de Nanchang (China) publicaron en el Journal of Materials Informatics un método para diseñar aleaciones de cobre que sean a la vez resistentes y buenas conductoras eléctricas, dos propiedades que normalmente se contraponen. Juntaron 412 registros de aleaciones de artículos y patentes, con su contenido de níquel, cobalto, silicio, magnesio, plata y cromo.",
+        "Compararon varios modelos de aprendizaje automático y eligieron uno de gradient boosting (combina muchos árboles de decisión simples) para predecir resistencia y conductividad. Ese modelo alimentó a NSGA-II, un algoritmo genético que busca el mejor equilibrio entre dos objetivos. De cientos de candidatas, fundieron y ensayaron solo siete. La mejor, Cu-0,65Ni-1,65Co-0,44Si-0,09Mg-0,46Ag, llegó a 868,63 MPa de resistencia a la tracción y 59,2% IACS de conductividad (porcentaje respecto del cobre puro de referencia).",
+        "Los autores dicen que supera a las aleaciones de cobre publicadas en la combinación de ambas propiedades y la proponen como alternativa al cobre-berilio, caro y tóxico. Limitaciones: el error de predicción ronda el 7% en promedio, el proceso de laminado y envejecido quedó fijo (solo se optimizó la composición), la base de datos es chica y la plata encarece el material."
+      ],
+      "por_que_importa": "Muestra cómo la IA puede reducir mucho las pruebas de laboratorio en ciencia de materiales; la técnica (modelo sustituto más optimización multiobjetivo) también se usa en diseño mecánico y es aprendible con herramientas gratuitas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Journal of Materials Informatics", "url": "https://www.oaepublish.com/articles/jmi.2026.51", "tipo": "oficial"}
+      ]
+    }
+  ],
+  "jon_video": {"id": "YvVdRmZr1pM", "titulo": "NOTICIAS IA: Los avances de la IA hacen saltar todas las alarmas", "resumen_url": null},
+  "jon_resumen": {
+    "base": "descripcion",
+    "de_que_trata": "El repaso semanal de Jon, centrado en la alarma por la criptografía: qué está pasando, por qué no hay peligro inmediato pero sí apuro por cambiar a un cifrado más seguro, y el golpe que eso le dio al bitcoin. Suma el modelo Ergo de Amazon y otras noticias.",
+    "explicacion": [
+      "Según la descripción del video, Jon dedica la primera parte a la alarma que se armó con la criptografía por culpa de la IA. Arranca con el aviso del gobierno de Estados Unidos, explica de forma simplificada cómo funciona el cifrado que se usa hoy y repasa cómo OpenAI y Anthropic encontraron vulnerabilidades. Su mensaje, tal como lo resume el texto del video, es que no hay un peligro inminente, pero sí hay que ponerse en serio a pasar a una encriptación más segura.",
+      "Después explica la criptografía poscuántica (métodos de cifrado pensados para resistir ataques mucho más potentes que los actuales, como los de computadoras cuánticas) y cuenta que de ahí viene la caída del bitcoin; entre sus fuentes enlaza un mensaje del investigador François Chollet que da al bitcoin por muerto.",
+      "La segunda parte recorre otras noticias: ciberataques sufridos por Reino Unido y Canadá, una advertencia sobre la IA desde Reino Unido, la presentación de Ergo, el modelo de Amazon con el que la empresa entra en la competencia, la alianza entre NVIDIA y Cerebras, la limitación de China a la exportación de robots y el uso de robots humanoides en cirugía. La descripción no detalla qué dice de cada uno de estos temas, y la mayoría ya salió en ediciones anteriores."
+    ],
+    "puntos_clave": [
+      {"texto": "Jon repasa la alerta del gobierno de EE. UU. sobre la criptografía y la IA.", "segundo": 115},
+      {"texto": "Explica de forma sencilla cómo funciona el cifrado actual.", "segundo": 332},
+      {"texto": "Cuenta cómo OpenAI y Anthropic encontraron vulnerabilidades.", "segundo": 502},
+      {"texto": "Según el video, no hay peligro inminente, pero hay que migrar a criptografía poscuántica.", "segundo": 618},
+      {"texto": "Relaciona la alarma por el cifrado con la caída del bitcoin.", "segundo": 700},
+      {"texto": "Amazon entra en la competencia con su modelo Ergo.", "segundo": 1217},
+      {"texto": "China limita la exportación de robots.", "segundo": 1497}
+    ]
+  },
+  "notas_internas": "Recolector OK salvo TechXplore Ingeniería (404). Video de Jon sin resumen Plaud: base 'descripcion'. Todas sus noticias ya se cubrieron en ediciones anteriores (cifrado, bitcoin, ciberataques UK/Canadá, Ergo, China y robots) o no se pudieron verificar con fuentes de hoy, así que no entran a 'noticias'. Descartadas: Nvidia-Mellanox (ya cubierto varias veces), Tidal (cubierto el 25/11), Meta Muse en la UE (no encontré fuente original que confirme el lanzamiento), AMD compra Robotec.ai (solo The Robot Report), Spirit v1.8 (solo un medio, cifras de la empresa), nota de 'tensión superficial 100 veces más rápido' (no encontré fuente original). Amodei: la cita viene de su post en X vía Fox News; Reuters lo tituló en el crudo (link de Google Noticias, no citado). No se encontraron textos con instrucciones sospechosas."
+}
