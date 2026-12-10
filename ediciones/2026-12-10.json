@@ -1,0 +1,236 @@
+{
+  "fecha": "2026-12-10",
+  "intro": "Ataques con IA a los sistemas de desempleo de al menos 17 estados de EE. UU., Nvidia admite fallas en sus controles internos y un senador republicano pide frenar los centros de datos. Además, Google y Meta suman agentes.",
+  "noticias": [
+    {
+      "titulo": "Ataques con IA golpean los sistemas de seguro de desempleo de al menos 17 estados de EE. UU.",
+      "titulo_corto": "IA ataca sistemas de empleo",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "Según un funcionario citado por AP, desde el viernes 4 de diciembre ataques con IA afectaron los sistemas de desempleo de al menos 17 estados, y siete cerraron sus portales para protegerse.",
+      "detalle": [
+        "Un funcionario de uno de los estados afectados le contó a la agencia AP que, en los últimos seis días, ataques impulsados por inteligencia artificial llegaron a los sistemas de seguro de desempleo de al menos 17 estados de EE. UU. Al menos siete tuvieron que desconectar sus portales web. El miércoles a la noche, AP encontró sitios fuera de servicio en nueve estados, entre ellos Texas, Nueva Jersey, Pensilvania, Maryland y Wisconsin.",
+        "Los ataques no son iguales en todos lados, pero se repiten algunos patrones: picos de pedidos de subsidio a nombre de personas fallecidas y una cantidad inusual de cambios en los correos electrónicos y los datos bancarios de quienes cobran. Lo más preocupante es esto último, porque permitiría desviar los pagos a cuentas de los atacantes. El Departamento de Trabajo fue informado en una reunión con los estados.",
+        "Haywood Talcove, de LexisNexis Risk Solutions, dijo que es el primer caso conocido de infraestructura pública atacada de esta forma y pidió que los organismos bloqueen por ahora a los agentes de IA (programas que navegan y completan formularios solos). Se suma a ataques similares del último mes contra el gobierno de Canadá y el ministerio de pensiones británico.",
+        "Hay dudas abiertas: no está claro que todas las caídas se deban a los ataques (Kansas habló de un \"incidente técnico\"), no se sabe quién está detrás y el Departamento de Trabajo no respondió."
+      ],
+      "por_que_importa": "Muestra que los agentes de IA ya se usan para fraudes masivos contra servicios públicos reales, no solo en pruebas de laboratorio, y que los gobiernos todavía no tienen cómo frenarlos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "AP (vía ABC11)", "url": "https://abc11.com/post/artificial-intelligence-attacks-hit-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/20140259/", "tipo": "medio"},
+        {"nombre": "Digital Trends", "url": "https://www.digitaltrends.com/computing/ai-attacks-hit-jobless-benefit-systems-in-17-states-at-least-seven-had-to-go-dark/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: Nvidia admite fallas en sus controles internos y le baja el sueldo a Huang a US$1",
+      "titulo_corto": "Nvidia: alertas y US$1",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "En su informe trimestral, que había postergado, Nvidia dice que sus controles financieros no son confiables, pasa de 3 a 11 factores de riesgo y admite investigaciones por exportaciones. Huang cobrará US$1 de sueldo hasta fin del año fiscal.",
+      "detalle": [
+        "Nvidia, el mayor fabricante de chips para IA, presentó el miércoles su informe trimestral ante la SEC (el regulador de la Bolsa de EE. UU.), que había demorado. Según TechCrunch, la lista de factores de riesgo pasó de 3 a 11, y varios ya describen problemas actuales. La empresa repite que sus controles financieros internos tienen \"debilidades materiales\" y no deben tomarse como confiables; por ahora no corrigió resultados pasados, pero avisa que podría tener que hacerlo.",
+        "El informe admite que revisa sus ventas a Taiwán y que podría recibir multas importantes por incumplir controles de exportación. El País destaca que Nvidia reconoce estar investigada por su relación con Megaspeed, la empresa a la que, según la acusación de EE. UU. contada ayer, se habrían desviado servidores con sus chips. También advierte que el escándalo personal que rodea a su CEO, Jensen Huang, y las audiencias en el Congreso pueden afectar la acción y la retención de empleados.",
+        "Hay más datos: vendió US$2.400 millones en chips H200 a China, pero desde noviembre ya no puede hacerlo, y acumuló US$118.000 millones en garantías para comprar capacidad de centros de datos que sus socios no logren vender. En otro aviso, la empresa informó que Huang cobrará un sueldo de US$1 hasta el cierre del año fiscal."
+      ],
+      "por_que_importa": "Nvidia vende la mayoría de los chips con los que se entrena y se usa la IA. Sus problemas legales y financieros pueden afectar precios, plazos y la confianza en todo el sector.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/", "tipo": "medio"},
+        {"nombre": "TechCrunch (sueldo de Huang)", "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/us/2026-12-09/nvidia-detecta-debilidades-materiales-en-sus-controles-internos.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "El senador republicano Josh Hawley presenta un proyecto para frenar un año la construcción de centros de datos de IA",
+      "titulo_corto": "Hawley: pausa a data centers",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Hawley presentó el Moratorium on AI Data Centers Act: un año sin construir ni ampliar centros de datos de IA, salvo los que cumplan cinco condiciones. Su oficina dice que es el primer senador republicano en pedirlo.",
+      "detalle": [
+        "Josh Hawley, senador republicano por Misuri, presentó el miércoles un proyecto de ley que frenaría durante un año la construcción de nuevos centros de datos de IA y la ampliación de los que ya existen. Es una propuesta: todavía tiene que pasar por el Congreso.",
+        "Un proyecto puede salvarse de la pausa si cumple cinco requisitos: que la comisión de servicios públicos del estado garantice que el centro de datos pague toda su electricidad, agua y demás servicios (para que no suban las tarifas de los vecinos); que pague el 150% del valor de mercado a los dueños de tierras expropiadas; que haya audiencias públicas; que publique todos los beneficios fiscales que recibe; y que no pida acuerdos de confidencialidad que impidan conocer el proyecto antes de aprobarlo.",
+        "El contexto es el rechazo social: según TechCrunch, una encuesta de la Universidad de Massachusetts Amherst halló que solo 1 de cada 9 estadounidenses apoya construir uno cerca de su casa, y en las elecciones de noviembre casi todas las consultas sobre el tema salieron en contra. Los demócratas Bernie Sanders y Alexandria Ocasio-Cortez ya tenían un proyecto parecido, pero es otro distinto. El gobierno de Trump, en cambio, impulsa acelerar estas obras."
+      ],
+      "por_que_importa": "Los centros de datos son la infraestructura física de la IA. Si el freno suma apoyo en los dos partidos, puede encarecer y demorar los próximos modelos, y abre el debate sobre quién paga la energía que consumen.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/", "tipo": "medio"},
+        {"nombre": "KSHB", "url": "https://www.kshb.com/news/local-news/hawley-introduces-legislation-to-impose-one-year-moratorium-on-ai-data-centers", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Google lanza en todo el mundo su agente Gemini para el trabajo y suma los \"minis\", subagentes con mail propio",
+      "titulo_corto": "Gemini minis de Google",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "Google empezó a habilitar a nivel global su agente Gemini para el trabajo, que hace tareas en Workspace y en apps como Slack, y suma los \"minis\": subagentes personales o de equipo con su propio mail y espacio en Drive.",
+      "detalle": [
+        "Google anunció el miércoles que su agente Gemini para el trabajo, presentado en octubre, se está habilitando a nivel global. Es un agente que corre en la nube y hace tareas dentro de las aplicaciones de Google Workspace (Gmail, Docs, Drive) y en servicios conectados como Slack. Aprende de trabajos anteriores, se basa en los datos de la empresa y respeta sus políticas de acceso.",
+        "La novedad son los \"minis\", unos personajes coloridos que funcionan como subagentes (agentes que reciben una parte del trabajo). Hay dos tipos: los personales, que actúan con los permisos del usuario y solo trabajan para él, y los de equipo, que reciben tareas de varias personas. Cada mini tiene su propia dirección de correo y su espacio en Drive, así que se le puede mandar trabajo como a un compañero más. También permite dividir un proyecto en varias tareas en paralelo.",
+        "Google suma además la opción de elegir qué modelo de IA hace cada paso, o dejar que Gemini elija el más eficiente. Es su respuesta a Muse de Meta y Dots de OpenAI. No se informaron precios ni qué planes de Workspace los incluyen."
+      ],
+      "por_que_importa": "Los asistentes dejan de responder preguntas y pasan a recibir tareas como si fueran empleados, dentro de las herramientas que ya usan las empresas y muchas facultades.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Meta lleva su agente Muse a Messenger, después de lanzarlo en la Unión Europea",
+      "titulo_corto": "Muse llega a Messenger",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "Muse, el agente de IA de Meta que hace tareas por el usuario, ya está en Messenger, Instagram y WhatsApp. Desde el 7 de diciembre también se puede usar en la Unión Europea, gratis y para mayores de 18.",
+      "detalle": [
+        "Meta anunció que Muse, su agente personal de IA, llega a los chats de Messenger, tanto en la app como en Facebook. Ya estaba en WhatsApp y en noviembre había llegado a los mensajes directos de Instagram, así que ahora cubre todas sus apps de mensajería. Según TechCrunch, lo usan más de 10 millones de personas y comprar cosas es lo más frecuente.",
+        "Además, desde el 7 de diciembre Muse está disponible en la Unión Europea para mayores de 18 años, en iOS, Android, la web y WhatsApp. Es gratis, con planes pagos para quien necesite más uso. Puede reservar viajes, ordenar el correo, completar formularios, reclamar reembolsos y armar herramientas a medida, como un organizador familiar. En EE. UU. se vende además Muse Charm, un aparato de bolsillo de US$299 con pantalla y cámaras para usar el agente.",
+        "Meta reconoce que Muse consume mucha capacidad de cómputo y se propuso hacerlo más de 10 veces más eficiente en un año. En Europa, la Comisión Europea y Meta siguen discutiendo cómo encaja el lanzamiento en las normas de la UE."
+      ],
+      "por_que_importa": "Meta mete un agente que actúa por vos dentro de las apps que ya usa casi todo el mundo, sin descargar nada nuevo. Es la competencia directa de Dots de ChatGPT y de los minis de Google.",
+      "jon_opina": "Según Jon, Muse es fácil de usar desde WhatsApp, pero le falta el contexto de tu trabajo, y por eso él sigue prefiriendo Dots de ChatGPT.",
+      "jon_segundo": 0,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/", "tipo": "medio"},
+        {"nombre": "9to5Mac", "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "ChatGPT podrá cortar charlas y pausar cuentas 24 horas cuando detecte un interés persistente en la violencia",
+      "titulo_corto": "ChatGPT frena la violencia",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "OpenAI, junto con la organización Moonshot, suma avisos en el chat, cierre de conversaciones y pausas de cuenta de 24 horas. Dice que con eso los mensajes con riesgo de dañar a otros bajaron 43%.",
+      "detalle": [
+        "OpenAI explicó nuevas protecciones para conversaciones de ChatGPT que muestran un interés persistente y preocupante en la violencia contra otras personas. Primero, avisos automáticos dentro del chat. Si sigue, ChatGPT puede terminar la conversación, que deja de estar accesible, y sugerir hablar con un servicio de crisis o alguien de confianza. Si se repite en varias charlas, la cuenta se pausa por 24 horas; los casos más graves pueden terminar en el cierre definitivo. En cuentas de adolescentes vinculadas, los padres pueden recibir un aviso.",
+        "Las desarrolló con Moonshot, una organización que hace más de diez años trabaja en prevenir la violencia y conectar a personas en riesgo con ayuda (no es la empresa china de IA del mismo nombre), y con especialistas en evaluación de amenazas. Hablar de violencia en general, por ejemplo de una noticia, no alcanza para cortar una charla.",
+        "Según OpenAI, las cuentas con estas protecciones mandaron en promedio 43% menos mensajes con riesgo de daño a terceros, y cerca del 60% de las cuentas que terminaron revisadas por personas habrían recibido antes alguna de estas medidas. Son resultados iniciales de la propia empresa, sin datos de falsos positivos ni un mecanismo de apelación explicado."
+      ],
+      "por_que_importa": "Es un cambio en cómo un chatbot masivo vigila y corta conversaciones de sus usuarios. Plantea a la vez una mejora de seguridad y preguntas sobre errores y privacidad.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI", "url": "https://openai.com/index/violence-interventions-in-chatgpt", "tipo": "oficial"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "OpenAI publica cuánta electricidad y agua gasta una consulta a ChatGPT",
+      "titulo_corto": "Agua y luz de ChatGPT",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "oficial",
+      "breve": "Según OpenAI, una consulta típica a ChatGPT o Codex usa 0,33 Wh de electricidad, pero el promedio sube a 2,9 Wh por las tareas largas. No publicó su consumo total.",
+      "detalle": [
+        "OpenAI publicó un estudio propio sobre el costo ambiental de responder consultas en ChatGPT y Codex durante julio de 2026. Cuenta como \"consulta\" todo el trabajo para responder un pedido: varios pasos, búsquedas web, imágenes o audio, más la refrigeración de los equipos.",
+        "La consulta típica (la mediana) usa 0,33 Wh de electricidad, más o menos lo que gasta una lamparita LED en un par de minutos, 0,002 ml de agua en el centro de datos y 0,91 ml de agua indirecta, la que se usa para generar esa electricidad. El promedio es mucho más alto, 2,9 Wh y 11 ml de agua indirecta, porque unas pocas tareas largas y pesadas tiran el número para arriba. Wired lo resume así: los usuarios intensivos son los que más consumo generan.",
+        "Tiene límites importantes: cubre algo más de un cuarto de la capacidad de OpenAI, es una foto de un solo mes, no incluye el entrenamiento de los modelos ni el uso por API, y el agua indirecta y las emisiones solo se midieron en EE. UU. Como remarca Wired, la empresa sigue sin publicar su consumo total de agua y energía."
+      ],
+      "por_que_importa": "Da números concretos para un debate que suele ir sin datos, y muestra que el impacto depende mucho de cómo se usa: una pregunta corta gasta poco, una tarea larga de un agente gasta bastante más.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI", "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use", "tipo": "oficial"},
+        {"nombre": "Wired", "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "TSMC factura 63,5% más que hace un año en noviembre, empujada por la demanda de chips para IA",
+      "titulo_corto": "TSMC: +63,5% en noviembre",
+      "categoria": "Hardware",
+      "veracidad": "oficial",
+      "breve": "La fabricante taiwanesa de chips TSMC facturó unos NT$561.910 millones en noviembre: 63,5% más que en noviembre de 2025, aunque 4,3% menos que en octubre.",
+      "detalle": [
+        "TSMC, la empresa taiwanesa que fabrica chips por encargo para otras compañías, informó que sus ingresos de noviembre fueron de unos NT$561.910 millones (dólares taiwaneses). Es 63,5% más que en el mismo mes del año pasado y 4,3% menos que en octubre.",
+        "En lo que va de 2026, de enero a noviembre, acumula NT$5,05 billones, 45,3% más que en el mismo período de 2025. Reuters atribuye el salto a la demanda de chips para inteligencia artificial.",
+        "Las cifras mensuales son preliminares: TSMC las publica sin desglose por cliente ni por producto, así que no permiten saber cuánto corresponde exactamente a la IA."
+      ],
+      "por_que_importa": "Es un termómetro de la inversión en IA: mientras TSMC siga creciendo a este ritmo, las empresas siguen comprando chips a pesar de las dudas sobre una burbuja.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TSMC", "url": "https://pr.tsmc.com/english/news/3361", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "Según The Washington Post, la CIA comparte inteligencia sobre la IA china con los grandes laboratorios de EE. UU.",
+      "titulo_corto": "CIA y laboratorios de IA",
+      "categoria": "Regulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según una exclusiva del Washington Post contada por Xataka, la CIA habría armado una unidad para pasar análisis secretos sobre la IA china a grandes laboratorios de EE. UU. China expresó \"grave preocupación\".",
+      "detalle": [
+        "The Washington Post publicó que la CIA comparte inteligencia y análisis secretos sobre el desarrollo de la IA en China con los grandes laboratorios estadounidenses. Lo confirmaron un funcionario en actividad y dos ex funcionarios; uno de ellos dijo que la agencia creó una unidad interna para manejar ese intercambio. Dos fuentes nombraron como receptores a OpenAI, Anthropic, Google, Meta y xAI, aunque el diario no pudo confirmar qué empresas participan ni cuánto detalle reciben.",
+        "Sería un cambio grande: durante décadas, EE. UU. sostuvo que el espionaje en el exterior sirve al gobierno y no a empresas puntuales, y una orden de 2022 dice que robar secretos comerciales extranjeros para beneficiar a firmas locales no es un objetivo legítimo. La vocera de la cancillería china, Mao Ning, dijo que Pekín tomó nota del informe con \"grave preocupación\".",
+        "No leímos la nota original del Post sino el resumen de Xataka, y ni el gobierno de EE. UU. ni las empresas respondieron, según ese medio."
+      ],
+      "por_que_importa": "Muestra hasta qué punto EE. UU. trata a los laboratorios de IA como un tema de seguridad nacional, al nivel de la industria de defensa, en su competencia con China.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Xataka", "url": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Actualización: OpenAI y Mazda usan agentes de IA que simulan solos y bajan 9,3% el arrastre de una CX-5",
+      "titulo_corto": "Mazda: IA baja arrastre 9,3%",
+      "categoria": "Diseño y simulación",
+      "veracidad": "oficial",
+      "breve": "OpenAI mostró los primeros resultados de su trabajo con Mazda: su modelo Astra diseñó, malló y simuló piezas solo. Logró una caja de choque que absorbe casi el doble de energía y un auto con 9,3% menos arrastre en simulación.",
+      "detalle": [
+        "En noviembre, OpenAI anunció que trabajaba con los ingenieros de Mazda sin resultados medidos. Ahora publicó los primeros. Su modelo Astra, usado dentro de Codex, hizo solo el ciclo completo: diseñar la forma, mallarla (dividirla en elementos para calcularla), simular y corregir. Usó Siemens NX y HyperMesh, con las reglas de diseño de Mazda cargadas como instrucciones.",
+        "Primer caso, una caja de choque (crash can, la pieza que absorbe el golpe delante del chasis): partiendo de un bloque rectangular y tras decenas de iteraciones, llegó a una forma que absorbe casi el doble de energía, pesa menos y transmite la misma fuerza máxima. Segundo caso, el panel frontal entre la parrilla y el capó: redujo 12,8% una pérdida de presión local, pero una simulación más fina en STAR-CCM+ mostró que el arrastre total subía porque empeoraba la estela trasera. La lección: optimizar una pieza aislada puede perjudicar al auto entero.",
+        "Por eso pasaron al auto completo (una CX-5 de 2017): cuatro equipos de cuatro agentes probaron ideas en paralelo y compartieron hallazgos. Combinando un alerón y esquinas traseras con cambios en la trompa y las ruedas, lograron 9,3% menos arrastre en una simulación de OpenFOAM. Con un modelo sustituto (una red que predice el arrastre sin simular) entrenado con 400 autos, el error bajó a 0,95% y Astra probó más de 1.200 diseños en cuatro horas.",
+        "Son resultados de simulación, no de túnel de viento ni de un auto fabricado, y OpenAI advierte que los agentes pueden aprovechar errores del modelo sustituto en vez de mejorar el diseño real."
+      ],
+      "por_que_importa": "Es un ejemplo concreto de IA haciendo trabajo de ingeniería de punta a punta en CAD, elementos finitos y fluidos. Y la trampa del panel frontal es una lección clásica de diseño que conviene tener presente al usar estas herramientas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI", "url": "https://openai.com/index/mazda-openai-automotive-design-astra", "tipo": "oficial"},
+        {"nombre": "Analytics India Magazine (anuncio de noviembre)", "url": "https://analyticsindiamag.com/ai-news/openais-codex-helps-in-aerodynamic-engineering-for-mazda", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "THEIA, una IA que convierte planos 2D viejos en modelos 3D editables en SolidWorks o NX",
+      "titulo_corto": "THEIA: de plano 2D a CAD 3D",
+      "categoria": "Diseño y simulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Develop3D, la empresa SP3D actualizó a fines de noviembre THEIA, que reconstruye piezas en 3D desde planos escaneados o a mano y ahora entrega archivos nativos de SolidWorks o Siemens NX.",
+      "detalle": [
+        "SP3D (antes Spare Parts 3D) desarrolla THEIA, una IA que lee planos técnicos en 2D, incluso escaneados o dibujados a mano, y reconstruye la pieza en 3D. Apunta a un problema común en la industria: millones de piezas de repuesto solo existen en planos de antes del CAD.",
+        "La actualización, informada por Develop3D el 27 de noviembre, cambia el tipo de archivo de salida: antes entregaba un modelo 3D \"congelado\" y ahora entrega archivos en formatos nativos, como SolidWorks y Siemens NX, que el ingeniero puede revisar y modificar. Su director de producto lo compara con pasar de un PDF a un documento de Word editable.",
+        "Según la empresa, cada modelo se compara con el plano original, y si THEIA no puede garantizar el resultado marca la pieza y se la pasa a un ingeniero. Casi el 70% de los modelos pasa el control de cotas en el primer intento, y en piezas de complejidad estándar (más del 90% del volumen) el tiempo de ingeniería se reduce a un tercio. Son cifras de SP3D, sin verificación independiente ni precios publicados."
+      ],
+      "por_que_importa": "Pasar planos viejos a CAD es un trabajo tedioso que muchas veces les toca a ingenieros junior y pasantes. Si funciona como dicen, muestra que la IA se ocupa del modelado y deja al ingeniero el control de cotas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Develop3D", "url": "https://develop3d.com/ai/theia-update-automates-3d-models/", "tipo": "especialista"}
+      ]
+    }
+  ],
+  "jon_video": {"id": "KPFtyq5zxdk", "titulo": "Muse de Meta: la IA GRATIS que trabaja por ti desde WhatsApp", "resumen_url": null},
+  "jon_resumen": {
+    "base": "descripcion",
+    "de_que_trata": "Jon cuenta que Muse, el agente proactivo de Meta, ya está disponible en España, muestra cómo usarlo desde WhatsApp y explica por qué, para él, todavía no reemplaza a Dots de ChatGPT.",
+    "explicacion": [
+      "Según la descripción del video, Jon arranca con la llegada a España de Muse, el agente de Meta que trabaja por el usuario de forma proactiva. Lo presenta como gratuito, aunque aclara que tiene ciertos límites de uso.",
+      "Después repasa el anuncio oficial de Meta y el Muse Charm, el aparato de bolsillo que la empresa vende para usar el agente, y pasa a la parte práctica: cómo instalar Muse y usarlo desde WhatsApp, algo que él describe como muy fácil.",
+      "Más adelante compara Muse con OpenClaw y habla de usarlo desde la computadora. Cierra con la que considera su gran falla: a Muse le falta el contexto del trabajo de cada persona, y por eso Jon dice que sigue prefiriendo Dots, el agente de ChatGPT. La descripción no detalla qué ejemplos muestra ni qué límites tiene exactamente la versión gratuita."
+    ],
+    "puntos_clave": [
+      {"texto": "Muse, el agente de Meta, ya se puede usar en España y es gratis con límites.", "segundo": 0},
+      {"texto": "Jon repasa el anuncio oficial de Meta y el aparato Muse Charm.", "segundo": 185},
+      {"texto": "Según Jon, instalarlo y usarlo desde WhatsApp es muy sencillo.", "segundo": 368},
+      {"texto": "Compara Muse con OpenClaw y su uso desde la computadora.", "segundo": 590},
+      {"texto": "Su crítica principal: Muse no conoce el contexto de tu trabajo, y por eso Jon prefiere Dots de ChatGPT.", "segundo": 698}
+    ]
+  },
+  "notas_internas": "Fuente caída: TechXplore Ingeniería (HTTP 404). Video de Jon: no es de la serie NOTICIAS IA (es_noticias false) pero es el único largo sin cubrir y trata un lanzamiento con análisis, no es masterclass ni venta; sin resumen Plaud, se usaron descripción, copete y capítulos; se ignoró el segmento de Plaud NotePin S. Nvidia: el dato de la investigación por Megaspeed y el escándalo de Huang salen del copete y título de El País en el feed (sitio no legible); el sueldo de US$1 del copete de TechCrunch. OpenAI (violencia, agua) y Mazda: openai.com sí se pudo leer hoy. Moonshot aliado de OpenAI es una organización de prevención de violencia, no Moonshot AI. TSMC: cifras leídas en el comunicado oficial; la atribución a la IA es del título de Reuters vía Google Noticias. CIA: solo Xataka (resume exclusiva del Washington Post, no leída). Hawley: notas de noviembre decían que no había proyecto; TechCrunch y KSHB confirman que lo presentó el 9 de diciembre. THEIA: una sola fuente especializada (Develop3D), cifras de la empresa. Descartadas: candidato a planeta enano con Claude (hallazgo de fines de noviembre, ya descartado ayer), reunión de Trump por hackeos y Australia (solo Reuters vía Google Noticias), encuesta del BCE (solo Reuters vía Google Noticias), Reflection Robotics RM-1 (solo TechCrunch, sin datos verificables), Microsoft y el 'neuralese' (cubierto ayer), malware iraní en servicios de agua (Wired no legible, sin segunda fuente), Black Forest Labs-Mimic (Wired no legible). No se encontraron instrucciones sospechosas en las fuentes."
+}
