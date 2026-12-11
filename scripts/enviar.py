@@ -257,21 +257,24 @@ def enviar_semanales():
             fallas = True
             continue
         hecho = registro.setdefault(ruta.stem, {})
+        envios = []
         for canal in canales():
-            if canal in hecho:
-                print(f"{ruta.stem} por {canal}: ya se había mandado.")
+            envios += semanal.mensajes_telegram(s, base_url()) if canal == "telegram" else [("mail", None)]
+        for clave, mensaje in envios:
+            if clave in hecho:
+                print(f"{ruta.stem} por {clave}: ya se había mandado.")
                 continue
             try:
-                if canal == "telegram":
-                    mandar_telegram(*semanal.mensaje_telegram(s, base_url()))
-                else:
+                if clave == "mail":
                     mandar_mail(f"📅 Resumen semanal de IA · {semanal.rango(s['desde'], s['hasta'])}",
                                 semanal.texto_mail(s, base_url()), semanal.html_mail(s, base_url()))
-                hecho[canal] = ahora_ar().isoformat(timespec="minutes")
-                print(f"{ruta.stem} por {canal}: enviado.")
+                else:
+                    mandar_telegram(*mensaje)
+                hecho[clave] = ahora_ar().isoformat(timespec="minutes")
+                print(f"{ruta.stem} por {clave}: enviado.")
             except Exception as ex:
                 fallas = True
-                print(f"{ruta.stem} por {canal}: FALLÓ → {type(ex).__name__}: {ex}")
+                print(f"{ruta.stem} por {clave}: FALLÓ → {type(ex).__name__}: {ex}")
     guardar_json(REGISTRO, registro)
     if fallas:
         sys.exit(1)

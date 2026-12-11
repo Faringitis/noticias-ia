@@ -11,6 +11,9 @@ import re
 from comun import EDICIONES, MESES, consola_utf8, fecha_larga, hoy_ar, leer_json
 
 SECCIONES = {"n": "noticias", "m": "noticias_ingenieria"}
+TIPOS_OPORTUNIDAD = {"Beca": "🎓", "Curso": "📘", "Concurso": "🏆", "Pasantía": "💼", "Charla": "🎤", "Evento": "📅"}
+# Desde esta semana el resumen trae siempre "Probalo vos" y "Oportunidades".
+SEMANA_CON_EXTRAS = "2026-W50"
 
 
 def semana_de(fecha):
@@ -27,6 +30,24 @@ def rango(desde, hasta):
     if a.month == b.month:
         return f"{a.day} al {b.day} de {MESES[b.month - 1]}"
     return f"{a.day} de {MESES[a.month - 1]} al {b.day} de {MESES[b.month - 1]}"
+
+
+def fecha_corta(fecha):
+    d = dt.date.fromisoformat(fecha)
+    return f"{d.day} de {MESES[d.month - 1]}"
+
+
+def fechas_oportunidad(o):
+    partes = []
+    if o.get("fecha_limite"):
+        partes.append(f"Inscripción hasta el {fecha_corta(o['fecha_limite'])}")
+    if o.get("fecha_evento"):
+        partes.append(f"Fecha: {fecha_corta(o['fecha_evento'])}")
+    return " · ".join(partes) or "Sin fecha límite"
+
+
+def url_valida(url):
+    return isinstance(url, str) and url.startswith("https://") and "news.google.com" not in url
 
 
 def dia_corto(fecha):
@@ -155,10 +176,66 @@ def validar_semanal(s, nombre_archivo=None):
             isinstance(x, str) and x.strip() and len(x) <= 240 for x in mirar):
         E("'para_la_semana_que_viene' tiene que tener de 2 a 5 textos de hasta 240 caracteres.")
 
+    def textos(item, p, campos):
+        for campo, maximo in campos:
+            v = item.get(campo)
+            if not isinstance(v, str) or not v.strip():
+                E(f"{p}: falta '{campo}'.")
+            elif len(v) > maximo:
+                E(f"{p}: '{campo}' tiene {len(v)} caracteres (máx. {maximo}).")
+
+    obligatorias = semana >= SEMANA_CON_EXTRAS
+    pr = s.get("probalo")
+    if pr is None:
+        if obligatorias:
+            E("Falta 'probalo' (la herramienta de la semana).")
+    elif not isinstance(pr, dict):
+        E("'probalo' tiene que ser un objeto.")
+    else:
+        textos(pr, "Probalo vos", (("herramienta", 60), ("que_es", 300), ("para_que_te_sirve", 400),
+                                   ("costo", 120), ("ojo", 300)))
+        pasos = pr.get("pasos")
+        if not isinstance(pasos, list) or not 3 <= len(pasos) <= 6 or not all(
+                isinstance(x, str) and x.strip() and len(x) <= 220 for x in pasos):
+            E("Probalo vos: 'pasos' tiene que tener de 3 a 6 pasos de hasta 220 caracteres.")
+        if not url_valida(pr.get("url")):
+            E("Probalo vos: 'url' tiene que ser el enlace oficial (https).")
+        fuentes_ok(pr, "Probalo vos")
+
+    ops = s.get("oportunidades")
+    if ops is None:
+        if obligatorias:
+            E("Falta 'oportunidades' (puede ser una lista vacía si no hay ninguna buena).")
+        ops = []
+    elif not isinstance(ops, list) or len(ops) > 6:
+        E("'oportunidades' tiene que ser una lista de 0 a 6.")
+        ops = []
+    elif not ops:
+        A("Esta semana no hay oportunidades.")
+    for i, o in enumerate(ops, 1):
+        p = f"Oportunidad {i}"
+        if not isinstance(o, dict):
+            E(f"{p}: no es un objeto.")
+            continue
+        textos(o, p, (("titulo", 120), ("quien", 80), ("modalidad", 60), ("para_quien", 200),
+                      ("costo", 80), ("descripcion", 300)))
+        if o.get("tipo") not in TIPOS_OPORTUNIDAD:
+            E(f"{p}: 'tipo' inválido ({o.get('tipo')!r}). Opciones: {', '.join(TIPOS_OPORTUNIDAD)}.")
+        if not url_valida(o.get("url")):
+            E(f"{p}: 'url' tiene que ser el enlace oficial (https).")
+        for campo in ("fecha_limite", "fecha_evento"):
+            v = o.get(campo)
+            if v is None:
+                continue
+            if not isinstance(v, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):
+                E(f"{p}: '{campo}' tiene que ser AAAA-MM-DD o null.")
+            elif v < s["hasta"]:
+                E(f"{p}: '{campo}' ({v}) ya pasó: no se publican oportunidades vencidas.")
+
     if not errores:
-        texto, _ = mensaje_telegram(s, "https://ejemplo.github.io/noticias-ia")
-        if largo_telegram(texto) > 4096:
-            E(f"El mensaje de Telegram queda de {largo_telegram(texto)} caracteres (máx. 4096): acortá las explicaciones.")
+        for clave, (texto, _) in mensajes_telegram(s, "https://ejemplo.github.io/noticias-ia"):
+            if largo_telegram(texto) > 4096:
+                E(f"El mensaje de Telegram '{clave}' queda de {largo_telegram(texto)} caracteres (máx. 4096): acortá los textos.")
     return errores, avisos
 
 
@@ -180,6 +257,9 @@ def mensaje_telegram(s, base_url):
         lineas += [f"⚙️ <b>IA e Ingeniería Mecánica:</b> {e(s['ingenieria'])}", ""]
     lineas.append("👀 <b>Para la semana que viene</b>")
     lineas += [f"• {e(x)}" for x in s["para_la_semana_que_viene"]]
+    extras = [x for x, campo in (("🧪 Probalo vos", "probalo"), ("🎓 Oportunidades", "oportunidades")) if s.get(campo)]
+    if extras:
+        lineas += ["", f"{' y '.join(extras)}: en los mensajes siguientes."]
     texto = "\n".join(lineas)
 
     botones = [{"text": f"{i} · {it['titulo_corto']}", "url": url_ref(base_url, it["ref"])}
@@ -187,6 +267,45 @@ def mensaje_telegram(s, base_url):
     filas = [botones[k:k + 2] for k in range(0, len(botones), 2)]
     filas.append([{"text": "📖 Resumen completo", "url": pagina_de(s, base_url)}])
     return texto, {"inline_keyboard": filas}
+
+
+def mensaje_probalo(s):
+    from publicar import e
+
+    pr = s.get("probalo")
+    if not pr:
+        return None
+    lineas = [f"🧪 <b>Probalo vos: {e(pr['herramienta'])}</b>", "", e(pr["que_es"]), "",
+              f"<b>Para qué te sirve:</b> {e(pr['para_que_te_sirve'])}", f"<b>Costo:</b> {e(pr['costo'])}", "",
+              "<b>Cómo probarlo</b>"]
+    lineas += [f"{i}. {e(paso)}" for i, paso in enumerate(pr["pasos"], 1)]
+    lineas += ["", f"<i>Ojo: {e(pr['ojo'])}</i>"]
+    return "\n".join(lineas), {"inline_keyboard": [[{"text": f"Abrir {pr['herramienta']}"[:40], "url": pr["url"]}]]}
+
+
+def mensaje_oportunidades(s):
+    from publicar import e
+
+    ops = s.get("oportunidades")
+    if not ops:
+        return None
+    lineas = ["🎓 <b>Oportunidades de la semana</b>",
+              "<i>Becas, cursos, concursos y charlas de IA e ingeniería. Revisá siempre la página oficial.</i>", ""]
+    for i, o in enumerate(ops, 1):
+        lineas += [f"{TIPOS_OPORTUNIDAD[o['tipo']]} <b>{i}. {e(o['titulo'])}</b>", e(o["descripcion"]),
+                   f"{e(o['quien'])} · {e(o['modalidad'])} · {e(o['costo'])}",
+                   f"<b>{e(fechas_oportunidad(o))}</b> · Para: {e(o['para_quien'])}", ""]
+    botones = [{"text": f"{i} · {o['tipo']}: {o['titulo']}"[:34], "url": o["url"]} for i, o in enumerate(ops, 1)]
+    filas = [botones[k:k + 2] for k in range(0, len(botones), 2)]
+    return "\n".join(lineas).rstrip(), {"inline_keyboard": filas}
+
+
+def mensajes_telegram(s, base_url):
+    """Los mensajes del domingo, en orden: [(clave de registro, (texto, teclado)), ...]."""
+    mensajes = [("telegram", mensaje_telegram(s, base_url)),
+                ("telegram_probalo", mensaje_probalo(s)),
+                ("telegram_oportunidades", mensaje_oportunidades(s))]
+    return [(clave, m) for clave, m in mensajes if m]
 
 
 # ------------------------------------------------------------------ Mail
@@ -213,6 +332,25 @@ def html_mail(s, base_url):
     if s.get("ingenieria"):
         partes.append(f'<div style="padding:12px 14px;background:#eef2ff;border-radius:10px;font-size:15px;line-height:1.5;'
                       f'color:#1d1d1b;margin-top:14px">⚙️ <strong>IA e Ingeniería Mecánica:</strong> {e(s["ingenieria"])}</div>')
+    titulo_seccion = '<div style="font-size:19px;font-weight:700;color:#1d1d1b;margin:18px 0 4px">{}</div>'
+    pr = s.get("probalo")
+    if pr:
+        pasos = "".join(f"<li>{e(x)}</li>" for x in pr["pasos"])
+        partes.append(titulo_seccion.format(f"🧪 Probalo vos: {e(pr['herramienta'])}"))
+        partes.append(f'<div style="font-size:15px;line-height:1.5;color:#3d3d39">{e(pr["que_es"])}<br><br>'
+                      f'<strong>Para qué te sirve:</strong> {e(pr["para_que_te_sirve"])}<br>'
+                      f'<strong>Costo:</strong> {e(pr["costo"])}</div>'
+                      f'<ol style="margin:8px 0;padding-left:20px;line-height:1.5;color:#3d3d39">{pasos}</ol>'
+                      f'<div style="font-size:14px;color:#5f5e58"><em>Ojo: {e(pr["ojo"])}</em></div>'
+                      f'<div style="margin-top:6px"><a href="{e(pr["url"])}" style="{azul};font-weight:600">Abrir {e(pr["herramienta"])} →</a></div>')
+    if s.get("oportunidades"):
+        partes.append(titulo_seccion.format("🎓 Oportunidades de la semana"))
+        for o in s["oportunidades"]:
+            partes.append(f'<div style="padding:10px 0;border-top:1px solid #e3e1d9;font-size:15px;line-height:1.5;color:#3d3d39">'
+                          f'<strong>{TIPOS_OPORTUNIDAD[o["tipo"]]} {e(o["titulo"])}</strong><br>{e(o["descripcion"])}<br>'
+                          f'{e(o["quien"])} · {e(o["modalidad"])} · {e(o["costo"])}<br>'
+                          f'<strong>{e(fechas_oportunidad(o))}</strong> · Para: {e(o["para_quien"])}<br>'
+                          f'<a href="{e(o["url"])}" style="{azul};font-weight:600">Ver la página oficial →</a></div>')
     partes.append('<div style="font-size:19px;font-weight:700;color:#1d1d1b;margin:18px 0 4px">👀 Para la semana que viene</div><ul style="margin:6px 0;padding-left:20px;line-height:1.5;color:#3d3d39">')
     partes += [f"<li>{e(x)}</li>" for x in s["para_la_semana_que_viene"]]
     partes.append("</ul>")
@@ -238,6 +376,16 @@ def texto_mail(s, base_url):
         partes += [f"{h['tema']}: {h['que_paso']} Qué sigue: {h['que_sigue']}", ""]
     if s.get("ingenieria"):
         partes += [f"IA e Ingeniería Mecánica: {s['ingenieria']}", ""]
+    pr = s.get("probalo")
+    if pr:
+        partes += [f"PROBALO VOS: {pr['herramienta']}", pr["que_es"], f"Para qué te sirve: {pr['para_que_te_sirve']}",
+                   f"Costo: {pr['costo']}"] + [f"{i}. {x}" for i, x in enumerate(pr["pasos"], 1)]
+        partes += [f"Ojo: {pr['ojo']}", pr["url"], ""]
+    if s.get("oportunidades"):
+        partes += ["OPORTUNIDADES DE LA SEMANA", ""]
+        for o in s["oportunidades"]:
+            partes += [f"{o['tipo']}: {o['titulo']}", o["descripcion"],
+                       f"{o['quien']} · {o['modalidad']} · {o['costo']} · {fechas_oportunidad(o)}", o["url"], ""]
     partes += ["PARA LA SEMANA QUE VIENE"] + [f"- {x}" for x in s["para_la_semana_que_viene"]]
     partes += ["", pagina_de(s, base_url)]
     return "\n".join(partes)
@@ -274,6 +422,25 @@ def html_semanal(s):
                           f'{fuentes(h)}</article>')
     if s.get("ingenieria"):
         partes.append(f'<h2 class="seccion">⚙️ IA e Ingeniería Mecánica</h2><div class="caja importa"><p>{e(s["ingenieria"])}</p></div>')
+    pr = s.get("probalo")
+    if pr:
+        pasos = "".join(f"<li>{e(x)}</li>" for x in pr["pasos"])
+        partes.append(f'<h2 class="seccion" id="probalo">🧪 Probalo vos: {e(pr["herramienta"])}</h2>'
+                      f'<article class="nota semana-item"><p>{e(pr["que_es"])}</p>'
+                      f'<p><strong>Para qué te sirve:</strong> {e(pr["para_que_te_sirve"])}</p>'
+                      f'<p><strong>Costo:</strong> {e(pr["costo"])}</p><h3>Cómo probarlo</h3><ol class="mirar">{pasos}</ol>'
+                      f'<div class="caja jon"><strong>Ojo</strong><p>{e(pr["ojo"])}</p></div>'
+                      f'<p><a href="{e(pr["url"])}" target="_blank" rel="noopener">Abrir {e(pr["herramienta"])} →</a></p>'
+                      f'{fuentes(pr)}</article>')
+    if s.get("oportunidades"):
+        partes.append('<h2 class="seccion" id="oportunidades">🎓 Oportunidades de la semana</h2>')
+        for o in s["oportunidades"]:
+            partes.append(f'<article class="nota semana-item"><div class="meta"><span class="chip">'
+                          f'{TIPOS_OPORTUNIDAD[o["tipo"]]} {e(o["tipo"])}</span><span class="chip">{e(o["costo"])}</span></div>'
+                          f'<h2>{e(o["titulo"])}</h2><p>{e(o["descripcion"])}</p>'
+                          f'<p>{e(o["quien"])} · {e(o["modalidad"])}<br><strong>{e(fechas_oportunidad(o))}</strong><br>'
+                          f'Para: {e(o["para_quien"])}</p>'
+                          f'<p><a href="{e(o["url"])}" target="_blank" rel="noopener">Ver la página oficial →</a></p></article>')
     partes.append('<h2 class="seccion">👀 Para la semana que viene</h2><ul class="mirar">')
     partes += [f"<li>{e(x)}</li>" for x in s["para_la_semana_que_viene"]]
     partes.append("</ul>")
