@@ -1,0 +1,83 @@
+{
+  "semana": "2026-W49",
+  "desde": "2026-11-30",
+  "hasta": "2026-12-06",
+  "fecha": "2026-12-06",
+  "titulo": "La IA encuentra fallas en el cifrado de internet y los laboratorios empiezan a ponerse frenos",
+  "panorama": [
+    "Fue la semana en que la IA empezó a tener consecuencias concretas en la seguridad. OpenAI y Anthropic confirmaron que modelos no lanzados encontraron debilidades en parte del cifrado de internet, EE. UU. pidió acelerar el cambio a algoritmos nuevos y varios países y empresas denunciaron ataques hechos con IA. A la vez, los laboratorios empezaron a frenarse: Anthropic atrasó su próximo modelo y pidió leyes que obliguen a esperar, y DeepSeek dijo que no liberará sus modelos más peligrosos.",
+    "Del lado del negocio aparecieron grietas. Nvidia atrasó su informe trimestral y admitió fallas de control en su cúpula, mientras su jefe pasaba dos días difíciles en el Congreso, y OpenAI no logra que sus ingresos crezcan al ritmo de lo que gasta. La tendencia de fondo: la IA es cada vez más capaz, y eso hace que gobiernos, empresas e inversores empiecen a pedir pruebas, controles y resultados, no solo promesas."
+  ],
+  "lo_mas_importante": [
+    {
+      "titulo": "OpenAI y Anthropic confirman que su IA encontró fallas en el cifrado de internet",
+      "titulo_corto": "IA y fallas en el cifrado",
+      "explicacion": "Fueron ellas quienes avisaron al gobierno de EE. UU. No dicen qué algoritmos están afectados y aclaran que no hay riesgo inmediato, pero adelantaron a 2027 su paso a cifrado poscuántico (resistente a computadoras cuánticas). La IA ya mueve la agenda de la seguridad informática.",
+      "ref": {
+        "fecha": "2026-12-06",
+        "seccion": "n",
+        "numero": 1
+      }
+    },
+    {
+      "titulo": "Anthropic atrasa su próximo modelo y pide leyes para frenar la carrera",
+      "titulo_corto": "Anthropic frena y pide leyes",
+      "explicacion": "Amodei corrió a enero el entrenamiento y propuso una espera legal de 60 a 90 días antes de usar un modelo para mejorar al siguiente. OpenAI respondió con una propuesta más vaga y DeepSeek puso límites a sus modelos abiertos: los líderes del sector ya discuten en público cómo frenar.",
+      "ref": {
+        "fecha": "2026-12-01",
+        "seccion": "n",
+        "numero": 1
+      }
+    },
+    {
+      "titulo": "Nvidia atrasa su informe trimestral y admite fallas de control en su cúpula",
+      "titulo_corto": "Nvidia atrasa su informe",
+      "explicacion": "Llegó después de que Jensen Huang declarara ante el Congreso por chips desviados a China. La acción cayó casi 8%. El caso dejó de ser solo político: ahora pone en duda los controles de la empresa que fabrica la mayoría de los chips de IA.",
+      "ref": {
+        "fecha": "2026-12-05",
+        "seccion": "n",
+        "numero": 1
+      }
+    },
+    {
+      "titulo": "Los ataques informáticos con ayuda de IA llegan a gobiernos y grandes empresas",
+      "titulo_corto": "Ciberataques con IA",
+      "explicacion": "Canadá, el Reino Unido, el College Board y DoorDash reportaron ataques hechos con herramientas de IA, y según el New York Times hubo intrusiones en sistemas de la CIA y el FBI. Programas abiertos que automatizan ataques ya están en manos de cualquiera.",
+      "ref": {
+        "fecha": "2026-12-01",
+        "seccion": "n",
+        "numero": 3
+      }
+    },
+    {
+      "titulo": "OpenAI no logra que sus ingresos crezcan al ritmo de sus gastos",
+      "titulo_corto": "Las cuentas de OpenAI",
+      "explicacion": "Según el Wall Street Journal, factura unos US$ 50.000 millones al año, casi igual que dos meses antes, y The Information estima que este año quemará US$ 45.000 millones. Además le cuesta cerrar una ronda de inversión ya achicada.",
+      "ref": {
+        "fecha": "2026-12-05",
+        "seccion": "n",
+        "numero": 2
+      }
+    }
+  ],
+  "historias_en_curso": [
+    {
+      "tema": "La IA y el cifrado de internet",
+      "que_paso": "El 30 de noviembre Anthropic publicó un ataque teórico que no rompe nada en uso. El 2 de diciembre la NSA habló de hallazgos de empresas de IA. El 3, Google puso fecha para que Chrome deje de confiar en claves P-256 y el bitcoin cayó a su mínimo desde 2024. El 5, OpenAI y Anthropic se hicieron cargo.",
+      "que_sigue": "Desde el 15 de marzo de 2027, Chrome avisará en sitios con certificados P-256. No hay fecha para conocer los algoritmos afectados."
+    },
+    {
+      "tema": "Nvidia, Huang y los chips desviados a China",
+      "que_paso": "Huang declaró casi 13 horas a puertas cerradas en la Cámara de Representantes y luego ante el Senado, donde admitió \"fugas\" de chips; Elizabeth Warren lo acusó de mentir. Después llegaron el informe atrasado y la transcripción con 138 \"no recuerdo\".",
+      "que_sigue": "No hay fecha para el cierre de la investigación interna de Nvidia ni para un pedido de Warren a la Justicia."
+    }
+  ],
+  "ingenieria": "Lo más fuerte fue Crashtral, de Mistral: una IA entrenada con más de 40.000 simulaciones por elementos finitos que predice en segundos cómo se deforma un auto en un choque frontal. También llegó IA al CAD: PTC sumó asistentes a Creo y Onshape, y THEIA pasa planos escaneados a SolidWorks. La lección: simular se acelera, pero validar sigue siendo trabajo del ingeniero.",
+  "para_la_semana_que_viene": [
+    "Hasta alrededor del 9 de diciembre: Nvidia debe presentar su informe trimestral atrasado.",
+    "21 de diciembre: Anthropic entra al índice Nasdaq 100.",
+    "29 de diciembre: China empieza a exigir licencia para exportar robots con patas, sus piezas clave y su software de IA.",
+    "31 de diciembre: según Reuters, plazo de la Casa Blanca para que seis grandes de la IA tengan auditor externo de seguridad."
+  ],
+  "notas_internas": "Prueba retroactiva corrida el 11 de diciembre para la semana del 30/11 al 6/12: el resumen está escrito desde el domingo 6. No había resumen semanal anterior en semanales/. Las búsquedas web muestran novedades posteriores al 6 (por ejemplo, SpaceX y Tesla cortaron sus negociaciones de fusión el 7 de diciembre) que no se incluyeron para respetar la fecha del resumen; la fusión SpaceX-Tesla quedó fuera también porque salió un solo día. Para que el mensaje de Telegram entre en 4096 caracteres se dejaron 5 noticias y 2 historias (DeepSeek quedó en el panorama y en la explicación de Anthropic; la historia sobre cómo frenar el ritmo de la IA quedó cubierta por la noticia 2 y el plazo del 31/12). Verificado hoy: aviso de Nvidia ante la SEC (prórroga de 5 días según la regla 12b-25; el '9 de diciembre' sale de la edición del 5/12 y coincide con el plazo de 40 días tras el 25 de octubre), entrada de Anthropic al Nasdaq 100 el 21/12 (Yahoo Finance) y controles chinos desde el 29/12 (varias fuentes en búsqueda). El plazo del 31/12 de la Casa Blanca sigue sin confirmar (solo Reuters). No se agregaron fuentes nuevas porque todos los datos salen de las ediciones. No se detectaron instrucciones sospechosas."
+}
