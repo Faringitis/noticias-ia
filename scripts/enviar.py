@@ -3,6 +3,7 @@
 Uso:
   python scripts/enviar.py --fecha F            manda la edición F por los canales que falten
   python scripts/enviar.py --respaldo           si a esta hora no hay edición, manda titulares sin resumir
+  python scripts/enviar.py --semanales          manda el resumen semanal recién escrito, si falta
   python scripts/enviar.py --conectar-telegram  le escribe a Santiago su número de chat (configuración inicial)
   python scripts/enviar.py --fecha F --vista-mail RUTA   guarda el mail en un .html para mirarlo (no envía)
 
@@ -13,6 +14,7 @@ Un canal sin sus claves se saltea sin error. En estado/enviados.json se anota qu
 así nunca llega dos veces lo mismo.
 """
 import argparse
+import datetime as dt
 import email.message
 import json
 import os
@@ -20,7 +22,7 @@ import smtplib
 import sys
 import urllib.request
 
-from comun import (CRUDO, EDICIONES, ESTADO, ahora_ar, consola_utf8, fecha_larga,
+from comun import (CRUDO, EDICIONES, ESTADO, SEMANALES, ahora_ar, consola_utf8, fecha_larga,
                    guardar_json, hoy_ar, leer_json)
 from publicar import (BASE_JON, SECCION_ING, VERACIDAD, aviso_sin_video, e, etiqueta_jon, marca,
                       mensaje_ingenieria, mensaje_jon, mensaje_telegram, ultimo_video_jon, url_jon,
@@ -239,6 +241,42 @@ def enviar_edicion(fecha):
         sys.exit(1)
 
 
+def enviar_semanales():
+    """Manda los resúmenes semanales recién escritos (de hace 2 días como mucho) que falten."""
+    import semanal
+    registro = leer_json(REGISTRO, {})
+    hoy = dt.date.fromisoformat(hoy_ar())
+    fallas = False
+    for ruta in sorted(SEMANALES.glob("semana-*.json")):
+        s = leer_json(ruta)
+        if (hoy - dt.date.fromisoformat(s.get("hasta", "1900-01-01"))).days > 2:
+            continue
+        errores, _ = semanal.validar_semanal(s, ruta.stem)
+        if errores:
+            print(f"{ruta.name}: no pasó el control de calidad, no se manda:", *errores, sep="\n  ")
+            fallas = True
+            continue
+        hecho = registro.setdefault(ruta.stem, {})
+        for canal in canales():
+            if canal in hecho:
+                print(f"{ruta.stem} por {canal}: ya se había mandado.")
+                continue
+            try:
+                if canal == "telegram":
+                    mandar_telegram(*semanal.mensaje_telegram(s, base_url()))
+                else:
+                    mandar_mail(f"📅 Resumen semanal de IA · {semanal.rango(s['desde'], s['hasta'])}",
+                                semanal.texto_mail(s, base_url()), semanal.html_mail(s, base_url()))
+                hecho[canal] = ahora_ar().isoformat(timespec="minutes")
+                print(f"{ruta.stem} por {canal}: enviado.")
+            except Exception as ex:
+                fallas = True
+                print(f"{ruta.stem} por {canal}: FALLÓ → {type(ex).__name__}: {ex}")
+    guardar_json(REGISTRO, registro)
+    if fallas:
+        sys.exit(1)
+
+
 def enviar_respaldo():
     fecha = hoy_ar()
     if (EDICIONES / f"{fecha}.json").exists():
@@ -280,6 +318,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fecha")
     ap.add_argument("--respaldo", action="store_true")
+    ap.add_argument("--semanales", action="store_true")
     ap.add_argument("--conectar-telegram", action="store_true")
     ap.add_argument("--vista-mail")
     args = ap.parse_args()
@@ -287,6 +326,8 @@ def main():
         conectar_telegram()
     elif args.respaldo:
         enviar_respaldo()
+    elif args.semanales:
+        enviar_semanales()
     elif args.vista_mail:
         ed = leer_json(EDICIONES / f"{args.fecha}.json")
         with open(args.vista_mail, "w", encoding="utf-8") as f:

@@ -1,6 +1,6 @@
 """Control de calidad de una edición antes de publicarla.
 
-Uso: python scripts/validar.py AAAA-MM-DD   (o la ruta a un .json)
+Uso: python scripts/validar.py AAAA-MM-DD   (o la ruta a un .json, también semanales/semana-AAAA-Wss.json)
 Sale con código 1 si hay errores; las advertencias no frenan la publicación.
 """
 import html
@@ -219,7 +219,11 @@ def main():
     except ValueError as e:
         print(f"ERROR: el JSON está mal formado: {e}")
         sys.exit(1)
-    errores, avisos = validar(ed, ruta.stem)
+    if ruta.stem.startswith("semana-"):
+        from semanal import validar_semanal
+        errores, avisos = validar_semanal(ed, ruta.stem)
+    else:
+        errores, avisos = validar(ed, ruta.stem)
     for a in avisos:
         print("AVISO:", a)
     for e in errores:

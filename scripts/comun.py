@@ -11,6 +11,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CONFIG = RAIZ / "config"
 CRUDO = RAIZ / "datos" / "crudo"
 EDICIONES = RAIZ / "ediciones"
+SEMANALES = RAIZ / "semanales"
 ESTADO = RAIZ / "estado"
 SITIO = RAIZ / "_sitio"
 

@@ -6,7 +6,7 @@ name: 2 · Publicar y enviar
 on:
   push:
     branches: [main]
-    paths: ["ediciones/**", "scripts/publicar.py", "sitio/**", ".github/workflows/publicar.yml"]
+    paths: ["ediciones/**", "semanales/**", "scripts/publicar.py", "scripts/semanal.py", "sitio/**", ".github/workflows/publicar.yml"]
   schedule:
     - cron: "23 10 * * *"   # 07:23 Argentina: por si el aviso automático no llegó
     - cron: "7 11 * * *"    # 08:07 Argentina: último intento; si no hay edición, respaldo
@@ -55,8 +55,9 @@ jobs:
       - name: Traer ediciones que Claude haya dejado en ramas claude/*
         run: |
           git fetch --quiet origin '+refs/heads/claude/*:refs/remotes/origin/claude/*' || true
+          mkdir -p ediciones semanales
           for rama in $(git branch -r --list 'origin/claude/*'); do
-            for f in $(git ls-tree --name-only -r "$rama" -- ediciones/ | grep -E '^ediciones/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$' || true); do
+            for f in $(git ls-tree --name-only -r "$rama" -- ediciones/ semanales/ | grep -E '^(ediciones/[0-9]{4}-[0-9]{2}-[0-9]{2}|semanales/semana-[0-9]{4}-W[0-9]{2})\.json$' || true); do
               if [ ! -f "$f" ]; then
                 git show "$rama:$f" > "$f"
                 echo "Traída $f desde $rama"
@@ -104,6 +105,16 @@ jobs:
           fi
           python3 scripts/enviar.py --fecha "$F"
 
+      - name: Enviar el resumen semanal
+        if: always()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MAIL_USUARIO: ${{ secrets.MAIL_USUARIO }}
+          MAIL_CLAVE_APP: ${{ secrets.MAIL_CLAVE_APP }}
+          MAIL_DESTINO: ${{ secrets.MAIL_DESTINO }}
+        run: python3 scripts/enviar.py --semanales
+
       - name: Respaldo si a las 8 no hay edición
         if: always() && steps.control.outputs.hay == 'no' && github.event_name == 'schedule'
         env:
@@ -128,9 +139,9 @@ jobs:
           trap 'echo "::error title=Guardar estado::Falló: $BASH_COMMAND"' ERR
           git config user.name "noticias-ia-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p ediciones estado
+          mkdir -p ediciones semanales estado
           date -u +%FT%TZ > estado/ultima_publicacion.txt
-          git add -A ediciones estado
+          git add -A ediciones semanales estado
           git commit -q -m "Publicación ${{ steps.fecha.outputs.valor }}"
           for intento in 1 2 3 4; do
             if salida=$( { git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; } 2>&1 ); then

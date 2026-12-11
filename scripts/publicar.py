@@ -10,8 +10,8 @@ import html
 import os
 import shutil
 
-from comun import (EDICIONES, RAIZ, SITIO, consola_utf8, ediciones_anteriores, fecha_larga,
-                   leer_json)
+from comun import (EDICIONES, RAIZ, SEMANALES, SITIO, consola_utf8, ediciones_anteriores,
+                   fecha_larga, leer_json)
 
 VERACIDAD = {
     "oficial": ("🟢", "Oficial", "La anunció la propia empresa u organismo."),
@@ -257,11 +257,17 @@ def html_edicion(ed, anterior, siguiente):
     return html_pagina(f"Noticias de IA · {fecha_larga(ed['fecha'])}", cuerpo, ed["intro"])
 
 
-def html_archivo(ediciones):
+def html_archivo(ediciones, semanales=()):
+    from semanal import rango
+    resumenes = [f'<li><a href="semana-{s["semana"]}.html"><strong>Semana del {e(rango(s["desde"], s["hasta"]))}</strong></a>'
+                 f'<p>{e(s["titulo"])}</p></li>' for s in reversed(semanales)]
     filas = [f'<li><a href="{ed["fecha"]}.html"><strong>{e(fecha_larga(ed["fecha"]).capitalize())}</strong></a>'
              f'<p>{e(ed["intro"])}</p></li>' for ed in reversed(ediciones)]
-    cuerpo = ('<header><p class="sobre">Noticias de IA</p><h1>Archivo</h1></header>'
-              f'<ul class="archivo">{"".join(filas)}</ul>')
+    cuerpo = '<header><p class="sobre">Noticias de IA</p><h1>Archivo</h1></header>'
+    if resumenes:
+        cuerpo += f'<h2 class="seccion">📅 Resúmenes semanales</h2><ul class="archivo">{"".join(resumenes)}</ul>'
+        cuerpo += '<h2 class="seccion">Ediciones diarias</h2>'
+    cuerpo += f'<ul class="archivo">{"".join(filas)}</ul>'
     return html_pagina("Noticias de IA · Archivo", cuerpo)
 
 
@@ -279,14 +285,18 @@ def construir_sitio():
         anterior = fechas[k - 1] if k > 0 else None
         siguiente = fechas[k + 1] if k + 1 < len(fechas) else None
         (SITIO / f"{ed['fecha']}.html").write_text(html_edicion(ed, anterior, siguiente), encoding="utf-8")
-    (SITIO / "archivo.html").write_text(html_archivo(ediciones), encoding="utf-8")
+    from semanal import html_semanal
+    semanales = [leer_json(p) for p in sorted(SEMANALES.glob("semana-*.json"))]
+    for s in semanales:
+        (SITIO / f"semana-{s['semana']}.html").write_text(html_semanal(s), encoding="utf-8")
+    (SITIO / "archivo.html").write_text(html_archivo(ediciones, semanales), encoding="utf-8")
     if ediciones:
         ultima = ediciones[-1]
         anterior = fechas[-2] if len(fechas) > 1 else None
         (SITIO / "index.html").write_text(html_edicion(ultima, anterior, None), encoding="utf-8")
     else:
         (SITIO / "index.html").write_text(html_pagina("Noticias de IA", "<h1>Todavía no hay ediciones.</h1>"), encoding="utf-8")
-    print(f"Sitio armado en {SITIO} con {len(ediciones)} edición(es).")
+    print(f"Sitio armado en {SITIO} con {len(ediciones)} edición(es) y {len(semanales)} resumen(es) semanal(es).")
 
 
 def main():

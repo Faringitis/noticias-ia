@@ -10,6 +10,7 @@ página web con el detalle, las fuentes y, si Jon Hernández habló del tema, el
 |---|---|---|
 | 6:40 | Claude (rutina en la nube) | Lee las fuentes confiables y el canal de Jon Hernández con `scripts/recolectar.py`, y sigue [RUTINA.md](RUTINA.md): elige las 6 a 10 noticias más importantes, las verifica en su fuente original y escribe `ediciones/FECHA.json`. |
 | enseguida | GitHub (`publicar.yml`) | Controla la calidad, actualiza la página web y manda el Telegram y el mail. |
+| domingo 9:40 | Claude (rutina semanal) | Sigue [RUTINA_SEMANAL.md](RUTINA_SEMANAL.md): lee las ediciones de la semana y escribe `semanales/semana-AAAA-Wss.json`, que GitHub publica y envía igual que el informe diario. |
 | 7:23 y 8:07 | GitHub (`publicar.yml`) | Red de seguridad: si algo no salió, reintenta; si a las 8 no hay edición, manda los titulares sin resumir. |
 
 ## Niveles de verificación
