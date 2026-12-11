@@ -87,6 +87,15 @@ jobs:
           path: _sitio
       - name: Publicar la página
         id: deploy
+        # GitHub a veces no encuentra la página recién armada ("No artifacts named github-pages",
+        # pasó del 21 al 25/11 y el 11/12): se reintenta una vez antes de dar el paso por fallado.
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Esperar antes de reintentar
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - name: Publicar la página (segundo intento)
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       - name: Enviar por Telegram y mail
