@@ -79,5 +79,92 @@
     "29 de diciembre: China empieza a exigir licencia para exportar robots con patas, sus piezas clave y su software de IA.",
     "31 de diciembre: según Reuters, plazo de la Casa Blanca para que seis grandes de la IA tengan auditor externo de seguridad."
   ],
+  "probalo": {
+    "herramienta": "Gemini Notebook (antes NotebookLM), de Google",
+    "que_es": "Un cuaderno de estudio con IA que trabaja solo con las fuentes que le subís (apuntes en PDF, diapositivas, páginas web o videos de YouTube) y responde citando de qué parte de esos materiales saca cada dato.",
+    "para_que_te_sirve": "Para estudiar una materia a partir de los apuntes de la cátedra: pedirle que te explique un tema con esos apuntes, armar guías de estudio y generar tarjetas de memoria o cuestionarios de práctica antes de un parcial de Mecánica de Fluidos, Termodinámica o Resistencia de Materiales.",
+    "costo": "Gratis con una cuenta de Google: hasta 100 cuadernos y 50 fuentes por cuaderno. Los planes pagos suben esos límites.",
+    "pasos": [
+      "Entrá a notebook.google con tu cuenta de Google y creá un cuaderno nuevo con el nombre de la materia, por ejemplo \"Mecánica de Fluidos\".",
+      "Subí como fuentes el apunte de la cátedra en PDF, las diapositivas de la clase (si están en Google Slides) o el link de una clase grabada en YouTube.",
+      "En el chat preguntale: \"Con mis apuntes, explicame cuándo se puede usar la ecuación de Bernoulli y cuándo no\". Tocá las citas de la respuesta para ver de qué parte del apunte sale.",
+      "En el panel Studio generá tarjetas de memoria (flashcards) o un cuestionario. Con el ícono del lápiz elegís la dificultad, la cantidad y el tema, por ejemplo pérdidas de carga en cañerías.",
+      "Hacé el cuestionario, marcá las tarjetas que no sabías y repetí solo esas: así ves qué temas te faltan antes del parcial."
+    ],
+    "ojo": "Puede equivocarse con fórmulas, signos y unidades: verificá todo contra el apunte. No subas datos personales ni material que la cátedra no quiera difundir. Google dice que no usa tus fuentes para entrenar sus modelos, salvo que le mandes comentarios.",
+    "url": "https://notebook.google/",
+    "fuentes": [
+      {
+        "nombre": "Gemini Notebook Help: qué es Gemini Notebook",
+        "url": "https://support.google.com/gemininotebook/answer/16164461?hl=en",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Gemini Notebook Help: planes y límites",
+        "url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Gemini Notebook Help: tarjetas y cuestionarios",
+        "url": "https://support.google.com/gemininotebook/answer/16958963?hl=en",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Gemini Notebook Help: privacidad",
+        "url": "https://support.google.com/gemininotebook/answer/17004255?hl=en",
+        "tipo": "oficial"
+      }
+    ]
+  },
+  "oportunidades": [
+    {
+      "titulo": "Smart Buildings Competition: controlar la climatización de edificios con IA",
+      "tipo": "Concurso",
+      "quien": "NSF AI Institute in Dynamic Systems, Harvard, Columbia y otros, en Kaggle",
+      "modalidad": "Online",
+      "para_quien": "Mayores de 18 con cuenta en Kaggle; abierto a residentes de Argentina. Se puede competir solo o en equipo.",
+      "costo": "Gratis",
+      "fecha_limite": "2027-01-03",
+      "fecha_evento": "2027-01-15",
+      "descripcion": "Entrenar un control de calefacción y aire acondicionado (HVAC) que ahorre energía sin perder confort en edificios simulados que no vio antes. Ideal para unir Termodinámica con aprendizaje automático. Hay que anotarse antes del 3/1; entrega final el 15/1.",
+      "url": "https://www.kaggle.com/competitions/neurips-2026-smart-buildings"
+    },
+    {
+      "titulo": "Google: agentes de IA para el Physical-Engineering's Last Exam",
+      "tipo": "Concurso",
+      "quien": "Google, en Kaggle",
+      "modalidad": "Online",
+      "para_quien": "Mayores de 18 con cuenta en Kaggle; equipos de hasta 5. Hace falta saber programar en Python.",
+      "costo": "Gratis (Google pone el modelo para la evaluación final)",
+      "fecha_limite": "2027-01-05",
+      "fecha_evento": null,
+      "descripcion": "Armar un agente de IA que resuelva 85 tareas reales de ingeniería estructural, civil, eléctrica y mecánica, y explicar en un informe dónde falla. Es exigente, pero leer las tareas y los informes publicados ya enseña mucho. Entrega: 5/1, 20:59 de Argentina.",
+      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam"
+    },
+    {
+      "titulo": "5-Day AI Evaluation Intensive: cómo medir si un agente de IA funciona",
+      "tipo": "Curso",
+      "quien": "Google y Kaggle",
+      "modalidad": "Online, en inglés",
+      "para_quien": "Pensado para quien ya armó un agente de IA; no es introductorio. Cuenta de Kaggle con teléfono verificado.",
+      "costo": "Gratis",
+      "fecha_limite": null,
+      "fecha_evento": "2027-01-25",
+      "descripcion": "Del 25 al 29 de enero: cada día trae un documento, una práctica con código y una transmisión en vivo. No publican fecha de cierre de inscripción. Si recién empezás con agentes, Kaggle recomienda hacer antes su curso de agentes de cinco días.",
+      "url": "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google"
+    },
+    {
+      "titulo": "Ansys Innovation Courses: simulación de estructuras y fluidos",
+      "tipo": "Curso",
+      "quien": "Ansys (Synopsys)",
+      "modalidad": "Online, a tu ritmo, en inglés",
+      "para_quien": "Estudiantes e ingenieros que recién empiezan",
+      "costo": "Gratis",
+      "fecha_limite": null,
+      "fecha_evento": null,
+      "descripcion": "Cursos con videos, ejercicios y cuestionarios sobre análisis de tensiones, uniones abulonadas precargadas, capa límite o flujo en toberas, con simulaciones en Ansys. No tienen fechas: se hacen cuando quieras. Sirven para ir de la teoría a la simulación.",
+      "url": "https://ansys.synopsys.com/academic/learning-resources"
+    }
+  ],
   "notas_internas": "Prueba retroactiva corrida el 11 de diciembre para la semana del 30/11 al 6/12: el resumen está escrito desde el domingo 6. No había resumen semanal anterior en semanales/. Las búsquedas web muestran novedades posteriores al 6 (por ejemplo, SpaceX y Tesla cortaron sus negociaciones de fusión el 7 de diciembre) que no se incluyeron para respetar la fecha del resumen; la fusión SpaceX-Tesla quedó fuera también porque salió un solo día. Para que el mensaje de Telegram entre en 4096 caracteres se dejaron 5 noticias y 2 historias (DeepSeek quedó en el panorama y en la explicación de Anthropic; la historia sobre cómo frenar el ritmo de la IA quedó cubierta por la noticia 2 y el plazo del 31/12). Verificado hoy: aviso de Nvidia ante la SEC (prórroga de 5 días según la regla 12b-25; el '9 de diciembre' sale de la edición del 5/12 y coincide con el plazo de 40 días tras el 25 de octubre), entrada de Anthropic al Nasdaq 100 el 21/12 (Yahoo Finance) y controles chinos desde el 29/12 (varias fuentes en búsqueda). El plazo del 31/12 de la Casa Blanca sigue sin confirmar (solo Reuters). No se agregaron fuentes nuevas porque todos los datos salen de las ediciones. No se detectaron instrucciones sospechosas."
 }

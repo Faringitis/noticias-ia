@@ -257,14 +257,17 @@ def mensaje_telegram(s, base_url):
         lineas += [f"⚙️ <b>IA e Ingeniería Mecánica:</b> {e(s['ingenieria'])}", ""]
     lineas.append("👀 <b>Para la semana que viene</b>")
     lineas += [f"• {e(x)}" for x in s["para_la_semana_que_viene"]]
-    extras = [x for x, campo in (("🧪 Probalo vos", "probalo"), ("🎓 Oportunidades", "oportunidades")) if s.get(campo)]
-    if extras:
-        lineas += ["", f"{' y '.join(extras)}: en los mensajes siguientes."]
     texto = "\n".join(lineas)
 
     botones = [{"text": f"{i} · {it['titulo_corto']}", "url": url_ref(base_url, it["ref"])}
                for i, it in enumerate(s["lo_mas_importante"], 1)]
     filas = [botones[k:k + 2] for k in range(0, len(botones), 2)]
+    # Las secciones prácticas llegan en mensajes aparte; acá solo un botón a cada una, sin gastar texto.
+    extras = [{"text": texto_boton, "url": f"{pagina_de(s, base_url)}#{campo}"}
+              for texto_boton, campo in (("🧪 Probalo vos", "probalo"), ("🎓 Oportunidades", "oportunidades"))
+              if s.get(campo)]
+    if extras:
+        filas.append(extras)
     filas.append([{"text": "📖 Resumen completo", "url": pagina_de(s, base_url)}])
     return texto, {"inline_keyboard": filas}
 
