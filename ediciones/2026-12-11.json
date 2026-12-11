@@ -1,0 +1,302 @@
+{
+  "fecha": "2026-12-11",
+  "intro": "Time elige a Dario Amodei como Persona del Año mientras Anthropic admite más riesgos y frena su próximo modelo. Huang promete cambiar cómo vende Nvidia, y un centro de datos frenado sacude la Bolsa.",
+  "noticias": [
+    {
+      "titulo": "La revista Time elige a Dario Amodei, CEO de Anthropic, como Persona del Año 2026",
+      "titulo_corto": "Amodei, Persona del Año",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Time eligió a Dario Amodei, cofundador y CEO de Anthropic (la empresa que hace Claude), como su Persona del Año 2026.",
+      "detalle": [
+        "La revista Time anunció el jueves 10 de diciembre que su Persona del Año 2026 es Dario Amodei, cofundador y director ejecutivo de Anthropic. El editor en jefe, Sam Jacobs, explicó en una carta a los lectores que lo eligieron por impulsar una nueva forma de inteligencia, por hablar en público tanto de las promesas como de los riesgos de la IA y por encabezar una carrera que, según la revista, define la época.",
+        "Time lo describe como una figura llena de contradicciones: alguien que advierte que la IA podría curar el cáncer pero también causar daños enormes, y que aun así sigue adelante. La revista dice que armó el perfil a partir de entrevistas con más de 40 personas. El año pasado, Amodei ya había aparecido en la tapa grupal de los \"arquitectos de la IA\"; esta vez el título es solo para él.",
+        "La elección llega pocas semanas después de que Anthropic saliera a la Bolsa, el 19 de noviembre. Time elige a su Persona del Año desde 1927 y aclara que el título reconoce a quien más influyó en el año, para bien o para mal: no es un premio."
+      ],
+      "por_que_importa": "Es una señal de cuánto pesa hoy la IA en la agenda mundial: una de las revistas más leídas pone a un empresario del sector, conocido por sus advertencias sobre los riesgos, como la figura del año.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Reuters (vía US News)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-10/anthropic-ceo-dario-amodei-named-times-person-of-the-year",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Anthropic sube su evaluación de riesgos por un modelo interno más capaz y frena hasta enero el entrenamiento del próximo",
+      "titulo_corto": "Anthropic frena y evalúa",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "Anthropic actualizó su informe de riesgos: ya no puede asegurar que el riesgo de que la IA acelere sola su propio desarrollo sea bajo, y posterga hasta enero el preentrenamiento de su próximo gran modelo para reforzar la seguridad.",
+      "detalle": [
+        "El 10 de diciembre, Anthropic publicó dos actualizaciones de su informe de riesgos de agosto. El motivo es un modelo que usa solo internamente, llamado \"Model 7\", que según la empresa es bastante más capaz que los anteriores. En desalineación (que el modelo persiga objetivos distintos de los que se le dieron) el riesgo sigue calificado como \"bajo\", pero la empresa aclara que aumentó desde agosto. Dice que el cambio no se debe a un incidente concreto, sino a que con un modelo más capaz es más difícil estar seguros.",
+        "En automatización de la investigación en IA (que los modelos mejoren a los modelos con poca ayuda humana), la calificación pasó de \"bajo\" a \"incierto\". Anthropic reconoce que algunas mejoras hechas por sus modelos ya fueron lo bastante buenas para usarse directamente en producción. El motivo principal, según la empresa, es la seguridad: cree que ningún laboratorio de punta puede hoy impedir que un atacante muy sofisticado robe los pesos de un modelo (los archivos que lo componen).",
+        "Como respuesta, posterga hasta enero el preentrenamiento (la primera y más costosa etapa de entrenamiento) de su próximo modelo de punta, y podría extender la pausa. Además, prueba una espera de 14 días antes de usar un modelo nuevo para investigar capacidades y exige computadoras muy restringidas para entrenar y correr sus modelos más potentes. Las calificaciones dependen en parte del criterio de la empresa; promete un informe completo en los próximos meses."
+      ],
+      "por_que_importa": "Es poco común que una empresa de IA diga en público que no puede descartar un riesgo y que frene su propio trabajo por eso. Muestra que el ritmo de mejora de los modelos ya preocupa dentro de los laboratorios.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Actualización: Huang dice al Congreso que Nvidia dejará de vender sus sistemas a algunas nubes y seguirá siendo su dueña",
+      "titulo_corto": "Nvidia cambia de modelo",
+      "categoria": "Hardware",
+      "veracidad": "confirmada",
+      "breve": "En una audiencia cerrada ante el Comité de Inteligencia de la Cámara de Representantes de EE. UU., Jensen Huang dijo que Nvidia seguirá siendo dueña de los sistemas que entrega a nubes regionales, para poder rastrearlos y evitar que terminen en China.",
+      "detalle": [
+        "Jensen Huang, CEO de Nvidia, declaró el jueves 10 de diciembre en una sesión secreta del Comité de Inteligencia de la Cámara de Representantes, su tercera presentación ante el Congreso este mes. Llevó un plan para frenar el desvío de chips a China: en lugar de vender chips y piezas sueltas, Nvidia entregará sistemas completos a los proveedores de nube y seguirá siendo su dueña mientras se usen. Según TechCrunch, Huang lo resumió así: un proveedor no puede revender sistemas que no son suyos.",
+        "Los proveedores tendrán que informarle a Nvidia quiénes son todos sus usuarios y, cuando haga falta, pedir licencias al Departamento de Comercio. Las nubes fuera de EE. UU. deberán instalar Fleet Intelligence, un programa de Nvidia que muestra dónde está y cómo se usa cada equipo, y la empresa hará inspecciones físicas. SiliconANGLE agrega que el equipo de inteligencia de Nvidia compartirá información con el gobierno y que el jefe de seguridad pasa a tener rango ejecutivo.",
+        "El plan responde al caso Megaspeed, la nube de Singapur acusada de desviar chips a China. Huang volvió a calificar su relación con la exdirectora de esa empresa como un grave error personal y una falta de criterio en seguridad. Los legisladores siguen con dudas: el senador Mark Warner quiere citarlo otra vez en enero, y la acción de Nvidia ya perdió todo lo que había subido tras su regreso como CEO."
+      ],
+      "por_que_importa": "Si Nvidia pasa a alquilar en vez de vender, cambia cómo se distribuye el hardware de IA en el mundo y le da a una sola empresa un control enorme sobre quién usa esa capacidad.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Wired",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Nscale frena por falta de dinero un centro de datos para Anthropic y Wall Street cae cerca de 3%",
+      "titulo_corto": "Nscale frena; cae la Bolsa",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "Nscale, respaldada por Nvidia, pausó la obra del campus Monarch en Virginia Occidental mientras busca financiación. Ese día, las dudas sobre cómo se pagan los centros de datos de IA y las tasas de interés hundieron a la Bolsa de EE. UU.",
+      "detalle": [
+        "Nscale, una empresa británica que construye centros de datos con apoyo de Nvidia, anunció que reduce y pausa las obras del Monarch Compute Campus, en Virginia Occidental, mientras consigue el dinero para el proyecto. Espera cerrar la financiación en el primer trimestre de 2027, pero admite que \"las condiciones del mercado\" lo están demorando. Según TechCrunch, Nscale iba a darle a Anthropic cerca de un tercio de la capacidad inicial del campus, de 1,38 gigavatios (más o menos lo que consume una ciudad grande). Anthropic había dicho que gastaría hasta US$45.000 millones en chips de Nvidia alojados ahí.",
+        "El freno llega cuando Nvidia, que venía funcionando como respaldo financiero de muchos de estos proyectos, empieza a ser más cautelosa. En su último informe trimestral advirtió que sus socios podrían tener problemas para conseguir capital, terrenos y energía.",
+        "El jueves, la Bolsa de Nueva York tuvo una caída fuerte: según CNN, el Dow Jones perdió 1.587 puntos (casi 3,1%), el S&P 500 bajó 2,9% y el Nasdaq 3%. Además del caso Nscale, pesaron la inflación y que la Reserva Federal anticipa más subas de tasas. Nvidia cayó 5,5%, CoreWeave 6,4% y Nebius 9,9%."
+      ],
+      "por_que_importa": "La IA depende de centros de datos que cuestan fortunas. Si el dinero para construirlos se vuelve más difícil de conseguir, puede haber menos capacidad y precios más altos para usar los modelos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "CNN (vía Local News 8)",
+          "url": "https://localnews8.com/news/national-world/cnn-national/2026/12/10/dow-tumbles-almost-1600-points-as-rate-hike-reality-collides-with-ai-worries/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "El Reino Unido publica borradores de estándares para mantener bajo control humano a las IA más avanzadas",
+      "titulo_corto": "Reino Unido: estándares IA",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "El Instituto de Seguridad de la IA británico publicó los primeros borradores de tres estándares voluntarios para los modelos más potentes, antes de la reunión del G20 en Miami. El Reino Unido preside el G20 y busca un acuerdo global.",
+      "detalle": [
+        "El AI Security Institute (AISI), el organismo del gobierno británico que prueba los modelos de IA más avanzados, publicó el jueves 10 de diciembre los primeros borradores de tres estándares voluntarios. Según Reuters, se basan en tres principios: detectar cuándo una IA falla y poder intervenir, ser transparentes sobre qué tan rápido avanza el desarrollo y revisar y documentar los riesgos.",
+        "La idea es que los gobiernos y el público vean mejor cómo se construyen estos sistemas y abrir una conversación internacional sobre cómo mantenerlos bajo control humano. El Reino Unido tiene la presidencia del G20 y quiere que los líderes firmen un acuerdo sobre límites a la IA en la cumbre de Manchester del año que viene. Antes, el tema se tratará en una reunión del G20 en Miami la semana próxima.",
+        "Por ahora son solo borradores y no obligan a nadie. Reuters señala que convencer a EE. UU. y China, las dos potencias de la IA, puede ser difícil: el gobierno de Trump prefiere poca regulación y China no exige evaluaciones de seguridad a sus modelos más avanzados."
+      ],
+      "por_que_importa": "Es uno de los primeros intentos concretos de un gobierno de fijar reglas técnicas para la IA más potente, y podría servir de base para un acuerdo internacional.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía Yahoo News)",
+          "url": "https://ca.news.yahoo.com/britain-publishes-draft-ai-safety-142137942.html",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google lanza dos modelos de transcripción que pasan audio a texto en casi 90 idiomas, ya integrados en la app de Gemini",
+      "titulo_corto": "Gemini Transcribe",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "Gemini Transcribe Live 1 transcribe en tiempo real y Gemini Transcribe 1 procesa grabaciones de hasta 8 horas, separando hasta 8 personas. Ya están en la app de Gemini, en los subtítulos de YouTube y para programadores.",
+      "detalle": [
+        "Google presentó el 10 de diciembre dos modelos para pasar voz a texto. Gemini Transcribe Live 1 trabaja en tiempo real, pensado para asistentes de voz y llamadas telefónicas, y entiende 88 idiomas. Gemini Transcribe 1 procesa grabaciones de hasta 8 horas, marca el momento exacto de cada palabra, admite 93 idiomas y distingue hasta 8 personas que hablan en audios de menos de 15 minutos. Según Google, es cerca de 30% más rápido que la versión anterior.",
+        "Los dos aceptan hasta 1.000 términos propios (por ejemplo, nombres técnicos o de materias) para no equivocarse con ellos, y detectan solos el idioma. Google dice que el modelo en vivo es el primero en el ranking Voice Arena por tasa de error en palabras, aunque esos números los publica la propia empresa.",
+        "Ya se pueden usar en la app de Gemini y en los subtítulos automáticos de YouTube, y están llegando a Chrome. Los programadores pueden usarlos desde la API de Gemini y Google AI Studio. El anuncio no informa precios."
+      ],
+      "por_que_importa": "Transcribir bien una clase, una reunión o una entrevista larga ahorra mucho tiempo. Poder cargar vocabulario propio ayuda con términos técnicos que otros sistemas suelen escribir mal.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google suma a su detector de contenido hecho con IA las credenciales C2PA y lanza una API para verificar imágenes",
+      "titulo_corto": "Google: detector de IA",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "SynthID Detector, la herramienta de Google para saber si una imagen, video o audio se hizo con IA, ahora también lee las credenciales de contenido C2PA. Para empresas lanzó Verify AI, una API para revisar imágenes.",
+      "detalle": [
+        "Google anunció el 10 de diciembre que SynthID Detector ya puede revisar si una imagen, un video o un audio que se sube trae Content Credentials, unas etiquetas basadas en el estándar C2PA que indican cómo se creó y editó un archivo. Hasta ahora, el detector solo buscaba SynthID, la marca de agua invisible que Google y algunos socios ponen en lo que generan sus modelos. Según Google, entre esos socios están OpenAI, NVIDIA, Kakao, Apple y ahora HeyGen.",
+        "Para empresas y programadores, lanzó en Google Cloud la API Verify AI (un servicio que otros programas pueden consultar), disponible para imágenes. Combina la lectura de credenciales C2PA con una detección más amplia de imágenes hechas con IA.",
+        "La limitación importante: que un archivo no tenga marca de agua ni credenciales no prueba que lo haya hecho una persona, porque muchas herramientas no las agregan y se pueden borrar. Google no publicó cifras de precisión."
+      ],
+      "por_que_importa": "Con imágenes y videos falsos cada vez más creíbles, tener herramientas para revisar de dónde sale un archivo ayuda a no caer en engaños, aunque todavía no son infalibles.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "tipo": "oficial"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Siemens lleva agentes de IA a sus programas de CAD: Solid Edge ya arma planos 2D solo y NX pasa a llamarse Designcenter",
+      "titulo_corto": "Siemens: IA en el CAD",
+      "categoria": "Diseño y simulación",
+      "veracidad": "oficial",
+      "breve": "Siemens actualizó Designcenter (el nuevo nombre de NX) con un servidor MCP para conectar asistentes de IA y agentes para tareas de ingeniería. En Solid Edge, la IA genera planos 2D desde el modelo 3D y Siemens dice que ahorra entre 60% y 80% del tiempo.",
+      "detalle": [
+        "Siemens anunció el 9 de diciembre novedades en Designcenter, la familia de programas de ingeniería que incluye a lo que antes se llamaba NX y a Solid Edge, un CAD de la misma categoría que SolidWorks. La principal es un servidor MCP (Model Context Protocol, un estándar para conectar asistentes de IA con otros programas): permite que la IA que elija cada empresa trabaje con el CAD usando los datos de ingeniería guardados en Teamcenter, su sistema de gestión de datos de producto.",
+        "También suma agentes especializados que ayudan a entender diseños ajenos y sus dependencias, buscan información técnica con preguntas en lenguaje común, corren chequeos de validación y arman documentación. En Solid Edge, un copiloto encuentra y ejecuta comandos a partir de una frase, y un \"modo agente\", por ahora en acceso anticipado, hace tareas de varios pasos como exportar archivos o crear planos. La generación automática de planos 2D a partir del 3D, según Siemens, reduce entre 60% y 80% el tiempo hasta tener un plano listo para revisar.",
+        "Hay además una herramienta que muestra cómo un cambio de diseño afecta a simulación, fabricación y calidad, y un nivel de licencia más barato con gestión de datos incluida. Las cifras son de Siemens y no hay fechas de disponibilidad para la mayoría de las funciones."
+      ],
+      "por_que_importa": "Muestra hacia dónde va el CAD que vas a usar: asistentes que hacen planos, buscan información y revisan diseños. Saber dibujar sigue siendo clave, pero revisar lo que propone la IA va a ser parte del trabajo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Siemens",
+          "url": "https://news.siemens.com/en-us/siemens-designcenter-2026-updates/",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "engineering.com",
+          "url": "https://www.engineering.com/siemens-updates-designcenter-with-industrial-ai-tools/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Black Forest Labs, la de FLUX, compra mimic para hacer robots de fábrica que aprenden mirando videos",
+      "titulo_corto": "FLUX compra mimic",
+      "categoria": "Robótica",
+      "veracidad": "confirmada",
+      "breve": "La alemana Black Forest Labs compró mimic robotics, una empresa de Zúrich que hace manos robóticas y entrena robots industriales con un modelo basado en FLUX. Ya los probó en Audi.",
+      "detalle": [
+        "Black Forest Labs, la empresa de Friburgo (Alemania) conocida por FLUX, sus modelos que generan imágenes y video, compró mimic robotics, de Zúrich. mimic pasará a ser su división de robótica y suma más de 60 empleados. No se informó el precio.",
+        "mimic fue fundada en 2024 por investigadores de la ETH de Zúrich. Hace la M1, una mano robótica diestra inspirada en la anatomía humana, y la U1, un dispositivo que se pone una persona para registrar cómo hace una tarea. Su software es un modelo de \"video-acción\": aprende de muchísimos videos de personas trabajando, después de demostraciones grabadas con la U1 y por último de datos de robots reales. Según The Robot Report, su modelo FLUX-mimic, entrenado sobre FLUX 3, ya se probó y se usa en Audi.",
+        "La nueva división ofrecerá robots completos a fábricas y venderá sus modelos a otras empresas de robótica, incluso en versión abierta. Wired presenta la compra como una apuesta para devolverle a Europa capacidad de fabricación frente a China. No se publicaron datos de precisión ni de velocidad de los robots."
+      ],
+      "por_que_importa": "Muestra cómo la IA que genera video empieza a usarse para que los robots aprendan tareas de montaje, algo que puede cambiar cómo se automatizan las líneas de producción.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "The Robot Report",
+          "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Wired",
+          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "jon_video": {
+    "id": "mN7T3gpfml4",
+    "titulo": "La IA podría provocar un colapso irreversible - Martin Rees",
+    "resumen_url": null
+  },
+  "jon_resumen": {
+    "base": "descripcion",
+    "de_que_trata": "Entrevista de Jon con Martin Rees, astrofísico, expresidente de la Royal Society y cofundador de un centro de Cambridge que estudia los riesgos que amenazan a la humanidad. Hablan de los riesgos de la IA y la biotecnología, del espacio y del futuro de la inteligencia.",
+    "explicacion": [
+      "Según la descripción del video, el invitado es Martin Rees, astrofísico y cosmólogo británico, que presidió la Royal Society (la academia de ciencias del Reino Unido) y cofundó el CSER de Cambridge, un centro que investiga riesgos para la supervivencia humana. Es una charla larga, de más de una hora.",
+      "La primera parte trata de los riesgos que amenazan a la humanidad. El título y los capítulos indican que Rees habla de la IA como posible causa de un \"colapso irreversible\", junto con la biotecnología, y de qué papel deberían cumplir los gobiernos y las empresas frente a la IA.",
+      "Después la conversación se va al espacio: si estamos solos en el universo, civilizaciones con \"mil millones de ventaja\" (como dice uno de los capítulos), los límites de una superinteligencia y si conviene mandar robots o astronautas. También discuten el plan de Elon Musk de colonizar Marte y lo difícil que sería vivir ahí.",
+      "El cierre vuelve a temas humanos: los límites de nuestra inteligencia, cómo la IA va a cambiar la educación, si las máquinas podrían tener consciencia o ser nuestras sucesoras, la tensión entre libertad y seguridad y la desigualdad que puede crear la tecnología. La descripción no cuenta qué responde Rees a cada pregunta, así que este resumen solo puede listar los temas."
+    ],
+    "puntos_clave": [
+      {
+        "texto": "Rees repasa los riesgos que podrían amenazar la supervivencia humana.",
+        "segundo": 126
+      },
+      {
+        "texto": "Habla de la IA como posible causa de un colapso irreversible.",
+        "segundo": 342
+      },
+      {
+        "texto": "Discuten qué deberían hacer gobiernos y empresas frente a la IA.",
+        "segundo": 727
+      },
+      {
+        "texto": "Analizan los límites de una superinteligencia.",
+        "segundo": 1836
+      },
+      {
+        "texto": "Comparan robots y astronautas para explorar el espacio.",
+        "segundo": 2055
+      },
+      {
+        "texto": "Conversan sobre cómo la IA cambiará la educación.",
+        "segundo": 3396
+      },
+      {
+        "texto": "Cierran con el dilema entre libertad y seguridad y la desigualdad tecnológica.",
+        "segundo": 3967
+      }
+    ]
+  },
+  "notas_internas": "Fuente caída: TechXplore Ingeniería (HTTP 404). Video de Jon: entrevista con Martin Rees (es_noticias false), único largo sin cubrir; sin resumen Plaud, se usaron descripción, copete y capítulos; se ignoraron los segmentos de InfoJobs/Viterbit, Hostinger y ElevenLabs. Amodei: el monto de la salida a Bolsa de Anthropic difiere entre fuentes (US$81.000 vs US$93.500 millones), por eso no se puso. Nvidia: Wired y The Verge no legibles; se usó su texto del feed más TechCrunch y SiliconANGLE (lectura completa). Bolsa: cifras de CNN; Bloomberg da números algo distintos (S&P -2,6%). Reino Unido: Reuters leído vía Yahoo; segunda mención en ABC Australia. Google SynthID: solo fuente oficial. Siemens: comunicado oficial leído. Descartadas: Getty pierde apelación contra Stability (titular de Reuters vía Google Noticias; búsquedas indican fallo pendiente, no verificado), Midjourney V9 (sin anuncio oficial ni medio serio leído), renuncia del ingeniero de Google Jeff Klingner (solo TechCrunch), OpenAI y cryo-EM con GPT-6.2 Astra (solo feed oficial, sin segunda fuente), Amazon y aparatos en 2027 (Ars no legible), ataque con IA en Grecia (AP vía Google Noticias, detalles de principios de diciembre), Leo AI 'supera a Ansys y Abaqus' (afirmación de la empresa sin verificar), QUICKSURFACE AI (una sola fuente, sin cifras). Microsoft 'neuralese' y Muse ya cubiertos. No se encontraron instrucciones sospechosas en las fuentes."
+}
