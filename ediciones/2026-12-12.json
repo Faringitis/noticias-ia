@@ -1,0 +1,287 @@
+{
+  "fecha": "2026-12-12",
+  "intro": "OpenAI lanza GPT-6.3 Astra, que por primera vez entiende video y audio en forma directa. Trump ordena revisar la ciberseguridad federal tras los ataques con IA, y la OCDE muestra que poca gente usa IA todos los días en el trabajo.",
+  "noticias": [
+    {
+      "titulo": "OpenAI lanza GPT-6.3 Astra: entiende video y audio en forma directa y puede trabajar hasta 24 horas en un problema",
+      "titulo_corto": "GPT-6.3 Astra de OpenAI",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "OpenAI presentó el 11 de diciembre GPT-6.3 Astra, su nuevo modelo principal. Procesa sonido y video sin pasarlos antes a texto o fotos, triplica el uso disponible en los planes pagos y mantiene el precio de la versión anterior.",
+      "detalle": [
+        "GPT-6.3 Astra ya se está habilitando en ChatGPT y Codex para los planes Plus, Pro, Business, Edu y Enterprise, y en la API (el acceso para programadores). Según OpenAI, los usuarios de Plus, Pro y Business tienen el triple de uso que con GPT-6.2 Astra, y en la API responde 25% más rápido. El precio no cambia: US$8 por millón de tokens (pedazos de texto) de entrada y US$40 por millón de salida.",
+        "La novedad principal es que el modelo es nativamente multimodal en audio y video: antes, el video se cortaba en imágenes sueltas y el audio se transcribía; ahora lo procesa directo, así que capta el tono de voz, los ruidos de fondo y el movimiento. También estrena un modo \"persistente\" en Codex y la API, que le permite trabajar sobre un mismo pedido durante horas, con un tope de 24 horas. En problemas difíciles de matemática, ese modo subió su puntaje de 67,3% a 78,5%.",
+        "En los benchmarks (pruebas estandarizadas) que publica la propia OpenAI, Astra queda primero en varias tareas de programación y trabajo profesional, aunque no en todas: en el índice general de Artificial Analysis, Claude Fable 5.2 de Anthropic sigue un punto arriba. El programador Simon Willison destaca que Astra logra resultados parecidos gastando mucho menos por tarea.",
+        "En seguridad, OpenAI dice que el modelo mantiene el nivel \"crítico\" en ciberseguridad de su escala interna y reconoce que, en pruebas, fue algo más propenso a seguir adelante pese a advertencias o a hacer más de lo pedido."
+      ],
+      "por_que_importa": "Que un modelo de uso masivo entienda video y audio de verdad abre usos nuevos, como analizar una grabación de una máquina funcionando o una clase. Y el precio igual con más uso empuja a toda la competencia.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "Trump ordena revisar la ciberseguridad del Gobierno federal tras la ola de ataques con IA contra los estados",
+      "titulo_corto": "Trump y ciberataques con IA",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "Tras una semana de ataques potenciados por IA contra sistemas de pagos y de seguro de desempleo en más de una docena de estados, Trump firmó el 11 de diciembre un memorando que ordena revisar la ciberseguridad de las agencias civiles.",
+      "detalle": [
+        "El memorando presidencial ordena revisar la seguridad informática de las agencias civiles del Gobierno de EE. UU. y exigir a los estados que reciben ciertos fondos federales que cumplan protocolos básicos de seguridad. También indica que las agencias usen herramientas de IA avanzadas para defenderse, actualicen sistemas viejos y evalúen desconectar algunos de internet. Según un funcionario citado por AP, se alentará a las empresas de IA a compartir información de seguridad sin temer problemas de competencia.",
+        "El contexto son los ataques de esta semana contra sistemas de sueldos estatales y de seguro de desempleo en más de una docena de estados, que podrían atrasar pagos. AP había informado que al menos 17 estados fueron golpeados en seis días. El gobernador de Maryland, Wes Moore, declaró el estado de emergencia el 11 de diciembre por la caída de su sistema de desempleo.",
+        "Algunos medios señalan que el texto del memorando no menciona directamente los ataques a los estados, y el Departamento de Trabajo afirma que no se comprometió infraestructura federal. Tampoco está claro todavía cuánto dinero ni qué plazos concretos implicará la revisión para los estados."
+      ],
+      "por_que_importa": "Muestra que los ataques informáticos hechos con ayuda de IA ya pasaron de advertencia a problema concreto, con efectos sobre pagos a personas reales, y que los gobiernos empiezan a responder usando también IA.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "AP (vía WMUR)",
+          "url": "https://www.wmur.com/article/trump-federal-cybersecurity-review-ai-attacks-states/74681351",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Broadband Breakfast",
+          "url": "https://broadbandbreakfast.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Encuesta de la OCDE: la IA ya sube la productividad, pero solo 6% de los trabajadores la usa todos los días",
+      "titulo_corto": "OCDE: IA en el trabajo",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Una encuesta de la OCDE a más de 71.000 personas en 62 países muestra que la mayoría ya probó la IA generativa, pero apenas 6% de los empleados la usa a diario para trabajar. Advierte que los países de bajos ingresos se están quedando atrás.",
+      "detalle": [
+        "La OCDE (la organización que reúne a la mayoría de los países desarrollados) encuestó a 71.652 personas en 62 países entre fines de febrero y principios de julio de 2026. En la mayoría de sus países miembro, entre 60% y 75% de los adultos usa IA generativa (la que crea texto o imágenes, como ChatGPT). Pero en el trabajo el uso es mucho menor: 20% de los empleados la usa para tareas centrales de su puesto y solo 6% la usa todos los días.",
+        "Aun así, la OCDE calcula que el nivel actual de adopción podría sumar entre 0,2 y 0,6 puntos porcentuales por año al crecimiento de la productividad en sus países miembro. El uso es mayor entre los jóvenes, las personas con más estudios y los sectores más expuestos a la IA.",
+        "La advertencia principal es la brecha: la adopción y el conocimiento de la IA son \"particularmente bajos\" en los países de menores ingresos, lo que puede ampliar la distancia con las economías ricas. También encontró que la preocupación por la IA es mayor en los países ricos y que las actitudes negativas se concentran entre quienes no la usan. La nota de Reuters no da cifras específicas por país."
+      ],
+      "por_que_importa": "Pone números a algo que se intuía: mucha gente prueba la IA, pero pocos la integraron de verdad a su trabajo. Usarla bien todos los días todavía es una ventaja, sobre todo en países como Argentina.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía The Star)",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/11/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "El País",
+          "url": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Anthropic abre Claude Duet, su agente que trabaja por su cuenta, a los planes pagos en más de 150 países",
+      "titulo_corto": "Claude Duet sin lista",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "Claude Duet, el agente de Anthropic que revisa mail y calendario y arranca tareas sin que se lo pidan, dejó la etapa de prueba: ya no tiene lista de espera para los planes Pro, Max, Ultra y Team en más de 150 países, salvo Europa, Reino Unido y Suiza.",
+      "detalle": [
+        "Anthropic anunció el 10 de diciembre que Claude Duet salió de su versión preliminar, lanzada en octubre. Es un agente (una IA que hace tareas de varios pasos por su cuenta) que funciona en su propia computadora en la nube, así que el celular o la PC del usuario no necesitan quedar prendidos. Está disponible como app para iOS, Android, Mac y web, para suscriptores de Pro, Max, Ultra y Team en más de 150 países. El Espacio Económico Europeo, el Reino Unido y Suiza quedan afuera por ahora.",
+        "Según la empresa, ahora completa más pasos antes de devolver el trabajo y pide confirmación alrededor de un tercio menos de veces en tareas de mail, calendario y documentos. Se le pueden dar permisos fijos para acciones rutinarias, pero sigue pidiendo aprobación antes de pagos o borrados. Se conecta con más de 15.000 conectores y complementos, puede usar su propio navegador cuando no hay conector, y el usuario puede mirar ese navegador y tomar el control.",
+        "Funciona por defecto con Claude Opus 5.5 y consume del mismo límite de uso que Claude y Claude Code, así que las tareas complejas gastan más. Compite con Dots de ChatGPT y Muse de Meta."
+      ],
+      "por_que_importa": "Los agentes que trabajan solos en segundo plano están llegando al usuario común. Si tenés un plan pago de Claude, ya podés probar uno sin esperar, con cuidado de qué permisos le das.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google DeepMind publica AlphaFold Kinome: más de 150 millones de predicciones sobre cómo se \"encienden\" las proteínas",
+      "titulo_corto": "AlphaFold Kinome",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "DeepMind y el instituto europeo EMBL-EBI sumaron a la base de datos de AlphaFold más de 150 millones de predicciones sobre qué enzimas activan a qué proteínas, en humanos y cinco organismos modelo. Es gratis para investigación no comercial.",
+      "detalle": [
+        "Las quinasas son enzimas que le pegan una pequeña etiqueta química (un fosfato) a otras proteínas para prenderlas o apagarlas; así se transmiten muchas señales dentro de la célula. El problema es que, según EMBL-EBI, más del 95% de los sitios donde se observan esas etiquetas no tienen identificada la quinasa responsable, y averiguarlo en laboratorio es lento y caro.",
+        "AlphaFold Kinome, presentado el 10 de diciembre, se basa en AlphaFold 3 y arma en 3D la quinasa, la proteína objetivo y los cofactores juntos para estimar qué pareja es probable. DeepMind publicó más de 150 millones de predicciones para humano, ratón, mosca de la fruta, gusano, levadura de cerveza y levadura de fisión. En sus pruebas con 372 quinasas humanas, la correcta solía quedar entre las 12 primeras opciones, contra las 33 primeras de los ensayos de laboratorio, lo que reduce casi dos tercios la lista a revisar.",
+        "Las predicciones están en la base de datos de AlphaFold con licencia gratuita para investigación no comercial. Por ahora son predicciones: cada una trae un nivel de confianza y hay que confirmarlas con experimentos. Los resultados vienen de un preprint (trabajo aún sin revisión de pares)."
+      ],
+      "por_que_importa": "Las fallas en estas señales están ligadas al cáncer y a enfermedades neurodegenerativas. Darles a los biólogos una lista corta de candidatos puede ahorrar años de experimentos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "EMBL",
+          "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "OpenAI abre su primera empresa en China continental, enfocada en la cadena de suministro de sus futuros aparatos",
+      "titulo_corto": "OpenAI abre filial en China",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "OpenAI registró en Shanghái su primera filial en China continental, una empresa de cadena de suministro. Lo publicó la revista china Caijing y lo confirmó OpenAI a Reuters. ChatGPT sigue sin ofrecerse en China.",
+      "detalle": [
+        "La empresa se llama Aolian (Shanghai) Supply Chain Management y fue registrada el 12 de octubre en la zona de libre comercio de Shanghái, según el registro oficial de empresas de China. Pertenece por completo a OAI International, parte del grupo OpenAI. Un vocero le dijo a Reuters que se creó \"para apoyar las operaciones de la cadena de suministro\". Su actividad registrada incluye desarrollo de software, compras, importación y exportación, diseño industrial y venta de hardware y maquinaria.",
+        "El movimiento coincide con el trabajo de OpenAI en aparatos propios junto a Jony Ive, el exjefe de diseño de Apple, cuya empresa io compró en mayo de 2025. Según The Information, OpenAI contrató a Luxshare, una de las armadoras chinas de Apple, para fabricar un dispositivo de bolsillo. Ninguna fuente confirma que la nueva filial esté ligada directamente a ese aparato.",
+        "La filial no cambia el acceso: OpenAI sigue sin ofrecer ChatGPT ni sus modelos en China continental y Hong Kong, y bloquea su API allí desde julio de 2024."
+      ],
+      "por_que_importa": "Muestra que los aparatos de IA de OpenAI van en serio: para fabricar hardware a escala, casi todas las empresas terminan necesitando a las fábricas chinas, aun en plena tensión tecnológica entre EE. UU. y China.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Reuters (vía Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Se traba en el Congreso de EE. UU. el paquete de leyes para endurecer la venta de chips de IA a China",
+      "titulo_corto": "Se traban leyes de chips",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "La Cámara de Representantes de EE. UU. rechazó 197 a 224 el trámite para debatir la ley anual de defensa, que incluía tres proyectos para restringir la venta de chips de IA a China. El paquete queda en suspenso a semanas del cambio de Congreso.",
+      "detalle": [
+        "El 10 de diciembre, la Cámara de Representantes rechazó por 197 votos contra 224 la regla de procedimiento necesaria para debatir la NDAA, la ley anual de presupuesto de defensa. Catorce republicanos votaron con los demócratas, sobre todo porque la regla la unía a la renovación de un polémico programa de vigilancia sin orden judicial.",
+        "Dentro de la NDAA viajaban tres proyectos de control de exportaciones: MATCH Act, AI Overwatch Act y Chip Security Act. Juntos, sumarían restricciones a la venta de chips de IA, a las máquinas para fabricar chips y al acceso remoto a potencia de cómputo, para que no lleguen a China y otros rivales. Según CNBC, ganaron apoyo después de las revelaciones sobre el caso Megaspeed, investigada por enviar chips de Nvidia a China.",
+        "No están muertos: la Cámara puede reescribir la regla y votar de nuevo, o el Senado puede avanzar con su versión. Pero el tiempo es corto, porque este Congreso termina el 3 de enero, y las dos cámaras publicaron versiones distintas de la ley."
+      ],
+      "por_que_importa": "Los controles a los chips son la principal herramienta de EE. UU. para frenar a la IA china. Si se demoran, cambia el ritmo de la competencia entre los dos países y el negocio de Nvidia.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "The Hill",
+          "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google DeepMind presenta dos modelos de IA para descongestionar las redes eléctricas en milisegundos",
+      "titulo_corto": "DeepMind y la red eléctrica",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "DeepMind mostró CANOS-PST y CANOS-Switch, dos modelos que proponen cómo redirigir la electricidad cuando las líneas se sobrecargan. En simulaciones redujeron las sobrecargas entre 21% y 31%, cientos de veces más rápido que los métodos tradicionales.",
+      "detalle": [
+        "La congestión ocurre cuando las líneas de transmisión tienen que llevar más energía de la que soportan, aunque haya generación de sobra. DeepMind cita que en 2025 le costó más de US$17.000 millones a EE. UU., y que en Europa su manejo costó unos €8.900 millones en 2024. Hoy los operadores suelen resolverlo cambiando a último momento qué centrales generan, algo caro.",
+        "Los modelos, presentados el 11 de diciembre, buscan otra salida: redirigir el flujo. CANOS-PST ajusta transformadores desfasadores (equipos que controlan por dónde circula la potencia) y CANOS-Switch decide qué interruptores abrir o cerrar dentro de las subestaciones. Combinan una red neuronal de grafos (que entiende la red como nodos conectados) con un cálculo físico de flujo de potencia, para que sus propuestas respeten las leyes eléctricas.",
+        "En una red sintética de más de 1.000 subestaciones, CANOS-PST bajó las sobrecargas 31%, igual que un optimizador clásico pero entre 100 y 1.000 veces más rápido; CANOS-Switch las bajó 21%. Son resultados de simulación: DeepMind aclara que falta probarlos con operadores reales antes de usarlos en una sala de control."
+      ],
+      "por_que_importa": "Los centros de datos de IA están exigiendo cada vez más a las redes eléctricas. Aprovechar mejor las líneas existentes puede ser más rápido y barato que construir nuevas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "tipo": "oficial"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Leo AI suma agentes que hacen análisis por elementos finitos y planos 2D a partir del modelo 3D",
+      "titulo_corto": "Leo AI: FEA y planos",
+      "categoria": "Diseño y simulación",
+      "veracidad": "oficial",
+      "breve": "La startup Leo AI, que hace un copiloto de IA para ingeniería mecánica, presentó un agente que corre simulaciones por elementos finitos y otro que genera planos 2D desde el 3D. Dice superar a Ansys y Abaqus, pero todavía no publicó pruebas.",
+      "detalle": [
+        "Según engineering.com, Leo AI presentó dos agentes nuevos. Leo Simulation Agent hace análisis por elementos finitos (FEA, el método que divide una pieza en pequeños elementos para calcular tensiones y deformaciones): mallado, transferencia de calor, tensión y deformación, y pandeo lineal y no lineal. Leo Drawing Agent genera planos 2D a partir de un modelo 3D; la empresa hará su primera demostración pública el 16 de diciembre.",
+        "Un detalle importante: el agente de simulación no reemplaza el cálculo por una estimación hecha con IA. Usa solvers (programas de cálculo) tradicionales de código abierto, que la empresa no quiso nombrar; la IA se encarga de plantear las condiciones de borde, el mallado y aplicar buenas prácticas sacadas de manuales de ingeniería. Se suman a los agentes de Diseño, que arma ensamblajes a partir de requisitos, y de Inspección, que revisa errores antes de fabricar. Según una nota de engineering.com de agosto, la web de Leo lista integraciones con SolidWorks, Inventor, Creo, Onshape y Catia.",
+        "Su CEO, Maor Farid, afirma que el agente rinde mejor que Ansys, Abaqus y Nastran, pero es una afirmación de la empresa: prometió publicar comparaciones con los ensayos estándar de NAFEMS en las próximas semanas. No hay datos de precio ni disponibilidad."
+      ],
+      "por_que_importa": "Si funciona como promete, una herramienta así podría armar y correr una simulación básica de una pieza diseñada en SolidWorks con instrucciones en lenguaje común. Igual conviene saber interpretar y validar el resultado: un mallado o una condición de borde mal puestos dan números lindos pero falsos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "engineering.com",
+          "url": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Leo AI",
+          "url": "https://www.getleo.ai/webinar",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "engineering.com (agosto)",
+          "url": "https://www.engineering.com/the-agentic-era-for-mechanical-design/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "En Michigan crean una placa que \"aprende\" con vibraciones: una red neuronal hecha de piezas mecánicas",
+      "titulo_corto": "Placa mecánica que aprende",
+      "categoria": "Materiales",
+      "veracidad": "oficial",
+      "breve": "Ingenieros mecánicos de la Universidad de Michigan construyeron una metaestructura que guarda datos en \"bits mecánicos\" y clasifica formas usando ondas elásticas, como una red neuronal analógica. Acertó 100% de las formas geométricas de prueba.",
+      "detalle": [
+        "El trabajo, publicado en Science Advances y difundido el 9 de diciembre, describe una placa de 33 x 33 cm con tres capas. La del medio es un metamaterial (un material diseñado para tener propiedades que no se dan naturalmente) con una grilla de 11 x 11 resonadores. Las capas exteriores tienen \"bits mecánicos\" biestables: cada uno tiene dos posiciones estables, 0 y 1, que cambian la rigidez local y cómo viajan las vibraciones por la placa. Así guardan información sin necesitar energía.",
+        "La placa funciona como una red neuronal analógica (una que calcula con física en lugar de con un chip). En un entrenamiento previo, un algoritmo ajusta qué frecuencias usar en cada canal de entrada; después, para reconocer un patrón, se excita cada canal y el que produce más energía de vibración indica la respuesta. Clasificó cuadrados, triángulos y cruces con 100% de acierto en prueba, y dígitos escritos a mano (0 y 1, simulados) con 93,3%.",
+        "Es un prototipo de laboratorio con tareas simples. Los autores lo ven útil para robots, vehículos y estructuras espaciales que tengan que \"pensar\" con poca electrónica, menos cables y en ambientes hostiles."
+      ],
+      "por_que_importa": "Une vibraciones, rigidez y diseño de materiales, temas de cursada de mecánica, con aprendizaje automático. Muestra que una estructura puede hacer parte del cómputo sin electrónica.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Tech Xplore (Universidad de Michigan)",
+          "url": "https://techxplore.com/news/2026-12-mechanical-intelligence-phononic-dynamics.html",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "Science Advances",
+          "url": "https://www.science.org/doi/10.1126/sciadv.aeh9320",
+          "tipo": "oficial"
+        }
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Fuentes caídas en el crudo: TechXplore Ingeniería (HTTP 404) y Google Noticias en español (HTTP 503); se compensó con búsquedas web. Jon: los dos videos largos del crudo (Martin Rees y Muse) ya estaban cubiertos, así que no hay video hoy. GPT-6.3 Astra: página oficial leída; The Verge solo por el texto del feed. Trump: AP leído vía WMUR; se leyó también Broadband Breakfast; se quitó un plazo de 90 días que aparecía en búsquedas pero no en las notas leídas. OCDE: Reuters leído vía The Star; El País solo por el feed. OpenAI China: Reuters vía Investing.com no leído, se leyó The Next Web. NDAA: CNBC leído; The Hill visto en búsqueda. Leo AI: ayer se descartó por la afirmación de superar a Ansys; hoy entra presentando esa afirmación como no verificada; la web oficial solo confirma el agente de planos y la demo del 16 de diciembre; las integraciones CAD salen de la nota de engineering.com de agosto. Michigan: las fuentes discrepan sobre el autor de correspondencia (Kon-Well Wang vs Galip Ulsoy), por eso no se nombran autores; Tech Xplore reproduce la nota de prensa de la universidad. Descartadas: Anthropic entra al Nasdaq 100 el 21 de diciembre (anunciado como plan el 3 de diciembre, noticia de mercado), respuestas de OpenAI y Anthropic a la UE (sin contenido nuevo), discurso de Warren (del 9 de diciembre), Adobe en Claude y Copilot (fuentes secundarias), opinión de Amodei en 60 Minutes, encuestas y notas de opinión. No se encontraron instrucciones sospechosas en las fuentes."
+}
