@@ -1,0 +1,178 @@
+{
+  "semana": "2026-W50",
+  "desde": "2026-12-07",
+  "hasta": "2026-12-13",
+  "fecha": "2026-12-13",
+  "titulo": "Ataques con IA contra 17 estados, Nvidia bajo la lupa y una industria que pide reglas para frenar",
+  "panorama": [
+    "Fue la semana en que los riesgos de la IA dejaron de ser teóricos. Ataques hechos con IA golpearon los sistemas de desempleo de al menos 17 estados de EE. UU. y Trump ordenó revisar la ciberseguridad federal. A la vez, Anthropic admitió más riesgos y mantuvo frenado su próximo modelo, y Microsoft, el Reino Unido y la Casa Blanca discutieron reglas concretas para poder frenar a la IA más avanzada.",
+    "En el negocio, la semana fue tensa. Nvidia reconoció en su informe atrasado que sus controles internos no son confiables y Jensen Huang propuso que la empresa siga siendo dueña de los equipos que entrega, para que no terminen en China. OpenAI lanzó GPT-6.3 Astra, que entiende video y audio en forma directa, pero según el Wall Street Journal no llegó a sus metas de ventas de noviembre. Y el freno de un centro de datos por falta de dinero ayudó a que Wall Street cayera casi 3% en un día.",
+    "La tendencia de fondo: cuanto más capaces son los modelos, más se discute quién los controla y quién paga la cuenta. Para quien usa IA todos los días, eso puede traducirse en más límites en temas sensibles, como ya pasó con la criptografía en Claude, y en una competencia que, por ahora, sigue dando más uso por el mismo precio."
+  ],
+  "lo_mas_importante": [
+    {
+      "titulo": "Ataques con IA golpean los sistemas de desempleo de al menos 17 estados de EE. UU.",
+      "titulo_corto": "Ataques con IA a 17 estados",
+      "explicacion": "Desde el 4 de diciembre, programas de IA pidieron subsidios a nombre de muertos y cambiaron datos bancarios de beneficiarios; varios estados cerraron sus portales y el 11 Trump ordenó revisar la ciberseguridad federal. Es el primer ataque masivo conocido con IA contra un servicio público que paga a personas reales.",
+      "ref": {
+        "fecha": "2026-12-10",
+        "seccion": "n",
+        "numero": 1
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "Anthropic admite más riesgos por un modelo interno más capaz y confirma la pausa de su próximo modelo",
+      "titulo_corto": "Anthropic sube sus riesgos",
+      "explicacion": "Por un modelo interno más capaz, Anthropic pasó de \"bajo\" a \"incierto\" el riesgo de que la IA automatice la investigación en IA y mantiene frenado hasta enero su próximo gran modelo. También prohibió usar Claude para buscar formas de romper el cifrado. Ahora aplica el freno a su propio trabajo.",
+      "ref": {
+        "fecha": "2026-12-11",
+        "seccion": "n",
+        "numero": 2
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "Nvidia admite fallas en sus controles internos en medio del caso de los chips desviados a China",
+      "titulo_corto": "Nvidia admite fallas",
+      "explicacion": "En su informe atrasado admitió que sus controles financieros no son confiables y que está investigada por el caso Megaspeed, cuando EE. UU. acusaba a tres hombres de desviar US$2.500 millones en servidores con sus chips. Huang propuso que Nvidia siga siendo dueña de los equipos que entrega para rastrearlos.",
+      "ref": {
+        "fecha": "2026-12-10",
+        "seccion": "n",
+        "numero": 2
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "OpenAI lanza GPT-6.3 Astra mientras sus ventas no crecen como esperaba",
+      "titulo_corto": "GPT-6.3 Astra",
+      "explicacion": "Procesa audio y video sin pasarlos antes a texto o imágenes y da el triple de uso en los planes pagos al mismo precio. Llega en un momento delicado: según el Wall Street Journal, OpenAI no alcanzó la mayoría de sus metas de ventas de noviembre y espera que Astra cambie la tendencia.",
+      "ref": {
+        "fecha": "2026-12-12",
+        "seccion": "n",
+        "numero": 1
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "Microsoft pide leyes para frenar modelos peligrosos y gobiernos y laboratorios discuten cómo",
+      "titulo_corto": "Piden reglas para frenar",
+      "explicacion": "Brad Smith propuso que los gobiernos puedan evaluar y demorar los modelos más avanzados antes de lanzarlos. En la misma semana, OpenAI pidió un \"punto de detención\" entre laboratorios, el Reino Unido publicó borradores de estándares y, según Politico, la Casa Blanca estudia un instituto de control pagado por la industria.",
+      "ref": {
+        "fecha": "2026-12-09",
+        "seccion": "n",
+        "numero": 2
+      },
+      "fuentes": []
+    }
+  ],
+  "historias_en_curso": [
+    {
+      "tema": "Los ataques con IA contra los estados de EE. UU.",
+      "que_paso": "AP informó el 9 y 10 ataques con IA desde el 4 contra al menos 17 estados, siete con portales cerrados. El 11, Trump firmó un memorando y Maryland declaró la emergencia; su portal seguía caído al cierre de la semana.",
+      "que_sigue": "No hay fecha para que Maryland lo reactive ni se sabe quién está detrás.",
+      "fuentes": [
+        {
+          "nombre": "WJLA",
+          "url": "https://wjla.com/news/local/gov-moore-cyber-incident-affecting-marylands-unemployment-portal",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "tema": "Nvidia y los chips desviados a China",
+      "que_paso": "El 6, el fiscal general dijo no ver delitos de Nvidia; el 8 llegó la acusación por Megaspeed; el 9, el informe con fallas de control; el 10, Huang declaró por tercera vez y la Cámara trabó la ley de defensa con tres proyectos para endurecer la venta de chips a China.",
+      "que_sigue": "Según asesores citados por Reuters, habrá otro intento antes de fin de mes; este Congreso termina el 3 de enero.",
+      "fuentes": [
+        {
+          "nombre": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/house-rejects-ndaa-197-224-stalling-ai-overwatch-chip-security-and-match-export",
+          "tipo": "especialista"
+        }
+      ]
+    }
+  ],
+  "ingenieria": "OpenAI y Mazda mostraron agentes de IA que diseñan, mallan y simulan solos: bajaron 9,3% el arrastre de una CX-5 en simulación. Siemens y Leo AI sumaron agentes para planos 2D y elementos finitos. La lección para un estudiante: mejorar una pieza aislada empeoró el auto entero, así que validar sigue siendo trabajo del ingeniero.",
+  "para_la_semana_que_viene": [
+    "14 y 15 de diciembre: cumbre del G20 en Miami, con la IA entre los temas.",
+    "16 de diciembre: Leo AI muestra en público su agente de planos 2D.",
+    "21 de diciembre: Anthropic entra al índice Nasdaq 100.",
+    "3 de enero: termina este Congreso de EE. UU., plazo para destrabar los controles a los chips."
+  ],
+  "probalo": {
+    "herramienta": "Onshape (plan Student) y su asistente AI Advisor",
+    "que_es": "Un programa de CAD profesional que funciona en el navegador, sin instalar nada. Trae AI Advisor, un asistente de IA que responde dudas sobre cómo usar Onshape a partir de su documentación oficial y muestra de dónde saca cada respuesta.",
+    "para_que_te_sirve": "Para modelar piezas, ensambles y planos para las materias de dibujo y diseño desde cualquier computadora, y practicar lo mismo que hacés en SolidWorks. El asistente ayuda cuando no sabés qué herramienta usar para una operación.",
+    "costo": "Gratis con el plan Student: documentos privados ilimitados y AI Advisor. Sin simulación ni uso comercial.",
+    "pasos": [
+      "Entrá a la página de Onshape Education y creá una cuenta de estudiante: completás unos formularios con tu rol y nivel de estudios, y no hace falta un mail de la facultad.",
+      "Creá un documento nuevo y modelá una pieza simple de una práctica, por ejemplo un eje escalonado con un chavetero, para Elementos de Máquinas.",
+      "Tocá el ícono de AI Advisor en el panel del documento y preguntale, por ejemplo: \"¿Cómo hago un chavetero en un eje cilíndrico?\" o \"¿Cómo armo un plano con cotas y vistas a partir de esta pieza?\".",
+      "Abrí los links de referencia que aparecen al final de cada párrafo de la respuesta para comprobar en la ayuda oficial que el paso es correcto.",
+      "Seguí con preguntas sobre la misma pieza: el asistente tiene en cuenta lo que le preguntaste antes en esa sesión. Para empezar de cero, recargá la página."
+    ],
+    "ojo": "AI Advisor responde dudas sobre el programa: no diseña la pieza ni toma decisiones de ingeniería por vos. Puede equivocarse, así que revisá las referencias que cita. No subas planos de una empresa ni trabajos con datos privados: el plan de estudiante no admite uso comercial.",
+    "url": "https://www.onshape.com/en/education/plans",
+    "fuentes": [
+      {
+        "nombre": "Onshape: planes de educación",
+        "url": "https://www.onshape.com/en/education/plans",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Onshape Help: AI Advisor",
+        "url": "https://cad.onshape.com/help/Content/Home/ai_advisor.htm",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Onshape: AI Advisor",
+        "url": "https://www.onshape.com/en/features/ai-advisor",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Onshape Blog: planes de educación",
+        "url": "https://www.onshape.com/en/blog/education-plans-overview-student-educator-enterprise",
+        "tipo": "oficial"
+      }
+    ]
+  },
+  "oportunidades": [
+    {
+      "titulo": "NAFEMS Americas: concurso de simulación de ingeniería para estudiantes de grado",
+      "tipo": "Concurso",
+      "quien": "NAFEMS, asociación internacional de simulación de ingeniería",
+      "modalidad": "Online (el ganador viaja a presentar en EE. UU.)",
+      "para_quien": "Estudiantes de los dos últimos años de una ingeniería de grado. No aclara qué países: conviene confirmar por mail que acepta universidades argentinas.",
+      "costo": "Gratis (no menciona costo de inscripción)",
+      "fecha_limite": "2027-02-26",
+      "fecha_evento": null,
+      "descripcion": "Se presenta un resumen de 300 palabras de un proyecto con simulación (estructuras, fluidos, dinámica). Los finalistas mandan un video el 7/5. Premio: US$1.000 y viaje a la conferencia de NAFEMS en 2028. Sirve para mostrar un trabajo final o una práctica fuerte.",
+      "url": "https://www.nafems.org/professional-development/student-awards/americas/"
+    },
+    {
+      "titulo": "Curso gratuito de robótica con IA (LeRobot)",
+      "tipo": "Curso",
+      "quien": "Hugging Face",
+      "modalidad": "Online, a tu ritmo, en inglés",
+      "para_quien": "Saber lo básico de Python; álgebra lineal y cálculo ayudan. No hace falta tener un robot.",
+      "costo": "Gratis",
+      "fecha_limite": null,
+      "fecha_evento": null,
+      "descripcion": "Va de la robótica clásica al aprendizaje automático, con código y cuestionarios. Hoy están las primeras unidades (introducción y robótica clásica); las de aprendizaje por refuerzo e imitación llegan después. Sin fechas ni certificado.",
+      "url": "https://huggingface.co/learn/robotics-course/unit0/1"
+    },
+    {
+      "titulo": "Physical AI Learning: cursos de simulación de robots y gemelos digitales",
+      "tipo": "Curso",
+      "quien": "NVIDIA",
+      "modalidad": "Online, a tu ritmo, en inglés",
+      "para_quien": "Desde nivel inicial (Getting Started With Isaac Sim, 4 a 6 horas). Para practicar hace falta una PC con placa NVIDIA o pagar una nube.",
+      "costo": "Gratis",
+      "fecha_limite": null,
+      "fecha_evento": null,
+      "descripcion": "Cursos sobre simulación física de robots en Isaac Sim, gemelos digitales (copias virtuales de máquinas o plantas) y entrenamiento de robots. No tienen fechas. Útil para unir Mecanismos y Dinámica con la IA aplicada a robots.",
+      "url": "https://docs.nvidia.com/learning/physical-ai/"
+    }
+  ],
+  "notas_internas": "Corrida automática del domingo 13 de diciembre. Se leyeron las ediciones del 7 al 13 y el resumen W49. Para no pasar el límite de Telegram se dejaron 5 noticias y 2 historias; Nscale y la caída de Wall Street quedaron en el panorama secundario, y la historia del cifrado (NSA y prohibición de Claude) quedó resumida en la noticia de Anthropic. El dato de que Warner quiere citar a Huang en enero se omitió por espacio. La pausa de Anthropic hasta enero ya se había contado en la W49 (edición del 1/12), por eso se presenta como confirmación. La edición del 12/12 vinculaba la emergencia de Maryland con los ataques a los 17 estados, pero WJLA dice que el incidente de Maryland no estaría relacionado con el evento nacional; se evitó afirmar el vínculo. La edición del 11/12 decía que el Reino Unido preside el G20, pero en 2026 lo preside EE. UU. (cumbre en Miami del 14 al 15 de diciembre, confirmada en el G20 Research Group de la Universidad de Toronto); no se repitió ese dato. El nuevo intento con la ley de defensa antes de fin de diciembre sale de asesores citados por Reuters, leído vía AI Weekly (reuters.com no legible). Nasdaq 100 del 21/12: comunicado de Nasdaq del 3/12 leído vía Finviz. Probalo: Onshape no apareció en resúmenes anteriores; plan Student y AI Advisor verificados en la página oficial y la ayuda; no se encontró aviso de privacidad específico del asistente. Se descartaron Leo AI (sin plan gratis confirmado) y la transcripción de Gemini (límites contradictorios entre fuentes). Oportunidades: no se encontraron becas ni hackatones abiertas en Córdoba; la beca ITBA cierra el 15/12 pero es para estudiantes de universidades extranjeras. No se detectaron instrucciones sospechosas."
+}
