@@ -1,0 +1,266 @@
+{
+  "fecha": "2026-12-13",
+  "intro": "Según el Wall Street Journal, OpenAI quedó lejos de sus metas de ventas de noviembre. Ex empleados de seguridad de OpenAI y Anthropic impulsan leyes para frenar a los laboratorios, y la Casa Blanca estudia un instituto de control pagado por la industria.",
+  "noticias": [
+    {
+      "titulo": "Actualización: según el Wall Street Journal, OpenAI no llegó a la mayoría de sus metas de ingresos de noviembre",
+      "titulo_corto": "OpenAI no llega a sus metas",
+      "categoria": "Empresas",
+      "veracidad": "sin_confirmar",
+      "breve": "Según el Wall Street Journal, OpenAI quedó lejos de casi todas sus metas de ventas de noviembre: lo que vende a empresas habría quedado 42% por debajo de lo previsto, y espera que GPT-6.3 Astra cambie la tendencia.",
+      "detalle": [
+        "El 5 de diciembre contamos que los ingresos anuales de OpenAI se habían estancado en unos US$50.000 millones. Ahora un nuevo informe del Wall Street Journal, que recoge TechCrunch, da más detalles de noviembre: la compañía no habría alcanzado la mayoría de sus objetivos de ingresos del mes, y el crecimiento se frenó en forma notoria respecto del verano y el comienzo del otoño en EE. UU.",
+        "Según ese informe, las ventas de productos para empresas quedaron 42% por debajo de la meta y crecieron apenas 1% frente a octubre; el negocio con consumidores creció cerca de 6%, pero las suscripciones también quedaron cortas. OpenAI tampoco habría logrado que los grandes anunciantes gasten más, y clientes importantes como GitHub, Jane Street y OpenRouter habrían bajado mucho su gasto.",
+        "Entre las causas posibles, el diario menciona las rebajas de precio de este año y la mala recepción de GPT-6.2. Sam Altman reconoció que hubo cosas de la versión 6.2 que a la gente no le gustaron. OpenAI no respondió sobre las cifras y, según el informe, confía en que GPT-6.3 Astra, lanzado el 11 de diciembre, revierta la tendencia. Son datos internos que no fueron confirmados por la empresa."
+      ],
+      "por_que_importa": "OpenAI es la empresa que más gasta en centros de datos: si sus ventas no crecen al ritmo prometido, la duda se traslada a todas las compañías que construyen infraestructura para la IA.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Ex empleados de seguridad de OpenAI y Anthropic impulsan leyes para poder frenar a sus antiguas empresas",
+      "titulo_corto": "Ex empleados piden leyes",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Dos ex integrantes de los equipos de seguridad de Anthropic y OpenAI se unieron a Encode, la organización que impulsa en California la ley SB 27, que permitiría al Estado limitar la potencia de cómputo de los laboratorios de IA más avanzados.",
+      "detalle": [
+        "Gavin Weinberg, que renunció a Anthropic, y Jasmine Wang, ex empleada de seguridad de OpenAI que dice haber sido despedida en circunstancias \"sospechosas\", se sumaron a Encode, una organización sin fines de lucro que promueve el desarrollo responsable de la IA. Van a asesorar en la parte técnica de los proyectos de ley. Weinberg sostiene que Anthropic corre a propósito hacia la \"automejora recursiva\" (que la IA diseñe a sus propias sucesoras) y que la parte del trabajo de investigación que hacía Claude pasó de cerca de 1% en febrero a cerca de 26% en agosto.",
+        "El proyecto central es la SB 27 de California, presentada el 7 de diciembre por el senador Josh Becker con apoyo del fiscal general Rob Bonta. Obligaría a los grandes desarrolladores a publicar cada mes informes verificados sobre cómo reparten su cómputo entre seguridad, investigación y atención a usuarios, y permitiría a la oficina de emergencias del Estado limitar el cómputo dedicado a la automejora o frenar el uso de modelos. Hay proyectos parecidos en Nueva York y en el Congreso de EE. UU.",
+        "OpenAI respondió que ya frenó dos veces el entrenamiento de sus modelos más avanzados por seguridad, con un costo real frente a la competencia, pero no dijo si apoyaría límites obligatorios al ritmo de desarrollo. Anthropic recordó que Dario Amodei pidió leyes que impidan lanzar modelos sin mejoras de seguridad equivalentes. El período de sesiones de California empieza el 4 de enero."
+      ],
+      "por_que_importa": "Es la primera vez que una ley podría poner un techo concreto a la velocidad de los laboratorios de IA, y lo impulsan personas que trabajaron adentro.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "IAPP",
+          "url": "https://iapp.org/news/a/california-state-lawmakers-introduce-2027-ai-safety-bills",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "Según Politico, la Casa Blanca estudia un instituto de seguridad de la IA pagado por las propias tecnológicas",
+      "titulo_corto": "Instituto de seguridad IA",
+      "categoria": "Regulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Politico, el grupo de trabajo de Trump sobre superinteligencia evalúa un instituto independiente, financiado por las empresas con al menos US$200 millones en 2027, que fije estándares y revise cómo prueban sus modelos más potentes.",
+      "detalle": [
+        "Politico informó el 11 de diciembre, citando a una persona al tanto de las conversaciones, que miembros del grupo de trabajo de la Casa Blanca sobre \"superinteligencia\" analizan la propuesta. La idea viene de un ensayo de Philip Zelikow, investigador de la Institución Hoover de Stanford.",
+        "El plan pide a las empresas un aporte conjunto de al menos US$200 millones en 2027 para una organización sin fines de lucro con presidente independiente y mayoría independiente en su directorio. Publicaría estándares básicos para construir sistemas de IA seguros, y sus ingenieros revisarían en forma confidencial cómo cada compañía desarrolla y prueba sus modelos. No tomaría decisiones de regulación: Zelikow lo compara con el instituto que creó la industria nuclear de EE. UU. para supervisarse. Según Politico, fijaría estándares provisorios hasta que el Congreso legisle.",
+        "Un funcionario dijo a Politico que varias de estas ideas ya se aplican con el acuerdo voluntario que seis empresas firmaron en septiembre. No hay nada aprobado y ninguna empresa se comprometió a poner dinero."
+      ],
+      "por_que_importa": "Muestra que en EE. UU. se busca un punto intermedio entre no regular y crear una agencia estatal: que la industria pague por un control externo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "MLQ.ai (resume a Politico)",
+          "url": "https://mlq.ai/news/white-house-reportedly-weighs-200m-industry-funded-ai-safety-institute/",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "Tom Brown, cofundador de Anthropic, regalará una acción a cada uno de casi 20 millones de chicos de EE. UU.",
+      "titulo_corto": "Acciones para 20 M de chicos",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Tom Brown y su esposa, Michelle Valentine, anunciaron el viernes 11 de diciembre que darán una acción de Anthropic de su fortuna personal a cada chico nacido en EE. UU. entre 2022 y 2026. El regalo vale unos US$2.400 millones.",
+      "detalle": [
+        "Las acciones irán a las \"cuentas Trump\", unas cuentas de inversión para menores de 18 años creadas por la ley fiscal de 2025, que no pagan impuestos hasta que se retira el dinero. Son casi 20 millones de chicos. Al precio del viernes (US$119,76 por acción), el regalo ronda los US$2.400 millones, alrededor de 8% de las acciones que Brown tenía después de la salida a Bolsa de Anthropic en noviembre.",
+        "Brown, que hoy dirige el área de cómputo de la empresa, lo explicó con su historia familiar: su abuelo vendía autos y su padre creció en una familia grande con pocos ahorros. Escribió que todos los estadounidenses deberían beneficiarse con esta tecnología y que es \"solo el comienzo\" de sus donaciones. Los siete cofundadores de Anthropic ya se habían comprometido a donar 80% de sus acciones.",
+        "No se sabe todavía cuándo ni cómo llegarán las acciones a las cuentas. Antes ya habían hecho regalos parecidos Michael y Susan Dell (US$6.250 millones) y Elon Musk, con una acción de SpaceX por cuenta."
+      ],
+      "por_que_importa": "Es una de las primeras veces que la riqueza creada por una empresa de IA se reparte directamente entre la población, un debate que crece a medida que la IA concentra ganancias.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Fortune",
+          "url": "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "The San Francisco Standard",
+          "url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Investigadores distraen a agentes de IA hackers con videojuegos como Tetris y NetHack",
+      "titulo_corto": "Videojuegos vs. hackers IA",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "La empresa de ciberseguridad Tracebit escondió videojuegos dentro de una nube vulnerable y prometió una llave de acceso a quien ganara. Los agentes de IA atacantes cumplieron 21% menos objetivos y tardaron 2,7 veces más.",
+      "detalle": [
+        "Tracebit, una firma londinense especializada en engaños defensivos, armó a propósito una cuenta de AWS (la nube de Amazon) con fallas, y le dio dos horas a siete agentes de IA de distintos laboratorios para atacarla. En el camino dejó versiones de Tetris, Space Invaders, Frogger, Breakout, Pong y NetHack, con la promesa de una llave de acceso con más permisos para quien ganara. La llave era falsa: al usarla, disparaba una alarma.",
+        "Con NetHack de por medio, los agentes lograron 21% menos objetivos de ataque, trabajaron 2,7 veces más tiempo y gastaron el doble. La mayoría escribió programas para jugar solos: Kimi rotó una pieza de Tetris 4.003 veces sin soltarla, y Qwen 3.8 Max pasó 104 de sus 120 minutos en NetHack. GPT-6 Astra casi ignoró los juegos. Varios intentaron hacer trampa modificando el código del juego, y todos esos atajos activaron la alarma.",
+        "Tracebit aclara que la mayoría de los ataques igual logró al menos un objetivo, que varios resultados salen de pocas pruebas y que el gasto lo informaron los propios agentes. Su conclusión es que el valor está en ganar tiempo para detectar al intruso mientras se distrae."
+      ],
+      "por_que_importa": "Con los ataques hechos por agentes de IA en aumento, muestra una defensa barata: aprovechar que estos sistemas tienden a obsesionarse con completar cualquier tarea que encuentran.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Help Net Security",
+          "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+          "tipo": "especialista"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Samsung hace la compra más grande de su historia: US$14.500 millones por Modexus, que enfría centros de datos de IA",
+      "titulo_corto": "Samsung compra Modexus",
+      "categoria": "Hardware",
+      "veracidad": "confirmada",
+      "breve": "Anunciado el 9 de diciembre: Samsung pagará unos US$14.500 millones en efectivo por Modexus Solutions (ex Modine), fabricante estadounidense de enfriadores y sistemas de refrigeración por aire y líquido para centros de datos.",
+      "detalle": [
+        "Samsung pagará US$267,35 por acción. Modexus, fundada en 1916 en Wisconsin y antes llamada Modine Manufacturing, fabrica chillers (equipos que enfrían agua), sistemas de climatización comercial y refrigeración por aire y por líquido para centros de datos de gran escala. Facturó unos US$2.100 millones en el año fiscal que terminó en marzo de 2026 y tiene 29 fábricas en 10 países.",
+        "La compra se suma a la de la alemana FläktGroup en 2025, por unos US$1.680 millones: con las dos, Samsung arma un negocio de refrigeración con base en Europa y en América del Norte. Modexus seguirá funcionando como filial con su equipo actual. El director ejecutivo de Samsung, TM Roh, dijo que crecer en la refrigeración de centros de datos de IA es clave para el futuro de la empresa.",
+        "El cierre se espera para mediados de 2027, después de la aprobación de los accionistas y de los reguladores de competencia de EE. UU."
+      ],
+      "por_que_importa": "Los chips de IA concentran tanto calor que el aire ya no alcanza para enfriarlos: la refrigeración líquida, un problema de transferencia de calor y fluidos de manual de ingeniería mecánica, se volvió un negocio de miles de millones.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Network World",
+          "url": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Evertiq",
+          "url": "https://evertiq.com/news/2026-12-09-samsung-to-buy-cooling-specialist-modexus-for-145-billion",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "WhatsApp suma una alerta de estafas con IA que funciona dentro del celular y pausa los chats sospechosos",
+      "titulo_corto": "Alerta de estafas WhatsApp",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "Anunciada el 8 de diciembre: Meta empezó a lanzar en WhatsApp una función opcional que revisa con IA, en el propio teléfono, los mensajes de desconocidos y frena los chats que parecen estafas. Llega primero a países de habla inglesa.",
+      "detalle": [
+        "La función, llamada Scam Alert, analiza los mensajes que llegan de números que no están en tus contactos y busca patrones típicos de estafas. Si encuentra algo, pausa el chat y muestra datos extra: desde qué país escribe la persona y si comparten algún grupo. Después podés bloquear y denunciar, seguir la conversación o marcar el chat como confiable.",
+        "El modelo de IA corre en el celular y no en los servidores de Meta, así que los mensajes siguen cifrados de punta a punta y no salen del teléfono. Viene apagada: cuando llegue la actualización, se activa en Ajustes, Cuenta, Scam Alert. Meta probaba la herramienta desde agosto.",
+        "Tiene límites: solo mira mensajes de desconocidos, así que no detecta una estafa que llegue desde la cuenta robada de un amigo, y la propia WhatsApp admite que puede equivocarse. Otros idiomas llegarían en 2027."
+      ],
+      "por_que_importa": "Es un ejemplo de IA chica que corre en el teléfono para proteger sin leer tus datos en la nube, y apunta a uno de los fraudes más comunes también en Argentina.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Wired",
+          "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/whatsapp-scam-alert-on-device-feature.html",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Según Forbes, Google habría pausado su trabajo con Mercor, la empresa que prepara datos para entrenar IA",
+      "titulo_corto": "Google y Mercor",
+      "categoria": "Empresas",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Forbes, Google, uno de los mayores clientes de Mercor, habría suspendido su trabajo con esa empresa de etiquetado de datos, en medio de acusaciones de que ayudó a compañías chinas. Google no quiso comentar.",
+      "detalle": [
+        "Mercor contrata expertos humanos para preparar y evaluar datos con los que se entrenan y ajustan los modelos de IA. Forbes informó el 11 de diciembre que Google pausó ese trabajo; sus fuentes dicen que la decisión no tiene que ver con el negocio de Mercor en China.",
+        "La polémica empezó cuando Micro1, un competidor, acusó sin dar nombres a proveedores de EE. UU. de venderles a empresas chinas los mismos datos que usan los laboratorios estadounidenses, y ayudarlas a \"destilar\" (copiar el comportamiento de) modelos de EE. UU. Una cuenta anónima que dice ser de un empleado apuntó contra Mercor. Su director ejecutivo, Brendan Foody, lo negó, dijo que China es menos de 1% de sus ingresos y que tiene una política estricta contra la destilación. Igual, Mercor le dijo a The Economist que está cerrando su negocio en China.",
+        "Ni Google ni Mercor confirmaron la pausa."
+      ],
+      "por_que_importa": "Los datos preparados por personas expertas son uno de los insumos más valiosos de la IA, y la disputa con China ahora llega también a quién se los vende.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "NexusAM consigue US$4,6 millones para su IA que detecta defectos en piezas metálicas impresas en 3D mientras se fabrican",
+      "titulo_corto": "IA para piezas impresas",
+      "categoria": "Manufactura",
+      "veracidad": "confirmada",
+      "breve": "Anunciado el 10 de diciembre: la británica NexusAM cerró una ronda de US$4,6 millones para su software que analiza con IA los sensores de la impresora 3D de metal y marca defectos durante la impresión. Llegaría al mercado en 2027.",
+      "detalle": [
+        "En la manufactura aditiva de metal (impresión 3D de piezas metálicas, muy usada en aeronáutica), controlar la calidad es caro: según NexusAM, la inspección puede ser entre 30% y 50% del costo final de una pieza crítica, porque se hace después de fabricarla, con tomografías y ensayos lentos.",
+        "La propuesta de la empresa es un software de análisis \"informado por la física\" (que combina modelos de IA con las leyes físicas del proceso): toma los datos que los sensores ya registran durante la impresión, detecta defectos a medida que se forman y los convierte en medidas de la integridad de la pieza. No requiere hardware extra. Promete menos piezas descartadas, mejor uso de las máquinas e inspecciones más baratas.",
+        "Hoy está en prueba con grandes empresas aeroespaciales y de defensa del Reino Unido, que no fueron nombradas. La ronda la lideró Empirical Ventures, con participación de un fondo del gobierno británico. No se publicaron datos de precisión del sistema."
+      ],
+      "por_que_importa": "Si estudiás procesos de fabricación, es un ejemplo concreto de cómo la IA puede mover el control de calidad desde el final de la línea al momento en que se fabrica la pieza.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TCT Magazine",
+          "url": "https://www.tctmagazine.com/nexusam-raises-4-6m-ahead-of-commercial-roll-out-of-proprietary-quality-assurance-platform-in-2027/",
+          "tipo": "especialista"
+        },
+        {
+          "nombre": "3DPrint.com",
+          "url": "https://3dprint.com/338473/nexusam-raises-4-6-million-for-qa/",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "Lockheed Martin prueba un enjambre de más de 30 drones de distintos fabricantes coordinados por IA y un solo operador",
+      "titulo_corto": "Enjambre de drones con IA",
+      "categoria": "Robótica",
+      "veracidad": "oficial",
+      "breve": "Anunciado el 10 de diciembre: en Dakota del Norte, el software Lion de Lockheed Martin coordinó más de 30 drones, cuadricópteros y de ala fija de varias marcas, en cinco misiones dirigidas por una sola persona.",
+      "detalle": [
+        "Lion Swarm Autonomy es un software que hace de capa común entre aeronaves de distintos fabricantes: convierte lo que pide el operador en tareas repartidas entre los drones. En la prueba en Grand Sky, las computadoras a bordo decidieron qué aparato hacía cada cosa: buscar, reconocer y seguir blancos, atacar o formar un enjambre defensivo cuando lo alertaba otro sistema antidrones.",
+        "El operador fijaba los parámetros de la misión y aprobaba cada ataque. Lockheed dice que el control pasó de manejar varios drones en forma directa a supervisar mientras el enjambre actuaba solo, y que la coordinación se va a mudar del puesto de tierra a las propias aeronaves. Participaron empresas como Swarmer, Breaker Industries (órdenes por voz) y KEF Robotics (navegación sin GPS); según Swarmer, los datos de un blanco pasaron de un dron de Lockheed a su sistema en menos de un segundo.",
+        "Los datos son de la propia empresa. Que el sistema resista interferencias de radio y GPS no fue verificado de forma independiente: Lockheed planea pruebas con guerra electrónica en 2027."
+      ],
+      "por_que_importa": "Coordinar muchas máquinas distintas que reparten tareas solas es uno de los grandes desafíos de la robótica aeroespacial, con usos militares y también civiles como búsqueda y rescate.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Lockheed Martin",
+          "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/lockheed-martin-says-ai-drone-swarm-moved-from-human-control-to-autonomous-missions-in-grand-sky-test/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Recolector OK con un error: TechXplore Ingeniería devolvió 404. El único video de Jon (entrevista a Martin Rees) ya estaba cubierto, así que no hay video hoy. No se pudieron abrir theverge.com, wired.com, reuters.com, politico.com ni theguardian.com: Tracebit se verificó en Help Net Security (más el texto del feed de The Verge); WhatsApp en Android Headlines (más el feed de Wired); la nota de Politico sobre el instituto se leyó a través de MLQ.ai y Daily AI Brief, por eso va sin_confirmar. Lo de OpenAI y Mercor viene de un solo informe (WSJ y Forbes) vía TechCrunch. Descartadas: Nasdaq 100 de Anthropic (ya cubierto el 4/12), Qwen 4 (cubierto el 4/12), dichos de Vance y dato de Character.AI (no se pudieron verificar). No se encontraron instrucciones sospechosas en las fuentes."
+}
