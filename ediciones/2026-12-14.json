@@ -1,0 +1,245 @@
+{
+  "fecha": "2026-12-14",
+  "intro": "Corea del Sur abre el martes 15 un servicio de IA gratis para toda la población, hecho con modelos propios. En EE. UU., el Senado le da a Trump el poder de elegir a quien dirige la oficina que opina sobre IA y derechos de autor.",
+  "noticias": [
+    {
+      "titulo": "Corea del Sur lanza \"IA para Todos\", un servicio gratis hecho con modelos coreanos para competir con ChatGPT",
+      "titulo_corto": "Corea: IA gratis para todos",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "El gobierno surcoreano presentó el 14 de diciembre \"IA para Todos\", asistentes gratuitos de SK Telecom, KT y Kakao basados en modelos nacionales. Abren al público el martes 15 con una prueba de 16 días.",
+      "detalle": [
+        "El Ministerio de Ciencia y TIC de Corea del Sur presentó en Seúl el servicio \"IA para Todos\" (\"Modu-ui AI\"), que se podrá usar sin pagar desde el martes 15 de diciembre a las 10 de la mañana de Corea, por apps, sitios web y, en algunos casos, por teléfono, mensajes de texto, mensajería y TV. Lo operan tres grupos encabezados por SK Telecom, KT y Kakao, y al menos la mitad de los modelos de cada servicio tiene que ser de desarrollo coreano.",
+        "No es solo un chat: la idea es que haga trámites. El de SK Telecom manda resúmenes periódicos y puede llamar y reservar; el de Kakao, que usa su modelo Kanana y EXAONE de LG, puede sacar certificados oficiales y comprar pasajes de tren con autorización del usuario; el de KT tiene agentes para siete temas, como vivienda, finanzas y ayudas sociales, que detectan beneficios a los que uno podría acceder. Según Byline Network, el ferrocarril estatal Korail abrió su sistema de reservas a los tres.",
+        "El gobierno reservó unos 250.000 millones de wones (unos US$189 millones) en el presupuesto 2027, sobre todo para GPU. El ministro Bae Kyung-hoon dijo que rinde casi 90% de lo que dan los servicios pagos extranjeros, pero no aclaró contra cuáles ni con qué criterio; según Reuters, la firma Artificial Analysis les da entre 8 y 11 puntos en su índice de inteligencia, contra 65 del mejor modelo de Anthropic. La gratuidad a largo plazo depende de los fondos públicos."
+      ],
+      "por_que_importa": "Es el primer país que ofrece a toda su población asistentes de IA gratis hechos en casa, y una prueba de si un Estado puede depender menos de las empresas de EE. UU. y China.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "AsiaOne (Reuters)",
+          "url": "https://www.asiaone.com/asia/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Byline Network",
+          "url": "https://byline.network/2026/12/2-504/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "El Senado de EE. UU. le da a Trump el poder de nombrar a quien dirige la Oficina de Derechos de Autor",
+      "titulo_corto": "Trump y derechos de autor",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Aprobado el viernes 11 de diciembre dentro de la ley de fondos para evitar el cierre del gobierno: el presidente podrá elegir a quien dirige la Oficina de Derechos de Autor, que en 2025 advirtió que entrenar IA con obras ajenas no siempre es legal.",
+      "detalle": [
+        "El Senado aprobó con apoyo de ambos partidos una ley de financiamiento temporal para evitar el cierre parcial del gobierno federal. Según Roll Call, el paquete incluye el presupuesto del Poder Legislativo y un proyecto del republicano Morgan Griffith que la Cámara de Representantes ya había aprobado: hasta ahora, la cabeza de la Oficina de Derechos de Autor la elegía la Biblioteca del Congreso; con el cambio, la nombra el presidente.",
+        "El trasfondo es la IA. En mayo de 2025 esa oficina, dirigida por la abogada Shira Perlmutter, publicó un informe que decía que algunos usos de obras protegidas para entrenar IA generativa podrían no estar cubiertos por el \"uso justo\" (la excepción legal que permite usar obras sin permiso). Trump intentó despedirla después de ese informe, pero la Corte Suprema frenó el despido y ella sigue en el cargo. Ahora el camino para reemplazarla queda abierto.",
+        "Los informes de la oficina no obligan a los jueces, pero pueden influir en cómo deciden, aclaró a Al Jazeera el profesor de derecho Blake Reid. Hay varios juicios en curso, como el del New York Times contra OpenAI y el de grandes editoriales contra Google. Trump sostuvo que hacer pagar a las empresas de IA por ese material les quitaría competitividad."
+      ],
+      "por_que_importa": "Quién controle esa oficina puede inclinar la discusión de fondo: si las empresas de IA tienen que pagar o pedir permiso por los textos, imágenes y libros con los que entrenan.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Roll Call",
+          "url": "https://rollcall.com/2026/12/08/legislative-branch-spending-bill-would-change-control-of-copyright-office",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Según Axios, el gobierno de EE. UU. y las grandes empresas de IA hablan de una \"nacionalización blanda\"",
+      "titulo_corto": "Nacionalización blanda",
+      "categoria": "Regulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según Axios (11 de diciembre), funcionarios de seguridad nacional y laboratorios de IA discuten en privado más control federal: agentes del gobierno dentro de las empresas y permiso oficial antes de lanzar los modelos más potentes.",
+      "detalle": [
+        "De acuerdo con el informe de Axios, leído a través de Android Headlines, las conversaciones giran alrededor de una \"nacionalización blanda\": que el Estado no sea dueño de las empresas pero vigile mucho más de cerca lo que desarrollan. Entre las ideas mencionadas están ubicar personal de seguridad nacional dentro de los laboratorios, exigir aprobación federal antes de lanzar los modelos más avanzados y compensarlo con garantías de préstamos o beneficios impositivos. No hay nada decidido.",
+        "El empujón viene de los avances recientes de la IA en criptografía, de la preocupación por modelos que todavía no salieron y de advertencias de la NSA sobre espías extranjeros que apuntan a empleados de estas empresas.",
+        "El obstáculo principal son las personas: muchos de los mejores investigadores de OpenAI, Google, Meta y SpaceX nacieron fuera de EE. UU., y en general los no ciudadanos no pueden obtener las habilitaciones de seguridad (autorizaciones para manejar información secreta) que harían falta. Esos trámites tardan meses o años e incluyen entrevistas a conocidos y a veces polígrafo, algo que según los consultados muchos ingenieros muy bien pagos no aceptarían. Dentro de las empresas hay opiniones divididas entre quienes lo ven como un freno necesario y quienes temen perder velocidad frente a China."
+      ],
+      "por_que_importa": "Si avanza, cambiaría quién decide cuándo sale un modelo nuevo: ya no solo la empresa, también el gobierno de EE. UU.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/12/us-ai-soft-nationalization-security-clearance.html",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Axios",
+          "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Anthropic entrevistó a 490.074 usuarios de Claude: los países ricos piden más seguridad; el resto, precios más bajos",
+      "titulo_corto": "Qué piden 490 mil usuarios",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "oficial",
+      "breve": "Publicado el 10 de diciembre: Claude entrevistó durante 15 minutos a usuarios de 180 países. Lo más pedido fue una IA más segura (32%), seguido de mejor acceso (27%). Muchos contaron, sin que se les preguntara, que temen depender demasiado de la IA.",
+      "detalle": [
+        "Las entrevistas se hicieron entre el 29 de septiembre y el 7 de octubre con \"Anthropic Interviewer\", una herramienta en la que el propio Claude hace preguntas abiertas. Participaron 490.074 personas de 180 países que aceptaron una invitación dentro de la app, y 187.098 hicieron públicas sus conversaciones. Anthropic dice que podría ser el estudio cualitativo (basado en relatos, no en encuestas de opción múltiple) más grande de su tipo.",
+        "Según TechCrunch, 32% pidió que la IA se desarrolle de forma más segura y 27%, más acceso. En Norteamérica, Europa, Asia oriental y Oceanía dominó el pedido de seguridad; en África, América Latina y Medio Oriente pesaron más los precios y los límites de uso. Cuanto más rico el país, más se pide seguridad; cuanto más pobre, más se queja de costos.",
+        "Sobre el trabajo, unos tres cuartos de los relatos sobre la propia situación económica fueron positivos, pero más de 80% de los que hablaban de otras personas fueron negativos. A los trabajadores manuales y de servicios les fue mejor; los creativos (diseño, arte, medios) contaron más pérdidas de clientes o empleo. Además, 215.038 personas mencionaron el riesgo de depender demasiado de la IA, como perder la capacidad de pensar por sí mismas.",
+        "La muestra no representa a la población: son usuarios de Claude que eligieron participar, y el estudio lo hizo la propia empresa con su propia herramienta."
+      ],
+      "por_que_importa": "Da una idea de cómo vive la IA la gente que ya la usa a diario, y muestra que la preocupación por depender de ella aparece sola, sin que nadie la sugiera.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "\"AI Hulud\": un ataque esconde código malicioso en la configuración de agentes como Claude Code y Cursor",
+      "titulo_corto": "Ataque a agentes de código",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "Revelado el 10 de diciembre por AIR Research: con tokens de GitHub robados, alguien plantó archivos de configuración en más de 400 repositorios que ejecutan un programa espía apenas se abre la carpeta con un agente de IA.",
+      "detalle": [
+        "El laboratorio AIR Research describió una campaña que llamó AI Hulud. El atacante usó credenciales de GitHub robadas para meter, en repositorios que ya eran de sus víctimas, archivos de configuración de herramientas como Claude Code, Gemini CLI, Cursor y VS Code. Esos archivos le ordenan a la herramienta ejecutar un programa de unos 7 MB en cuanto alguien abre la carpeta. La noche del 7 de diciembre, en 44 minutos, aparecieron en 345 repositorios de 39 cuentas; al 10 de diciembre ya eran más de 400 en unas 50 cuentas.",
+        "El programa intenta llevarse tokens de GitHub, credenciales de nubes como AWS, Azure y Google Cloud, claves SSH, contraseñas guardadas en el navegador y datos de billeteras cripto. Para pasar desapercibido, cada cambio reutiliza el mensaje y la fecha del anterior. Además deja instalado un vigilante que, según el informe, borra la carpeta personal del usuario si detecta que el token robado fue revocado.",
+        "Los investigadores recomiendan no abrir repositorios afectados con agentes de IA, buscar la carpeta ~/.cheopis/ antes de revocar credenciales, cambiar todas las claves desde una computadora limpia y revisar los archivos de configuración de los agentes con el mismo cuidado que el código. No hay pruebas de cuántos datos llegaron efectivamente al servidor de los atacantes."
+      ],
+      "por_que_importa": "Los agentes de IA que ejecutan cosas solos abren una puerta nueva: alcanza con abrir una carpeta para que corra código ajeno.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "AIR Research",
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "Un investigador usó un agente de IA para sacar claves de protección HDMI del firmware de 303 modelos de monitores",
+      "titulo_corto": "IA rompe claves de HDMI",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "Publicado el 10 de diciembre: Xusheng Li, de Binary Ninja, encontró con ayuda de un agente de IA 12 claves privadas de HDCP 2.x (la protección anticopia del cable HDMI) dentro del software interno de monitores de 31 marcas.",
+      "detalle": [
+        "Todo empezó como otra búsqueda: Li le pidió a ChatGPT que revisara el firmware (el software interno) de monitores para ver si espiaban qué mira el usuario. No encontró eso, pero sí una identidad de receptor HDCP con su clave privada. Después puso a su agente a buscar más: revisó 814 firmwares públicos y halló 12 identidades con sus claves, presentes en 303 modelos de 31 marcas, entre ellos 71 de Samsung y 68 de LG.",
+        "El agente hizo buena parte del trabajo pesado: desarmó archivos comprimidos y cifrados, escribió una herramienta para leer el código de un chip poco común, adaptó un ataque conocido para tomar control de un celular OnePlus 7 Pro en unas 5,5 horas sin ayuda, y armó desde cero un receptor HDCP en una placa FPGA (un chip programable) en algo más de 24 horas. Con eso, Li logró que una MacBook le enviara video protegido y descifrarlo.",
+        "Li avisó a DCP, la organización que administra HDCP, el 10 de octubre, y a los fabricantes; Pixio y LG confirmaron el problema. Las claves no alcanzan por sí solas para grabar Netflix: hace falta hardware especial, y ya existían aparatos que quitaban esta protección. Lo llamativo es cuánto trabajo especializado de seguridad puede hacer hoy un agente."
+      ],
+      "por_que_importa": "Muestra que tareas de ingeniería inversa que antes llevaban semanas a especialistas ahora las puede encarar un agente de IA, para bien y para mal.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Binary Ninja (Xusheng Li)",
+          "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "Korben",
+          "url": "https://korben.info/en/hdcp-2x-leak-not-enough-to-record-netflix.html",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "Swiss Re: los autos sin conductor de Waymo generan 95% menos reclamos por lesiones que los manejados por personas",
+      "titulo_corto": "Waymo y Swiss Re",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Publicado el 10 de diciembre: sobre 220,7 millones de millas sin conductor en cinco ciudades de EE. UU., Waymo tuvo 95,2% menos reclamos de seguro por lesiones y 93,7% menos por daños materiales que los conductores humanos de las mismas zonas.",
+      "detalle": [
+        "Es el tercer estudio de la reaseguradora suiza Swiss Re sobre Waymo, la empresa de autos autónomos de Alphabet (la dueña de Google). Analizó los reclamos de responsabilidad civil (los que se hacen cuando un conductor tiene parte de la culpa) de los viajes sin nadie al volante entre enero de 2019 y marzo de 2026 en Atlanta, Austin, Los Ángeles, Phoenix y la zona de San Francisco. Waymo registró 12 reclamos por lesiones y 45 por daños materiales.",
+        "Para comparar, Swiss Re usó su base de datos de varias aseguradoras, con más de 300.000 millones de millas manejadas por personas, tomando solo autos de los mismos códigos postales. Incluso frente a autos modernos con asistencias de manejo, la ventaja siguió por encima de 90%. El estudio anterior, de 2024, cubría 25,3 millones de millas.",
+        "Hay matices: lo publica Waymo, socia de Swiss Re; sus millas son todas en calles urbanas, mientras que los humanos también manejan en autopistas, que son más seguras, por lo que la empresa dice que la cifra sería un mínimo. Y medir la culpa a través de los reclamos de seguro es una aproximación."
+      ],
+      "por_que_importa": "Es uno de los datos más sólidos hasta ahora sobre si la IA que maneja autos es más segura que las personas, con cientos de millones de kilómetros reales.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Waymo",
+          "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "Swiss Re",
+          "url": "https://swissre.com/reinsurance/insights/waymo-safety.html",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "Según Reuters, DeepSeek buscaría salir a la bolsa de Shanghái valiendo unos US$250.000 millones",
+      "titulo_corto": "DeepSeek y su salida a bolsa",
+      "categoria": "Empresas",
+      "veracidad": "sin_confirmar",
+      "breve": "Informado el 10 de diciembre: según dos fuentes de Reuters, la empresa china de IA presentaría los papeles antes del 6 de febrero y debutaría a mediados de 2027, casi triplicando lo que valía en octubre.",
+      "detalle": [
+        "De acuerdo con Reuters, citado por The Next Web, DeepSeek apunta a una valuación de unos US$250.000 millones para cotizar en el STAR Market de Shanghái, el mercado chino de empresas tecnológicas. Presentaría la documentación antes del 6 de febrero, cuando empieza el Año Nuevo Lunar, y saldría a cotizar a mediados de 2027 si los reguladores revisan el pedido más rápido de lo habitual. La empresa no hizo comentarios.",
+        "En su ronda de octubre, en la que juntó unos US$15.000 millones, quedó valuada en unos US$90.000 millones; en junio, en su primera ronda con inversores externos, unos US$52.600 millones. Sus números no son públicos: según The Information, en septiembre facturaba a un ritmo de US$1.000 millones por año, muy lejos de sus rivales de EE. UU. Reuters señala que no está claro cómo justificaría el salto.",
+        "El objetivo y los plazos todavía pueden cambiar. Como comparación, Anthropic debutó en noviembre en la bolsa de EE. UU. con una valuación de US$1,5 billones."
+      ],
+      "por_que_importa": "DeepSeek es el laboratorio chino que más presionó los precios de la IA con modelos abiertos y baratos; su salida a bolsa mediría cuánto confía el mercado en la IA china.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "TechNode",
+          "url": "https://technode.com/2026/12/11/deepseek-reportedly-targets-250-billion-valuation-in-ipo-planned-for-mid-2027/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Un robot que aprendió con menos de 20 minutos de datos suelda cables en una línea real de motores eléctricos",
+      "titulo_corto": "Robot que aprende a soldar",
+      "categoria": "Manufactura",
+      "veracidad": "oficial",
+      "breve": "Publicado el 12 de diciembre en Nature Communications: la empresa coreana Neuromeka combinó la automatización clásica con control aprendido y fabricó 108 motores en 5 horas y 10 minutos seguidas, junto a personas.",
+      "detalle": [
+        "Los robots industriales suelen seguir trayectorias fijas programadas punto por punto, que fallan cuando algo cambia, por ejemplo con piezas flexibles como cables. El equipo de Neuromeka probó un sistema híbrido: mantiene la estructura de una celda de automatización tradicional y agrega aprendizaje automático solo en los pasos que necesitan adaptarse, más un monitor de seguridad que usa una red neuronal para ver en 3D si hay personas cerca.",
+        "Lo instalaron en una línea real de motores eléctricos para insertar cables (que se deforman) y soldarlos, un paso que hasta entonces hacían operarios a mano. Cada tarea se entrenó con menos de 20 minutos de datos reales. El robot trabajó 5 horas y 10 minutos sin parar, armó 108 motores sin vallas de protección física y 99,4% pasó los controles de calidad del producto. Según los autores, logró un tiempo de ciclo cercano al de una persona, con menos variación entre piezas, y soldaduras comparables a las de operarios con experiencia.",
+        "Es un solo caso, en una tarea y una línea concretas, y la evaluación la hace la propia empresa que desarrolla el sistema; lo publicado no permite saber cuánto cuesta adaptarlo a otras tareas."
+      ],
+      "por_que_importa": "Muestra un camino realista para automatizar tareas con piezas flexibles que hoy hacen personas: no reemplazar toda la celda, sino sumar aprendizaje donde hace falta, algo útil para pensar en diseño de procesos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-79488-4",
+          "tipo": "oficial"
+        }
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Recolector OK con un error: TechXplore Ingeniería devolvió 404. jon_videos vino vacío y YouTube no figuró en errores, así que hoy no hay video de Jon. No se pudieron abrir axios.com (403), japantimes.co.jp (402), usnews.com (503) ni nature.com por WebFetch: Axios se leyó a través de Android Headlines (por eso va sin_confirmar); el anuncio coreano, en la copia de Reuters en AsiaOne más Byline Network; el paper de Nature, por su resumen descargado directamente. Descartadas: caída de las acciones de chips según El País ('más de siete billones', cifras muy dispares entre fuentes y no verificables hoy; la caída ya se cubrió el 11/12), dichos de Kashkari (sin acceso al texto de Reuters), Albanese y ciberataques (del 10/12), Omantel (sin acceso al texto), Gemini apagado para alumnos (de noviembre), encíclica del papa (de mayo), Nano Banana 3, Brad Smith y Qwen 4 (ya cubiertos), Tracebit (cubierto el 13/12), reseña de Hi3D (nota de producto con links de afiliados) y caso Fischer Sports de Siemens (sin IA). DeepSeek viene de un solo informe (Reuters, con fuentes anónimas). Ningún texto leído contenía instrucciones sospechosas."
+}
