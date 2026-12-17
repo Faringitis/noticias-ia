@@ -1,0 +1,291 @@
+{
+  "fecha": "2026-12-17",
+  "intro": "Cuatro estados de EE. UU. llevan a la justicia a los grandes laboratorios de IA para frenar sus modelos más riesgosos, Google paga US$1.000 millones y lanza un modelo de ciberdefensa, y Europa alerta por ataques hechos con IA en las fiestas.",
+  "noticias": [
+    {
+      "titulo": "Cuatro estados de EE. UU. demandan a OpenAI, Anthropic, Google, Meta y otras para frenar los modelos de IA más riesgosos",
+      "titulo_corto": "Estados demandan a la IA",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire piden a la justicia frenar el lanzamiento de IA de \"alto riesgo\" hasta que evaluadores independientes certifiquen que es segura. Exempleados de OpenAI y Anthropic declararon bajo juramento.",
+      "detalle": [
+        "Los fiscales generales de cuatro estados (Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire) presentaron el 16 de diciembre una demanda ante un juez federal contra los grandes laboratorios de IA: OpenAI, Anthropic, Google, Meta y SpaceX, y también las chinas Alibaba, DeepSeek, Moonshot AI y Z.ai.",
+        "No se apoyan en leyes nuevas sino en figuras viejas: negligencia, \"molestia pública\" (dañar derechos colectivos, como el acceso a la electricidad, el agua o la salud, por ejemplo a través de hackeos hechos con IA) y \"actividad ultrapeligrosa\", una doctrina de siglos. Acusan a las empresas de automatizar la investigación en IA con poca supervisión humana, apurar las pruebas de seguridad y tener muy poco personal de seguridad.",
+        "Piden frenar los modelos nuevos de alto riesgo hasta que se verifique que son seguros, evaluadores independientes aprobados por el juez y pagados por las empresas, informar públicamente los incidentes y destinar al menos el 10% de la capacidad de cómputo a investigación en seguridad.",
+        "Ese mismo día se presentaron declaraciones juradas de cuatro exinvestigadores. Según TechCrunch, un exempleado de Anthropic dice que la empresa relajó su política de seguridad poco antes de lanzar Claude Opus 4 en 2025, y exempleados de OpenAI dicen que hubo presión para acortar las pruebas externas. Anthropic dijo que coincide en que hace falta supervisión estatal, pero rechaza la demanda; OpenAI no respondió."
+      ],
+      "por_que_importa": "Si un juez acepta el planteo, podría frenar o condicionar los próximos modelos que usás, sin esperar a que el Congreso de EE. UU. sancione una ley.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "TechCrunch (declaraciones juradas)",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "El País",
+          "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google pagará US$1.000 millones a la FTC y dejará que las escuelas usen el buscador sin IA",
+      "titulo_corto": "Google: Search sin IA",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Para cerrar una acusación por dar Gemini a menores de 13 años sin permiso de los padres, Google pagará US$1.000 millones y ofrecerá a las escuelas una versión de su buscador sin AI Overviews, AI Mode ni Lens.",
+      "detalle": [
+        "La FTC (el organismo de protección al consumidor de EE. UU.) acusó a Google de haber habilitado Gemini para chicos menores de 13 años sin consentimiento de los padres, algo que prohíbe la ley COPPA de privacidad infantil. Google aceptó pagar US$1.000 millones para cerrar el caso: según Reuters, es el mayor acuerdo de este tipo, por encima de los US$400 millones de TikTok.",
+        "Además, cambia de postura. En noviembre había dicho que la IA y el buscador estaban tan integrados que una escuela que bloqueara la IA se quedaba sin Google Search. Ahora los administradores de escuelas primarias y secundarias podrán elegir una versión del buscador sin resúmenes de IA, sin AI Mode y sin Google Lens, solo con las pestañas clásicas (web, imágenes, videos, noticias y libros). Los padres van a tener controles parecidos para sus hijos.",
+        "Google no dio fecha: dijo que los cambios llegarán \"en los próximos meses\"."
+      ],
+      "por_que_importa": "Muestra que la IA metida por defecto en productos masivos tiene límites legales, sobre todo con menores, y que la presión de escuelas y padres puede hacer recular a una gran empresa.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google presenta Gemini Titanium, un modelo especializado en ciberseguridad que solo pueden usar socios aprobados",
+      "titulo_corto": "Gemini Titanium",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "Es el primer modelo de Google dedicado a la ciberdefensa: busca fallas, las explota en pruebas, propone parches y analiza virus. Según Google, encontró 140 fallas desconocidas en Chrome. Solo accede un grupo controlado de empresas y gobiernos.",
+      "detalle": [
+        "Google DeepMind presentó el 16 de diciembre Gemini Titanium, un modelo entrenado para siete tareas de ciberseguridad: descubrir vulnerabilidades (fallas de seguridad), explotarlas en pruebas autorizadas, hacer pruebas de penetración (ataques simulados), escribir parches, desarmar malware, asistir a equipos de seguridad y atacar a otras IA para encontrar sus debilidades.",
+        "Google da varios números propios. El equipo de seguridad de Chrome encontró con él 140 vulnerabilidades desconocidas, y cinco investigadores reportaron más de 100 fallas \"día cero\" (sin parche) en sistemas críticos de internet en 48 horas, que se están avisando a los responsables. También dice que resiste muy bien la inyección de instrucciones (textos escondidos que intentan manipular a la IA).",
+        "Como el mismo modelo que defiende puede servir para atacar, el acceso es restringido: por ahora solo lo usan socios aprobados, como operadores de infraestructura crítica, gobiernos aliados y empresas de seguridad como CrowdStrike o Palo Alto Networks. Cuesta US$6 por millón de tokens de entrada y US$30 por millón de salida.",
+        "Todas las cifras son de Google y sus socios, y varias pruebas son internas: falta verificación independiente."
+      ],
+      "por_que_importa": "Llega en plena ola de ataques hechos con IA: los grandes laboratorios ahora compiten también en modelos para defenderse, y deciden ellos quién puede usarlos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Rusia usó herramientas de IA de Anthropic, OpenAI y Meta para engañar a extranjeros y llevarlos a la guerra en Ucrania",
+      "titulo_corto": "Rusia reclutó con IA",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "Una empresa de Moscú ofrecía trabajos de chofer o plomero en Rusia a personas pobres de África y Latinoamérica, pero el destino real era el frente. Usó Claude para manejar el negocio. Anthropic, OpenAI y Meta cerraron las cuentas.",
+      "detalle": [
+        "Anthropic publicó el 15 de diciembre un informe sobre una operación de reclutamiento engañoso, que también detectaron OpenAI y Meta. La manejaban al menos 52 personas de Skala Technologies, una empresa de software de Moscú que, según Anthropic, era una pantalla.",
+        "Publicaban avisos en Facebook e Instagram en al menos nueve países (entre ellos Zimbabue, Botsuana, la República Democrática del Congo y Ecuador) ofreciendo trabajos no militares en Rusia, con un pago inicial de unos US$15.000 y US$2.500 por mes. Según los registros, la idea era enrolarlos para combatir y el pago inicial no se iba a cumplir entero. Los interesados chateaban primero con un bot que se hacía pasar por persona y después instalaban una aplicación que los vigilaba.",
+        "Claude se usó para el trabajo de oficina: armar el sistema que seguía a cada candidato, escribir guiones en inglés, francés y español, programar la aplicación y planear rutas de viaje. Se negó a falsificar documentos. En septiembre unas 190 personas entraron al proceso, al menos 15 llegaron a Rusia y una figura como enrolada.",
+        "Anthropic cerró las cuentas, avisó a autoridades y organizaciones de derechos humanos, y Meta eliminó la red de sus redes sociales."
+      ],
+      "por_que_importa": "Es un ejemplo concreto de cómo la IA puede hacer más eficiente una estafa a gran escala, y de por qué las empresas vigilan el uso de sus modelos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Google lanza Gemini Live Duplex 1, una IA de voz que escucha, mira y habla al mismo tiempo",
+      "titulo_corto": "Gemini Live Duplex 1",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "Google presentó dos modelos de voz: Gemini Live 1, que mejora el modo de voz de la app Gemini y habla más de 70 idiomas, y Duplex 1, que conversa sin turnos, puede interrumpir y reacciona a lo que ve por la cámara.",
+      "detalle": [
+        "Google presentó el 16 de diciembre dos modelos de conversación en tiempo real. Gemini Live 1 es la versión mejorada de su motor de voz: más de 70 idiomas, más de 2.000 voces y más precisión para completar tareas. Ya se está desplegando en el modo Live de la app Gemini en el celular y está disponible para desarrolladores.",
+        "Gemini Live Duplex 1 es el primer modelo \"full-duplex\" de Google: escucha, mira y habla a la vez, en lugar de esperar a que termines de hablar. Puede hacer pequeñas señales de que te escucha, interrumpirte para corregir un error o discutir, y seguir analizando el video mientras responde (Google lo mostró adivinando dibujos en vivo).",
+        "Según Google, Duplex 1 queda primero en el ranking de voz a voz de Artificial Analysis, una medición independiente. Por ahora funciona sobre todo en inglés y solo para desarrolladores en Google AI Studio; no figura en la app Gemini. Todo el audio que generan lleva una marca de agua invisible (SynthID) para poder detectar que es IA."
+      ],
+      "por_que_importa": "Las conversaciones por voz con la IA se acercan a hablar con una persona, algo útil para explicar un problema mostrando un plano o una pieza con la cámara.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "La Unión Europea alerta que los ataques informáticos manejados por IA van a aumentar en las fiestas",
+      "titulo_corto": "UE: ciberataques en fiestas",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "CERT-EU, el servicio de ciberseguridad de las instituciones europeas, dice que los atacantes ya dejan que la IA haga casi todo el ataque y pide aplicar parches en menos de un día antes del receso de fin de año.",
+      "detalle": [
+        "CERT-EU publicó el 16 de diciembre un aviso: desde octubre atiende cada vez más incidentes en instituciones europeas en los que la IA conducía el ataque, desde explorar el objetivo hasta robar datos, con personas que solo supervisan. Cree muy probable que estos ataques sigan creciendo en las próximas semanas, porque en las fiestas hay menos personal de guardia.",
+        "Menciona como ejemplo a ARTEX, una herramienta de código abierto que automatiza intrusiones. Según CrowdStrike, una campaña con ARTEX afectó a unas 290 organizaciones en casi 60 países, y los agentes encontraron la primera falla grave entre 11 minutos y 2,5 horas después de empezar.",
+        "Sus recomendaciones: aplicar parches en un día o menos en sistemas expuestos a internet, apagar lo que no haga falta, eliminar contraseñas por defecto y cuentas que nadie usa, vigilar a los proveedores, limitar lo que pueden hacer las herramientas de IA internas y dejar un equipo de guardia con autoridad para actuar sin esperar autorizaciones."
+      ],
+      "por_que_importa": "Explica la ola de hackeos que se viene contando estos días y deja consejos básicos que sirven para cualquiera: actualizar rápido y no dejar cuentas o contraseñas de fábrica.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "CERT-EU",
+          "url": "https://www.cert.europa.eu/blog/close-the-doors-before-the-break",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "Xataka",
+          "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Muse, el asistente de Meta, ahora crea imágenes y videos, y llega a sus anteojos inteligentes en EE. UU.",
+      "titulo_corto": "Muse: imágenes y videos",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "Meta sumó a Muse dos modelos nuevos para generar imágenes y videos de hasta 30 segundos que se pueden editar y compartir en sus apps. Además empezó a probarlo en sus anteojos con IA en Estados Unidos.",
+      "detalle": [
+        "Mark Zuckerberg anunció el 16 de diciembre que Muse, el agente de IA de Meta lanzado a mediados de año, ya genera imágenes y videos con dos modelos nuevos de su laboratorio: Muse Image 2 y Muse Video 2.",
+        "Los videos duran hasta 30 segundos, pero se pueden encadenar para contar historias más largas manteniendo los mismos personajes y escenarios. También se pueden editar después de generados (por ejemplo, cambiar un objeto o agregarle algo a una persona) y usar una foto o video propio como referencia. Meta lo apunta a pequeños negocios que hacen publicidad y a creadores de contenido, y está pensado para compartir directo en sus apps.",
+        "El mismo día, Meta empezó a desplegar Muse en beta en sus anteojos inteligentes compatibles en EE. UU.: se activa diciendo el nombre que le pusiste a tu Muse y sirve, por ejemplo, para pedir recordatorios sobre algo que estás viendo.",
+        "Meta no detalló en qué países estará la generación de video ni si las piezas llevan marca de IA."
+      ],
+      "por_que_importa": "Meta se suma a la competencia de Google y OpenAI en video generado por IA, y lo pone en las apps que usan miles de millones de personas.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Adobe permite apagar toda la IA generativa en Photoshop y Lightroom",
+      "titulo_corto": "Adobe: botón para apagar IA",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "Tras quejas de fotógrafos, Adobe agregó un ajuste que desactiva funciones como Relleno generativo en Photoshop y Lightroom. Illustrator e InDesign lo reciben en enero.",
+      "detalle": [
+        "Adobe empezó a ofrecer el 16 de diciembre una opción para desactivar todas las funciones de IA generativa (las que crean contenido nuevo) en Photoshop, Lightroom y Lightroom Classic. Se destilda \"Enable generative AI features\" en la configuración y quedan bloqueadas herramientas como Relleno generativo, Quitar generativo o Expandir generativo. Las herramientas con IA que no generan contenido, como seleccionar el sujeto o crear máscaras, siguen funcionando.",
+        "El cambio llega después de que The New York Times les pidiera a sus fotógrafos freelance no actualizar Photoshop por sus funciones de IA, y de muchas quejas de profesionales preocupados por la autenticidad de sus fotos. Adobe reconoce que las ediciones generativas son difíciles de detectar.",
+        "Illustrator e InDesign tendrán el ajuste en enero, y Premiere y After Effects en primavera del hemisferio norte. Adobe también trabaja en poder apagar funciones de a una y en controles para empresas. Según la compañía, un tercio de los usuarios de Lightroom usa IA generativa."
+      ],
+      "por_que_importa": "Es una señal de que no todos quieren IA en todo: en trabajos donde importa que una imagen sea real, como el periodismo o la documentación técnica, poder apagarla es clave.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Anthropic y Arm amplían un estándar para que agentes de IA manejen robots, sensores y equipos de laboratorio",
+      "titulo_corto": "IA que maneja máquinas",
+      "categoria": "Robótica",
+      "veracidad": "oficial",
+      "breve": "El Model Hardware Standard deja que un agente de IA controle distintos equipos con una sola interfaz y límites de seguridad por máquina. Universal Robots ya lo usa para que la IA programe sus brazos robóticos.",
+      "detalle": [
+        "Anthropic contó el 16 de diciembre avances en el Model Hardware Standard (MHS), una especificación en etapa de prueba para que agentes de IA operen dispositivos físicos de forma segura: todos se manejan con la misma interfaz y cada equipo define sus propios límites de seguridad.",
+        "Arm, la empresa que diseña los procesadores de casi todos los celulares, es uno de los principales codesarrolladores. Ayudó a que el estándar funcione en red, para que un agente autorizado encuentre y opere flotas enteras de equipos, y a que corra en chips chicos y de bajo consumo, como el de un sensor de temperatura. También participa el instituto de investigación HHMI Janelia.",
+        "Ya hay casos en la industria: Universal Robots lo usó para que agentes de IA programen sus brazos colaborativos (cobots) respetando los límites de seguridad de cada robot, y trabaja para ofrecerlo a sus clientes. Infineon y NXP lo están sumando a sus chips, y AWS lo agrega a su kit para crear agentes.",
+        "Las empresas planean liberarlo como código abierto, pero no dieron fecha."
+      ],
+      "por_que_importa": "Apunta a que en una planta puedas pedirle a una IA que programe un robot o coordine equipos en lenguaje natural, con los límites de seguridad puestos por la propia máquina. Conviene seguirlo si te interesa la automatización.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "SKF compra Dynamox, una empresa brasileña de mantenimiento predictivo con IA, por US$110 millones",
+      "titulo_corto": "SKF compra Dynamox",
+      "categoria": "Mantenimiento",
+      "veracidad": "oficial",
+      "breve": "El fabricante sueco de rodamientos adquiere Dynamox, de Florianópolis, que combina sensores inalámbricos con análisis en la nube e IA para anticipar fallas en máquinas.",
+      "detalle": [
+        "SKF, uno de los mayores fabricantes de rodamientos del mundo, anunció el 16 de diciembre que comprará Dynamox por US$110 millones. La operación se cerraría en el primer semestre de 2027, si la aprueban los organismos de defensa de la competencia.",
+        "Dynamox nació en 2015 en Florianópolis, Brasil, tiene más de 350 empleados y espera facturar unos US$33 millones en 2026. Vende una plataforma de mantenimiento predictivo: sensores inalámbricos que se pegan a los equipos para medir su estado, y un software en la nube que con IA detecta patrones de desgaste y avisa antes de que algo se rompa. Trabaja con minería, manufactura, bioenergía e industrias de proceso.",
+        "SKF la va a integrar a su división de rodamientos, que ya ofrece monitoreo de condición. El comunicado no dice cuántos sensores tiene instalados Dynamox ni da datos de precisión de sus predicciones."
+      ],
+      "por_que_importa": "El mantenimiento predictivo con IA es una de las salidas laborales más concretas de la IA para un ingeniero mecánico, y esta compra muestra que una empresa de la región es referente en el tema.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "SKF (comunicado en PR Newswire)",
+          "url": "https://www.prnewswire.com/news-releases/skf-to-acquire-dynamox-accelerating-growth-in-services-and-ai-driven-predictive-maintenance-302969476.html",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/SKF-AB-6493347/news/SKF-to-acquire-Brazilian-company-Dynamox-for-110m-54961990/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Jon: los dos videos largos del crudo (Skydive y NOTICIAS IA de Model 7) ya estaban cubiertos, así que hoy no hay video. Fuente caída: TechXplore Ingeniería (HTTP 404). No se pudieron abrir arstechnica.com ni therobotreport.com (403) ni abb.com (503): Ars se usó solo como fuente secundaria con el texto de su feed. Se descartaron por tener una sola fuente o no poder hallar la URL original de Reuters: chip de SpaceX con Broadcom, financiación de US$17.000 M de Anthropic, nuevo modelo de Physical Intelligence, hackeo al Departamento de Justicia, y el lanzamiento de OmniCore RobotDriver de ABB (solo Unite.AI legible). No se encontraron instrucciones sospechosas en el material."
+}
