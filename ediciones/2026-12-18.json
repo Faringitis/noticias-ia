@@ -1,0 +1,257 @@
+{
+  "fecha": "2026-12-18",
+  "intro": "La revista Science eligió el cambio que la IA trajo a la matemática como el avance científico del año. Además, Anthropic publica cientos de hipótesis de biología hechas por Claude y Mistral lanza dos modelos abiertos más baratos.",
+  "noticias": [
+    {
+      "titulo": "La revista Science elige la transformación de la matemática por la IA como el avance científico de 2026",
+      "titulo_corto": "Avance del año: IA y mate",
+      "categoria": "Investigación",
+      "veracidad": "confirmada",
+      "breve": "Science, una de las revistas científicas más influyentes, eligió como avance del año la ola de demostraciones matemáticas logradas con IA desde septiembre, aunque advierte que no está claro cuántas van a resistir la revisión.",
+      "detalle": [
+        "El 17 de diciembre la revista Science anunció su \"Avance del año\" 2026: el cambio que la inteligencia artificial produjo en la matemática. Según la revista, desde septiembre hubo una seguidilla de demostraciones importantes hechas por matemáticos que trabajan con empresas de IA. Entre los resultados que menciona están una supuesta demostración de la hipótesis de Riemann (un problema sobre cómo se distribuyen los números primos, abierto desde hace 167 años) que Levent Alpöge, matemático de Anthropic, publicó el 20 de noviembre en su sitio personal; un anuncio de OpenAI sobre las ecuaciones de Navier-Stokes (las que describen cómo fluyen los fluidos); y la refutación de la hipótesis del tiempo exponencial, una idea central de la computación teórica, que OpenAI y Anthropic reportaron por separado.",
+        "Science también señala los problemas. OpenAI publicó 722 manuscritos generados por IA en una sola noche y retiró tres al día siguiente. La idea clave de la demostración de Riemann está escondida en unas 17 millones de líneas de Lean (un lenguaje que permite que una computadora verifique una demostración paso a paso), algo que ninguna persona puede leer entera. Según Xataka, otros grupos ya trabajan para reducirla a una versión que los matemáticos puedan analizar.",
+        "La propia revista aclara que todavía no se sabe cuántos de estos resultados se van a sostener. El editor de Science, Holden Thorp, explicó que la matemática fue el primer campo transformado en parte porque es fácil comprobar si una respuesta es correcta. Entre los nueve finalistas hubo avances en medicina, física y astronomía, como los primeros relojes nucleares."
+      ],
+      "por_que_importa": "Es el reconocimiento más fuerte hasta ahora de que la IA ya produce ciencia nueva y no solo resume lo conocido. Para un estudiante de ingeniería es una señal: las herramientas matemáticas que usa (como las de mecánica de fluidos) pueden cambiar rápido.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Xataka",
+          "url": "https://www.xataka.com/investigacion/han-elegido-a-ia-como-gran-avance-cientifico-2026-motivo-que-48-dias-han-puesto-patas-arriba-matematicas",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "China Daily (Xinhua)",
+          "url": "https://global.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Science",
+          "url": "https://www.science.org/content/article/breakthrough-2026",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "Anthropic publica cientos de hipótesis de biología hechas por Claude y ofrece hasta US$100 millones para probarlas",
+      "titulo_corto": "Claude Conjectures",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Miles de agentes de Claude revisaron datos públicos de ADN y proteínas durante dos meses. Anthropic eligió cientos de hipótesis prometedoras y financiará a laboratorios académicos que quieran probarlas en experimentos.",
+      "detalle": [
+        "Anthropic presentó el 17 de diciembre Claude Conjectures, un catálogo abierto de \"conjeturas\": afirmaciones con buena evidencia a favor pero que todavía no fueron comprobadas con experimentos. Para armarlo, miles de agentes de Claude (programas de IA que trabajan solos en tareas largas) analizaron durante unos dos meses datos públicos de genomas y proteínas. Salieron decenas de miles de candidatos; otros agentes los criticaron y compararon con lo ya publicado, y luego científicos de la empresa eligieron los mejores. Según SiliconANGLE, el catálogo arranca con 270.",
+        "Uno de los métodos, que llaman \"genome gazing\", consiste en darle a Claude hasta 64.000 letras de ADN crudo y pedirle que encuentre patrones sin programas especializados. Anthropic dice que su propio laboratorio ya tiene evidencia preliminar a favor de cuatro conjeturas, entre ellas una familia nueva de enzimas que cortan ADN guiadas por ARN, a la que llamó FRIDGE.",
+        "El fondo total es de hasta US$100 millones. Cada proyecto aceptado recibe US$120.000 en efectivo y US$100.000 en créditos para usar Claude. Solo pueden pedirlo investigadores de universidades u organizaciones sin fines de lucro, que deben publicar sus resultados en seis meses, aunque la conjetura resulte falsa. La evaluación empieza la primera semana de enero. La empresa reconoce que algunas conjeturas van a ser falsas y otras quizás ya eran conocidas."
+      ],
+      "por_que_importa": "Es un intento concreto de usar la IA para generar ideas científicas nuevas y pagarle a otros para que las pongan a prueba, publicando también los fracasos. Si funciona, puede ser un modelo para otras áreas de la ciencia y la ingeniería.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Mistral lanza Mistral 5 Nano y Flash, dos modelos abiertos hechos con Nvidia para competir con los chinos",
+      "titulo_corto": "Mistral 5 Nano y Flash",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "La francesa Mistral presentó dos modelos de pesos abiertos: Nano, que entra en una sola placa de video, y Flash, más grande. Dice que están entre los mejores modelos abiertos y que son mucho más baratos.",
+      "detalle": [
+        "Mistral anunció el 17 de diciembre, en versión preliminar, dos modelos de pesos abiertos (se pueden descargar y usar en equipos propios). Ambos son de tipo \"mezcla de expertos\" (solo una parte del modelo trabaja en cada respuesta): Nano tiene 95.000 millones de parámetros, de los que usa 7.000 millones a la vez, y funciona con una sola placa Nvidia H100; Flash tiene 422.000 millones y usa 24.000 millones. Se entrenaron desde cero junto con Nvidia.",
+        "Los precios por millón de tokens (fragmentos de texto) son de US$0,105 de entrada y US$0,30 de salida para Nano, y de US$0,21 y US$0,60 para Flash. Según Mistral, en el índice de Artificial Analysis Flash saca 40,4 puntos y los dos quedan entre los cinco mejores modelos abiertos; en una prueba interna de programación, Flash resuelve el 77% de las tareas contra el 60% de su modelo anterior Mistral Large 4.",
+        "Según TechCrunch, Flash está a la par de DeepSeek V4.1 Flash pero todavía por debajo de Kimi K3.1, de la china Moonshot. Pierre Stock, de Mistral, dijo que las empresas europeas ya no necesitan depender de modelos abiertos chinos. La licencia permite el uso gratis salvo para quienes alojan modelos o grandes empresas que ganan mucho dinero con ellos. Los resultados son, por ahora, los que informa la empresa."
+      ],
+      "por_que_importa": "Un modelo competitivo que entra en una sola placa de video facilita que universidades y empresas chicas usen IA sin mandar sus datos afuera. Y suma una alternativa occidental a los modelos abiertos chinos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Claude ahora escribe por dictado en cualquier app y acepta tareas por voz",
+      "titulo_corto": "Claude: dictado y voz",
+      "categoria": "Herramientas",
+      "veracidad": "confirmada",
+      "breve": "Anthropic sumó a Claude un dictado que escribe directo en otras aplicaciones y sitios, y un modo de voz que ya no solo conversa: también puede encargarle documentos, presentaciones o planillas mientras seguís hablando.",
+      "detalle": [
+        "Anthropic presentó el 17 de diciembre varias funciones de voz para Claude. La principal es Quick Write (en beta), en la app de escritorio para Mac, Windows y Linux: hacés clic en un campo de texto de cualquier programa o sitio y Claude escribe lo que dictás. También le podés pedir que redacte algo, como la respuesta a un correo, y después cambiarle el tono o acortarlo. El dictado está en los planes Free, Pro, Max y Ultra y funciona en 60 idiomas.",
+        "El modo de voz, que antes servía sobre todo para conversar, ahora puede lanzar tareas como armar una presentación, escribir un documento o actualizar una planilla mientras el usuario sigue hablando. Esto está en los planes pagos Pro, Max, Ultra y Team, y el modo de voz funciona en 50 idiomas. Además, hay en beta una traducción en vivo en el celular para conversar con otra persona.",
+        "Según TechCrunch, Anthropic dice que Quick Write no saca capturas de pantalla, que pide permiso antes de leer el texto en pantalla, que no guarda el audio y que no usa esos datos para entrenar modelos. Llega en medio de una ola de lanzamientos de voz de OpenAI, Google y Meta."
+      ],
+      "por_que_importa": "Dictar en vez de tipear, en cualquier programa, puede ahorrar mucho tiempo al escribir informes o correos. Y es gratis en el plan básico.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Actualización: Lutnick quiere que los chips de IA se apaguen si llegan a China y el Senado cita a la junta de Nvidia",
+      "titulo_corto": "Chips que se apagan solos",
+      "categoria": "Regulación",
+      "veracidad": "sin_confirmar",
+      "breve": "Según TechCrunch, el secretario de Comercio de EE. UU. dijo ante el Senado que prepara una regla para que los chips restringidos dejen de funcionar si entran a China. Además, senadores piden que la junta de Nvidia declare en enero.",
+      "detalle": [
+        "El 17 de diciembre el secretario de Comercio, Howard Lutnick, declaró ante el Comité de Banca del Senado sobre cómo chips avanzados de Nvidia, cuya exportación a China está prohibida, terminaron allí. Según TechCrunch, Lutnick admitió que el contrabando existe y que su ministerio tiene pocos recursos para frenarlo, y anunció una regla, que espera para \"el próximo mes\", que obligaría a los fabricantes a rastrear dónde están sus chips y a incluir un software que los apague si llegan a China. Dijo que valdría para todas las empresas, no solo Nvidia.",
+        "Los senadores lo presionaron por la demora en sancionar a Megaspeed, una empresa acusada de desviar chips a China. Lutnick dijo que investigan a Megaspeed desde fines de 2024 y que espera que dos de sus directivos sean acusados formalmente \"muy pronto\". También defendió al CEO de Nvidia, Jensen Huang.",
+        "Por otro lado, los senadores Tim Scott y Elizabeth Warren pidieron que el presidente de la junta directiva de Nvidia y los miembros de su comité de control de exportaciones declaren en público en enero de 2027; si se niegan, los van a citar por la fuerza. TechCrunch señala que apagar chips a distancia es muy distinto a rastrearlos y que un error saldría muy caro, por lo que los fabricantes probablemente se resistan."
+      ],
+      "por_que_importa": "Si la regla avanza, los chips de IA pasarían a tener un \"interruptor\" controlado de hecho por el gobierno de EE. UU., algo que podría afectar la confianza de clientes de todo el mundo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "TechCrunch (Megaspeed)",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "TechCrunch (junta de Nvidia)",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Thinking Machines, la empresa de Mira Murati, abre una prueba de su IA que escucha, mira y habla al mismo tiempo",
+      "titulo_corto": "Thinking Machines en vivo",
+      "categoria": "Modelos",
+      "veracidad": "sin_confirmar",
+      "breve": "Según TechCrunch, Thinking Machines lanzó una vista previa limitada de Inkling Interaction, un modelo de voz, video y pantalla compartida, con una demo gratis para usuarios de EE. UU. Llega siete meses después de mostrarlo por primera vez.",
+      "detalle": [
+        "Thinking Machines Lab, la empresa fundada por Mira Murati (ex directora de tecnología de OpenAI), lanzó el 17 de diciembre una vista previa limitada de Inkling Interaction, según TechCrunch. Es un modelo que trabaja con voz, video y pantalla compartida: escucha y habla a la vez, decide por el contexto cuándo intervenir y puede pasarle tareas difíciles a agentes que trabajan en segundo plano mientras sigue la charla.",
+        "Hay una demo web gratis solo para EE. UU., con sesiones de seis minutos y hasta 15 por día; los desarrolladores tienen que anotarse en lista de espera, y la empresa promete abrirlo a todos \"en los próximos meses\". El modelo tiene unos 410.000 millones de parámetros, contra 276.000 millones del que mostró en mayo.",
+        "En una prueba de la propia empresa saca 86,9 puntos contra 86,6 de Gemini 4 Live de Google, pero tarda más en empezar a hablar (0,55 segundos contra 0,41). TechCrunch nota limitaciones: suele esperar a que el usuario termine de hablar para empezar una tarea y en la demo mira el video una vez por segundo, así que puede perderse movimientos rápidos. No hay precios todavía."
+      ],
+      "por_que_importa": "La competencia entre las IA de conversación en tiempo real se aceleró este mes: Google, OpenAI, Meta y ahora Thinking Machines apuestan a asistentes con los que se habla como con una persona.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Hyundai WIA y CarbonSix prueban robots que aprenden tareas de fábrica viendo a una persona, sin programarlos",
+      "titulo_corto": "Robots que aprenden mirando",
+      "categoria": "Robótica",
+      "veracidad": "confirmada",
+      "breve": "La fabricante coreana de autopartes Hyundai WIA integró en sus robots el sistema SigmaKit de CarbonSix, que enseña tareas por demostración. Lo prueban para trabajos variados que hoy cuesta automatizar.",
+      "detalle": [
+        "Hyundai WIA, empresa del grupo Hyundai que fabrica autopartes y máquinas, anunció el 15 de diciembre una alianza con CarbonSix, una startup de San Francisco fundada en 2024. Ya integraron su plataforma de robots con SigmaKit, un sistema sin código que permite enseñarle una tarea a un robot mostrándosela, en lugar de escribir el programa de movimientos. Funciona con robots de Fanuc, Kuka y otras marcas.",
+        "Apuntan a lo que la automatización clásica resuelve mal: piezas con formas o posiciones que varían, producción de muchos modelos distintos con cambios frecuentes y tareas manuales que dependen de la habilidad del operario. Las pruebas se hacen en el centro de investigación de Hyundai WIA en Uiwang, Corea del Sur, donde también juntan datos para entrenar los modelos. Después de demostraciones a clientes y estudios de factibilidad, planean llevarlo a líneas de producción reales, sin fechas anunciadas.",
+        "Como contexto, una encuesta de PwC a más de 1.000 ejecutivos industriales de EE. UU. muestra que el 74% espera usar robots inteligentes y adaptables dentro de cinco años, pero solo el 4% lo hace hoy."
+      ],
+      "por_que_importa": "Programar robots industriales suele ser lento y caro, y por eso muchas tareas siguen siendo manuales. Enseñar por demostración puede cambiar cómo se diseñan las celdas de manufactura en las que trabajará un ingeniero mecánico.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Manufacturing Dive",
+          "url": "https://www.manufacturingdive.com/news/hyundai-wia-carbonsix-deploy-physical-ai-factories-south-korea-auto-parts/886029/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/12/16/hyundai-wia-carbonsix-robot-learning/108769/",
+          "tipo": "especialista"
+        },
+        {
+          "nombre": "Manufacturing Dive (encuesta PwC)",
+          "url": "https://www.manufacturingdive.com/news/survey-shows-70-gap-between-manufacturers-physical-ai-goals-and-readiness/877362/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "jon_video": {
+    "id": "rg2UpS-rpSA",
+    "titulo": "El hombre que cambió Internet anticipa la próxima revolución de la IA - Jimmy Wales",
+    "resumen_url": null
+  },
+  "jon_resumen": {
+    "base": "descripcion",
+    "de_que_trata": "Una entrevista larga de Jon con Jimmy Wales, fundador de Wikipedia, sobre cómo la IA afecta a la enciclopedia, la confianza en la información, el periodismo y el empleo.",
+    "explicacion": [
+      "Jon entrevista a Jimmy Wales, fundador de Wikipedia y de la Fundación Wikimedia, que la sostiene. Según la descripción, la charla recorre los orígenes de Wikipedia, el impacto de la IA en su futuro, la desinformación y la confianza en las fuentes, y cómo la IA puede cambiar el trabajo y la vida cotidiana.",
+      "Por los capítulos, la primera parte trata sobre Wikipedia frente a la IA, cómo nació el proyecto y cómo verifica su información. Después hablan de si se puede confiar en ChatGPT, de cómo piensa Wikipedia aprovechar la IA y de la desinformación hecha con IA, los deepfakes (videos o audios falsos muy realistas) y la pérdida de confianza, además de la crisis del periodismo.",
+      "La segunda mitad pasa a temas económicos: el optimismo de Wales sobre la IA, productividad y empleo, si la IA va a tener más impacto que internet, los robots, el desempleo y la reconversión laboral, y la renta básica universal. Al final aparecen la caída de Stack Overflow (un sitio de preguntas y respuestas para programadores), el futuro de Wikipedia, quién debería pagar por usar contenido para entrenar IA, figuras como Sam Altman, Demis Hassabis y Dario Amodei, y Grokipedia, la enciclopedia de Elon Musk.",
+      "El video no tiene resumen escrito, así que acá solo se cuentan los temas según la descripción y los capítulos, no las opiniones concretas de Wales."
+    ],
+    "puntos_clave": [
+      {
+        "texto": "Wales y Jon empiezan por cómo la IA afecta a Wikipedia.",
+        "segundo": 121
+      },
+      {
+        "texto": "Cómo verifica Wikipedia su información y si se puede confiar en ChatGPT.",
+        "segundo": 750
+      },
+      {
+        "texto": "Cómo piensa Wikipedia usar la IA.",
+        "segundo": 1289
+      },
+      {
+        "texto": "Desinformación, deepfakes y pérdida de confianza en lo que vemos.",
+        "segundo": 1486
+      },
+      {
+        "texto": "IA, productividad y empleo, y luego desempleo y reconversión laboral.",
+        "segundo": 2770
+      },
+      {
+        "texto": "Hablan de la caída de Stack Overflow, el sitio de preguntas de programadores.",
+        "segundo": 4675
+      },
+      {
+        "texto": "Quién debería pagar por el contenido que se usa para entrenar IA.",
+        "segundo": 5412
+      },
+      {
+        "texto": "Cierre sobre Elon Musk y Grokipedia.",
+        "segundo": 5692
+      }
+    ]
+  },
+  "notas_internas": "Fallaron The Robot Report (403) y TechXplore Ingeniería (404). wired.com, theverge.com, science.org y engineering.com bloquearon la lectura automática: lo de Science se verificó con Xataka y Xinhua (China Daily); lo de The Verge sale del texto de su feed. Lutnick/Nvidia y Thinking Machines solo se pudieron verificar en TechCrunch (marcadas sin_confirmar). Descartadas por fuente única o sin verificar: exclusiva de Reuters sobre Huawei (2 millones de chips), demanda contra Grok, compra de Cline por Replit, Lovable para apps nativas. Leo AI (agentes de simulación) ya salió el 12/12. Video de Jon sin resumen Plaud: base descripcion. No se encontraron instrucciones sospechosas en las fuentes."
+}
