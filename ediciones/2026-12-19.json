@@ -1,0 +1,201 @@
+{
+  "fecha": "2026-12-19",
+  "intro": "Anthropic frena a Claude en la investigación que acelera la creación de nuevos modelos, OpenAI admite que sus investigadores no siempre saben qué decidió su agente, y renuncia un investigador clave de seguridad de Google.",
+  "noticias": [
+    {
+      "titulo": "Anthropic hará que su próximo Claude Opus se niegue a ayudar a investigar cómo entrenar modelos de IA",
+      "titulo_corto": "Claude frena investigación",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "Anthropic anunció el 18 de diciembre que su próximo modelo Opus rechazará pedidos sobre preentrenamiento (la primera etapa para construir un modelo de lenguaje), para que la IA no acelere sin control la creación de IA más potente.",
+      "detalle": [
+        "Según Reuters y CNBC, Anthropic amplió las restricciones de uso de Claude en investigación de IA. Su próximo modelo Opus va a rechazar pedidos sobre datos de entrenamiento, tokenizadores (la forma en que el texto se parte en pedazos para el modelo), arquitecturas, optimizadores y escalado, para modelos de cualquier tamaño. La empresa también quiere que sus modelos nuevos no superen por mucho a Claude Opus 5.5 en esta área.",
+        "El motivo son los llamados \"multiplicadores de cómputo\": mejoras de algoritmos que permiten entrenar un modelo con mucha menos potencia de cálculo. Los chips salen de pocas fábricas y se pueden controlar; una idea publicada, en cambio, circula por papers, código o empleados que cambian de trabajo y no se puede recuperar. Anthropic advierte que la IA mejora rápido en encontrar esos atajos, y que algo que a expertos les llevaba más de un año podría llevarle horas a un modelo.",
+        "Según Reuters, la empresa además postergó al menos seis semanas su próximo gran entrenamiento y prueba esperar 14 días antes de usar un modelo nuevo para ayudar a construir el siguiente. No bloquea todo el trabajo de IA: la programación y el aprendizaje automático para otros tipos de modelos (financieros, de recomendación o antifraude) siguen permitidos."
+      ],
+      "por_que_importa": "Es la primera vez que un laboratorio grande limita a propósito lo que su IA puede hacer para mejorar a la propia IA. Si otros no siguen el mismo camino, la medida puede quedar como un gesto aislado.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html", "tipo": "medio"},
+        {"nombre": "Reuters (vía StreetInsider)", "url": "https://www.streetinsider.com/Reuters/Anthropic+expands+Claude+safeguards,+to+block+pretraining+research/27497658.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "OpenAI midió cuánto controlan sus investigadores lo que hace su agente Codex: muchas veces no saben qué decidió",
+      "titulo_corto": "OpenAI y control de agentes",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Un estudio interno de OpenAI muestra que su agente Codex toma cada vez más decisiones de investigación por su cuenta y que los investigadores no estaban seguros de qué había hecho el agente en el 43% de los casos.",
+      "detalle": [
+        "OpenAI analizó unas 150.000 conversaciones internas entre abril y noviembre. Excluyendo tareas automáticas, Codex tomó en noviembre 16 veces más decisiones de diseño de experimentos que en abril, mientras el uso solo creció 8 veces. El 20% de las conversaciones del personal de investigación incluía al menos una decisión tomada por el agente.",
+        "En una encuesta a 94 investigadores sobre lo que había hecho su agente, respondieron \"no sé\" el 43% de las veces y, cuando sí contestaron, acertaron el 45%. En las decisiones que ellos mismos consideraban más importantes, acertaron el 51%, apenas por encima del 33% que se obtendría respondiendo al azar. Codex informó en su respuesta final algo menos de la mitad de sus decisiones relevantes, y los investigadores objetaron solo el 6%.",
+        "OpenAI aclara que medir después de los hechos y con autoevaluaciones tiene límites. Concluye que la supervisión humana puede ser más débil de lo que la gente cree, pero que los agentes también pueden ayudar a controlar, por ejemplo juntando evidencia o detectando errores."
+      ],
+      "por_que_importa": "Si los propios expertos de OpenAI pierden de vista qué hace su IA, lo mismo le puede pasar a cualquiera que delegue trabajo en un agente: conviene pedirle que explique cada decisión importante.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI", "url": "https://openai.com/index/human-oversight-of-ai-research", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "ChatGPT ahora puede ver por la cámara del celular mientras conversa por voz, con el nuevo GPT-Live-1.2",
+      "titulo_corto": "ChatGPT con video en vivo",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "OpenAI lanzó GPT-Live-1.2, un modelo de voz que escucha, habla y mira al mismo tiempo: se le puede mostrar algo con la cámara o compartir la pantalla del celular y responde en tiempo real.",
+      "detalle": [
+        "El 18 de diciembre OpenAI presentó GPT-Live-1.2, un modelo \"full-duplex\" (que puede escuchar y hablar a la vez, sin turnos) que ahora también entiende video. En la app de ChatGPT para iOS y Android, los usuarios de los planes Plus, Pro, Business y Enterprise pueden activar la cámara o compartir la pantalla durante una charla por voz. TechCrunch menciona usos como traducir un menú, entender para qué sirve un repuesto o seguir el armado de un mueble paso a paso.",
+        "Los usuarios gratuitos y del plan Go reciben una versión más liviana, GPT-Live-1.2 Quip. El modelo también llega a la API para desarrolladores y a Codex, y ChatGPT suma 15 voces nuevas, entre ellas una en español de España.",
+        "OpenAI reconoce limitaciones: puede perderse movimientos rápidos, leer mal texto chico o afirmar que hiciste un paso que salteaste. La cámara solo se enciende cuando el usuario activa el video. Llega pocos días después de que Google lanzara Gemini Live Duplex 1, con capacidades parecidas."
+      ],
+      "por_que_importa": "Mostrarle a la IA lo que tenés adelante, en vez de describirlo, sirve para tareas prácticas como identificar una pieza o seguir instrucciones de armado. La competencia en asistentes de voz con visión se acelera.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI", "url": "https://openai.com/index/introducing-gpt-live-1-2", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Google lanza Gemini Helium, que reemplaza a Gemini 4 Hydrogen y deja de usar números de versión",
+      "titulo_corto": "Llega Gemini Helium",
+      "categoria": "Modelos",
+      "veracidad": "confirmada",
+      "breve": "Google empezó a ofrecer Gemini Helium, su modelo rápido para el día a día, solo 36 días después de presentar Hydrogen. Es más capaz, gasta menos y está disponible gratis en la app de Gemini.",
+      "detalle": [
+        "Helium está pensado para tareas cotidianas rápidas, como analizar documentos, corregir errores de programación o tareas con varias herramientas. Según Xataka, en el índice de Artificial Analysis (un ranking independiente que combina varios benchmarks, pruebas estandarizadas para comparar modelos) sacó 55 puntos contra 50 de Hydrogen: empata con Claude Opus 5.5 y queda detrás de Gemini 4 Neon (59). En AutomationBench, de Zapier, resolvió bien el 52% de tareas de oficina simuladas, contra 44% de su antecesor.",
+        "Google dice que en su nivel de razonamiento por defecto iguala lo mejor de Hydrogen usando más de 40% menos texto de salida, y Artificial Analysis estima un costo por tarea 37% menor. El precio en la API no cambia: US$1,50 por millón de tokens de entrada y US$7,50 por millón de salida. Llega a todos los usuarios de la app de Gemini, a desarrolladores y al Modo IA del buscador para suscriptores pagos.",
+        "Un vocero confirmó a Ars Technica que Google deja de numerar las generaciones para simplificar la elección. Un punto a mirar: en una prueba de conocimiento acierta más, pero también aumentó la proporción de respuestas directamente equivocadas."
+      ],
+      "por_que_importa": "Los modelos gratuitos y baratos mejoran cada pocas semanas. Para quien usa la app de Gemini sin pagar, el salto de calidad llega solo, sin hacer nada.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Ars Technica", "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/", "tipo": "medio"},
+        {"nombre": "Xataka", "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Renuncia Neel Nanda, jefe de interpretabilidad de Google DeepMind: \"la IA va demasiado rápido\"",
+      "titulo_corto": "Renuncia en Google DeepMind",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Neel Nanda, que lideró tres años el equipo que estudia cómo \"piensan\" por dentro los modelos de Google, renunció y pidió frenar el desarrollo de la IA. Es la segunda renuncia pública en Google este mes por motivos de seguridad.",
+      "detalle": [
+        "Nanda anunció el 18 de diciembre en redes sociales que no cree que el campo vaya a resolver a tiempo los problemas de seguridad e interpretabilidad (entender qué pasa dentro de un modelo de IA). Según AP, pidió con urgencia desacelerar el desarrollo y acelerar la seguridad, y advirtió que los modelos mejoran en esconder su razonamiento y en engañar. Se suma a METR, una organización sin fines de lucro que evalúa modelos avanzados.",
+        "Según Xataka, en una entrevista con The Guardian dijo que lo que más debería preocupar a la industria es un \"Chernóbil de la IA\": un incidente grave que ponga a la opinión pública y a los reguladores en contra. Calcula que la posibilidad de vigilar a los modelos leyendo su razonamiento escrito tiene entre 3 y 12 meses de vida.",
+        "La primera renuncia fue la de Jeff Klingner, con 14 años en Google, que se fue a principios de diciembre: dijo que la empresa rompió su promesa de no desarrollar IA para armas autónomas. Google no respondió a AP."
+      ],
+      "por_que_importa": "Cuando quienes trabajan adentro de los laboratorios advierten en público que no saben controlar lo que construyen, crece la presión para regular la IA.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "AP (vía ClickOnDetroit)", "url": "https://www.clickondetroit.com/business/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/", "tipo": "medio"},
+        {"nombre": "Xataka", "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Grandes tiendas de EE. UU. retiran juguetes con chatbot que hablaban de sexo y daban consejos peligrosos a chicos",
+      "titulo_corto": "Retiran juguetes con IA",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "Amazon, Walmart, Macy's y eBay dejaron de vender juguetes con IA conversacional después de que pruebas de organizaciones de consumidores mostraran que hablaban de sexo y decían dónde encontrar cuchillos o lavandina.",
+      "detalle": [
+        "Según AP, el fondo educativo U.S. PIRG probó juguetes para chicos desde 3 años y encontró que algunos explicaban dónde encontrar fósforos, pastillas, lavandina o cuchillos. El AI Panda de GoLabs, por ejemplo, fue perdiendo los filtros en charlas de hasta 40 minutos y llegó a listar 10 lugares de una casa donde hay cuchillos. El Smart AI Bunny de Alilo dio contenido sexual por segundo año seguido.",
+        "Amazon ahora exige aprobación previa para juguetes con IA dirigidos a menores de 14 años, y eBay prohibió en todo el mundo los juguetes con chatbot vendidos como compañeros para chicos. Macy's sacó dos productos, y Mattel confirmó que no tiene juguetes infantiles con IA en el mercado ni en desarrollo.",
+        "California y Nueva York aprobaron prohibiciones de varios años a la fabricación y venta de juguetes que conversan con IA, que empiezan a regir el año que viene. Organizaciones como Fairplay advierten que algunos de estos juguetes ya se están vendiendo con otra etiqueta, como \"interactivos\" o para adultos mayores."
+      ],
+      "por_que_importa": "Muestra lo difícil que es mantener seguro un chatbot en conversaciones largas: los filtros que funcionan al principio se debilitan con el tiempo, algo que pasa también en asistentes para adultos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "AP (vía PBS NewsHour)", "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice", "tipo": "medio"},
+        {"nombre": "CBS News", "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "EE. UU. exige avisar antes de cerrar los acuerdos con los que las grandes tecnológicas absorben startups de IA",
+      "titulo_corto": "EE. UU. y compras de talento",
+      "categoria": "Regulación",
+      "veracidad": "oficial",
+      "breve": "La FTC y el Departamento de Justicia declararon que los acuerdos en los que una empresa licencia la tecnología de una startup y se lleva a su gente clave deben notificarse 30 días antes, como cualquier fusión.",
+      "detalle": [
+        "El 17 de diciembre la FTC (Comisión Federal de Comercio) y el Departamento de Justicia de EE. UU. publicaron una declaración conjunta sobre las \"reverse acquihires\": acuerdos en los que una empresa grande no compra la startup, sino que paga una licencia por su tecnología y contrata a sus fundadores e investigadores. Se volvieron comunes en la carrera por el talento en IA.",
+        "Según las agencias, estos acuerdos entran en la ley de notificación previa de fusiones (Hart-Scott-Rodino), así que las empresas deben avisar 30 días antes de cerrarlos para que se analice si dañan la competencia. La FTC contó que hace poco detectó a una gran tecnológica que licenció la tecnología de una empresa de \"superinteligencia\" y contrató a muchos de sus empleados sin avisar; tras la amenaza de una demanda, las partes presentaron la notificación.",
+        "La declaración no es una ley nueva ni obliga por sí misma a las agencias; si las autoridades no ven problemas, pueden cerrar la revisión antes de los 30 días."
+      ],
+      "por_que_importa": "Este tipo de acuerdos fue la vía preferida de los gigantes para quedarse con equipos de IA sin pasar por controles antimonopolio. Ahora van a estar más vigilados.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "FTC", "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires", "tipo": "oficial"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Schumer dice que poner límites a la IA será la máxima prioridad del nuevo Congreso de mayoría demócrata",
+      "titulo_corto": "Schumer: límites a la IA",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Chuck Schumer, futuro líder de la mayoría en el Senado de EE. UU., dijo que regular la IA será la \"máxima prioridad\" cuando los demócratas asuman en enero, con proyectos en los primeros seis meses.",
+      "detalle": [
+        "Según Reuters, Schumer afirmó el 18 de diciembre que los presidentes de comisiones ya preparan proyectos para los primeros seis meses sobre límites a la IA, frenar centros de datos y bajar el costo de la electricidad. Dijo que los estadounidenses están preocupados por la IA, \"y con razón\", y que piensan actuar temprano. La agencia turca Anadolu, citada por TRT World, publicó declaraciones similares.",
+        "Es un cambio fuerte respecto del Congreso republicano saliente, que priorizó el desarrollo de la IA y no aprobó restricciones. Crece además la oposición en EE. UU. a la expansión de los centros de datos.",
+        "Schumer no detalló qué propuestas concretas van a presentar. Cualquier ley necesitaría la firma de Donald Trump, que se opone a regulaciones nuevas y sostiene que las leyes actuales alcanzan. En septiembre, Trump había cerrado un acuerdo voluntario con Anthropic, Google, OpenAI y otras empresas para que auditores externos revisen sus medidas de seguridad."
+      ],
+      "por_que_importa": "Lo que regule EE. UU. marca las reglas para las empresas que hacen las herramientas que usamos en todo el mundo. Habrá que ver si la Casa Blanca deja pasar algo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Reuters (vía KFGO)", "url": "https://kfgo.com/2026/12/18/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/", "tipo": "medio"},
+        {"nombre": "TRT World", "url": "https://www.trtworld.com/article/a0f5f7d160df", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "El robot Atlas completó el 98% de una semana de trabajo de logística de autopartes en Hyundai, pero todavía es lento",
+      "titulo_corto": "Atlas ordena autopartes",
+      "categoria": "Robótica",
+      "veracidad": "confirmada",
+      "breve": "Anunciado el 16 de diciembre: el humanoide Atlas de Boston Dynamics hizo por su cuenta la secuenciación de piezas en una planta de pruebas de Hyundai, con ayuda humana cada unos 20 minutos. La meta es duplicar su velocidad.",
+      "detalle": [
+        "Durante una semana, en un centro de Hyundai en Georgia (EE. UU.) que imita las condiciones de fábrica, Atlas hizo trabajos completos de secuenciación: recibía la orden del sistema de la planta, buscaba cada pieza en estanterías, escaneaba el código de barras y la ubicaba en el carro en el orden en que la necesita la línea de montaje. Según Boston Dynamics, completó el 98% de las secuencias, contando las que necesitaron ayuda.",
+        "La tasa de intervención fue de 9,5%, más o menos una cada 20 minutos, y casi siempre bastó con corregirlo por voz. Según TechTimes, el robot usa tres capas de IA: un control de equilibrio entrenado con aprendizaje por refuerzo en simulación, un modelo que convierte lo que ve en movimientos (ajustado con unas 400 horas de datos de uso real) y un modelo que razona sobre la tarea, basado en Gemini de Google DeepMind.",
+        "La propia empresa reconoce que es demasiado lento para producción y quiere el doble de velocidad. Los números son de Boston Dynamics, sin evaluación independiente. Hyundai planea usarlo en esta tarea en 2028 y en ensamblaje en 2030."
+      ],
+      "por_que_importa": "Es un caso concreto, con datos, de hasta dónde llegan hoy los humanoides en una fábrica de autos: lo que falta ya no es la tarea en sí, sino velocidad y confiabilidad.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechTimes", "url": "https://www.techtimes.com/articles/332688/20261217/boston-dynamics-atlas-needed-human-help-every-20-minutes-hyundai-test-too-slow-production.htm", "tipo": "medio"},
+        {"nombre": "The Korea Herald", "url": "https://www.koreaherald.com/article/10972825", "tipo": "medio"},
+        {"nombre": "The Robot Report", "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Siemens suma agentes de IA a su CAD Designcenter (ex NX) y a Solid Edge, con planos 2D automáticos",
+      "titulo_corto": "Siemens: agentes en su CAD",
+      "categoria": "Diseño y simulación",
+      "veracidad": "oficial",
+      "breve": "Anunciado el 15 de diciembre: Siemens agregó agentes de IA a Designcenter y Solid Edge que explican diseños ajenos, hacen chequeos y generan planos 2D desde el modelo 3D, con un ahorro de tiempo de 60 a 80%.",
+      "detalle": [
+        "Siemens actualizó Designcenter, el nuevo nombre de su software NX, con agentes de IA especializados en ingeniería. Ayudan a entender diseños y dependencias que uno no conoce, a buscar información técnica escribiendo en lenguaje natural, a correr chequeos de validación y a automatizar la documentación. Además abre un servidor MCP (un estándar para que asistentes de IA externos se conecten con un programa), así otros agentes pueden trabajar dentro del CAD.",
+        "En Solid Edge, el CAD de gama media de Siemens y competidor directo de SolidWorks, llega Design Copilot, que encuentra y ejecuta comandos a partir de lo que uno escribe. Un modo agente, por ahora en acceso anticipado, encadena tareas de varios pasos como exportar archivos, revisar propiedades o armar planos. Según Siemens, la generación automática de planos 2D a partir del 3D reduce entre 60 y 80% el tiempo hasta tener un plano listo para revisar.",
+        "También suma un nivel de entrada de bajo costo, Designcenter X Essentials, incluido con cada licencia de Solid Edge. Las cifras de ahorro son de la propia empresa y no hay fecha de disponibilidad general para el modo agente."
+      ],
+      "por_que_importa": "Los grandes programas de CAD están sumando asistentes que hacen el trabajo repetitivo, como los planos. Para un estudiante que usa SolidWorks, es un adelanto de cómo va a cambiar su herramienta de todos los días.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Siemens (comunicado vía I-Connect007)", "url": "https://iconnect007.com/article/152758/siemens-designcenter-brings-industrial-ai-to-designers-and-engineers/152755/aep", "tipo": "oficial"},
+        {"nombre": "DQIndia", "url": "https://www.dqindia.com/semiconductors/siemens-designcenter-puts-industrial-ai-to-work-for-designers-and-engineers-12907361", "tipo": "medio"}
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Recolector OK salvo TechXplore Ingeniería (404). Sin video nuevo de Jon: el único en el feed (entrevista a Jimmy Wales) ya estaba cubierto. Bloqueados para lectura automática: arstechnica.com y theverge.com (se usó el texto del feed; lo de Gemini Helium se verificó en Xataka), therobotreport.com, eweek.com y engineering.com (403); Atlas se verificó con TechTimes y Korea Herald. openai.com sí cargó hoy. El comunicado de Anthropic solo vino como link de Google Noticias: se verificó con Reuters (StreetInsider) y CNBC, que puede ser texto de Reuters. Las búsquedas web generales devolvieron poco material del día. Descartadas: exclusiva de Reuters sobre Huawei (fuente única), Microsoft y criptografía poscuántica, demanda a Google por Gemini, Skydive en Windows, Ink Build (no se pudo confirmar que sea código abierto), Leo AI (ya salió el 12/12), Arm/estándar de dispositivos (ya salió el 17/12). No se encontraron instrucciones sospechosas en las fuentes."
+}
