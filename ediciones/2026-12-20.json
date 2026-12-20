@@ -1,0 +1,246 @@
+{
+  "fecha": "2026-12-20",
+  "intro": "Google usa agentes de Gemini para encontrar demostraciones matemáticas nuevas, Meta lanza un modelo abierto que corre en una sola placa de video y un especialista de la FAA denuncia la IA que sugiere rutas de vuelo.",
+  "noticias": [
+    {
+      "titulo": "Un sistema de agentes de Google basado en Gemini resolvió o hizo avanzar varios problemas abiertos de matemática",
+      "titulo_corto": "Gemini y pruebas matemáticas",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Google Research presentó Cogentic, un sistema de agentes de IA que halló demostraciones nuevas en teoría de números, combinatoria, teoría de juegos y aprendizaje automático. Los resultados los revisaron expertos o se comprobaron con el verificador Lean 4.",
+      "detalle": [
+        "El 18 de diciembre, un equipo de Google Research presentó Cogentic, un sistema que reparte el trabajo entre varios agentes (programas de IA que actúan por su cuenta) basados en los modelos Gemini 4 Argon, Carbon y Neon. Recibe el enunciado de un problema y coordina agentes que proponen ideas, las prueban, las corrigen y las pasan a una demostración formal.",
+        "Google enumera resultados en varias áreas. En teoría de juegos, un algoritmo rápido para encontrar un equilibrio de Nash aproximado con un error de 1/5 (el mejor conocido era 1/3) y una respuesta a una pregunta planteada por el matemático Karlin en 1959. En combinatoria, la prueba de la conjetura de Erdős-Hajnal para todos los caminos. En teoría de números, el primer caso exacto nuevo de una heurística de Cohen-Lenstra desde 1971, hecho junto al matemático Carlo Pagano.",
+        "Cada resultado lo revisaron especialistas paso a paso o se verificó de punta a punta con Lean 4 (un programa que comprueba demostraciones matemáticas de forma automática). Los textos finales los escribieron expertos humanos.",
+        "Hay límites que la propia Google reconoce: varios resultados avanzan sobre una conjetura sin resolverla del todo, el nuevo método para factorizar números es mucho más lento que los que se usan en la práctica, y uno de los resultados lo encontró al mismo tiempo, de forma independiente, un investigador humano. Google no informa cuántas veces el sistema falla."
+      ],
+      "por_que_importa": "Muestra que la IA ya produce matemática nueva que se puede verificar, no solo resolver ejercicios conocidos. Es la misma herramienta de razonamiento que después se aplica a física, ingeniería y programación.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Google Research",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "Meta lanza Muse Glimmer 1.5, un modelo abierto que funciona en una sola placa de video de 24 GB",
+      "titulo_corto": "Muse Glimmer 1.5 de Meta",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "Meta publicó gratis Muse Glimmer 1.5, un modelo de 30.000 millones de parámetros con licencia Apache 2.0 que se puede usar en una computadora propia. Según Artificial Analysis, es el mejor modelo abierto de menos de 50.000 millones de parámetros.",
+      "detalle": [
+        "Meta publicó el 18 de diciembre Muse Glimmer 1.5, un modelo de lenguaje de 30.000 millones de parámetros (los valores internos que aprende el modelo) que entiende texto, imágenes y video. Los pesos (el modelo ya entrenado) se pueden descargar en Hugging Face con licencia Apache 2.0, que permite usarlo y modificarlo incluso con fines comerciales.",
+        "La novedad es que se puede usar en una computadora propia. En su versión comprimida a 4 bits necesita una placa de video con 24 GB de memoria (como una RTX 4090) o una Mac con chip M4 o M5 y 32 GB. Meta también publicó muse-inference, un programa para correrlo de forma local, y funciona con herramientas populares como llama.cpp y vLLM.",
+        "Meta dice que mejora mucho en programación con agentes: en la prueba DeepSWE 1.1 sacó 74,1 puntos. Según The Decoder, en el índice de Artificial Analysis (una empresa independiente que compara modelos) obtuvo 31 puntos, el mejor resultado entre modelos abiertos de menos de 50.000 millones de parámetros.",
+        "Su punto débil es el conocimiento de datos concretos: Artificial Analysis encontró que se niega a responder el 51% de las preguntas más difíciles. Eso le baja la tasa de respuestas inventadas, pero muestra que sabe menos que los modelos grandes."
+      ],
+      "por_que_importa": "Un modelo abierto de este nivel permite usar IA sin mandar datos a internet ni pagar suscripción, algo útil para proyectos con información privada si se tiene una computadora potente.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Meta AI",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "The Decoder",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Actualización: un empleado de la FAA denuncia ante el Congreso que la IA que sugiere rutas aéreas se instaló apurada",
+      "titulo_corto": "Denuncia contra IA de la FAA",
+      "categoria": "Seguridad",
+      "veracidad": "confirmada",
+      "breve": "Michael Rejent, especialista de la FAA (el organismo que controla la aviación en EE. UU.), dice que el sistema SMART, que usa IA para sugerir rutas, confunde a los controladores y aumenta el riesgo. No denuncia ningún accidente.",
+      "detalle": [
+        "La denuncia de Rejent, que trabaja hace más de diez años en control aéreo y hoy está en el centro de mando de la FAA en Warrenton (Virginia), se hizo pública el 18 de diciembre. Sus abogados, de la organización Government Accountability Project, la mandaron a líderes del Congreso. Rejent sostiene que la integración \"apurada\" de SMART dejó a los controladores \"confundidos y frustrados\" y que pone en peligro a los pasajeros.",
+        "SMART lo desarrolló la empresa Air Space Intelligence con un contrato de US$875 millones a 12 años. Arrancó en septiembre en el área de Washington y el 10 de noviembre se extendió a todo el país. Según NPR, la carta describe cuatro casos en los que controladores locales pidieron aclaraciones o rechazaron rutas sugeridas; en uno, dos vuelos desde Fort Lauderdale iban a ser enviados a una zona con alerta meteorológica.",
+        "La carta no denuncia ningún choque ni casi choque, ni vincula a SMART con la falla del 13 de noviembre que paró miles de vuelos. La empresa dice que el sistema solo recomienda y que los humanos deciden. Según The New York Times, citado por TechCrunch, el administrador de la FAA, Bryan Bedford, impulsa un esquema en el que la IA asuma algunas tareas de control, como supervisar aviones a gran altura."
+      ],
+      "por_que_importa": "Es un caso real de cómo se mete la IA en un sistema donde un error cuesta vidas, y de la tensión entre ir rápido y validar bien, algo que cualquier ingeniero va a vivir.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "NPR (vía OPB)",
+          "url": "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Actualización: 48 fiscales de EE. UU. logran que el comprador de Character.AI no se quede con los datos de menores",
+      "titulo_corto": "Condiciones a Character.AI",
+      "categoria": "Regulación",
+      "veracidad": "oficial",
+      "breve": "Anunciado el 17 de diciembre: el comprador de Character.AI no podrá transferir datos de menores de 18, necesitará el permiso de cada adulto para quedarse con sus chats y no podrá venderlos ni usarlos para publicidad.",
+      "detalle": [
+        "Character.AI, la plataforma de chatbots que conversan como personajes, quebró y vende sus activos. El 2 de diciembre contamos que 42 fiscales generales de EE. UU. se oponían a que los datos de sus usuarios pasaran a un comprador desconocido. El 17 de diciembre, una coalición de 48 fiscales anunció un acuerdo con ese comprador, Smirks & Pangs, que se incorporará a la orden de venta.",
+        "Según el comunicado del fiscal de Minnesota, la venta abarca unas 21 millones de cuentas de EE. UU., 2,1 millones registradas por menores. No se podrán pasar los datos ni los chats de usuarios conocidos menores de 18. Los chats de los adultos quedarán guardados aparte hasta que cada uno acepte conservarlos; si no responde en tres años, se borran. Las conversaciones con bots que se presentaban como terapeutas, médicos o abogados no se transfieren, y esos bots se eliminan.",
+        "El comprador tampoco podrá vender datos sensibles ni usarlos para publicidad dirigida, y deberá avisar claramente que del otro lado hay una IA y mantener protocolos para casos de riesgo de suicidio. Según KQED, un juez de quiebras de Delaware aprobó la venta el mismo día."
+      ],
+      "por_que_importa": "Marca un precedente sobre qué pasa con tus conversaciones con un chatbot si la empresa quiebra: en este caso, no se venden sin tu permiso.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Fiscal General de Minnesota",
+          "url": "https://ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp",
+          "tipo": "oficial"
+        },
+        {
+          "nombre": "KQED",
+          "url": "https://www.kqed.org/news/12114814/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Anthropic supera por primera vez los US$2 billones de valor en bolsa, antes de entrar al Nasdaq 100",
+      "titulo_corto": "Anthropic pasa US$2 billones",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "La acción de Anthropic subió 12,8% el viernes 18 y cerró en un récord de US$155,07. Con eso, la empresa de Claude pasó a valer unos US$2,07 billones (millones de millones), según StockAnalysis.",
+      "detalle": [
+        "Anthropic, que salió a la bolsa Nasdaq en noviembre a US$83 por acción, cerró el viernes 18 de diciembre en US$155,07, un 87% por encima de ese precio. Según StockAnalysis, fue la sexta suba seguida, y su valor de mercado contando las acciones en circulación pasó de US$1,84 billones a US$2,07 billones.",
+        "CNBC explica la suba por varios motivos: volvió la confianza de los inversores en las empresas de IA, la acción entra al índice Nasdaq 100 (las 100 mayores tecnológicas de esa bolsa) antes de la apertura del lunes 21, y el mercado valora su lugar en el uso empresarial y en la defensa contra ciberataques hechos con IA. El miércoles 17, el banco Piper Sandler empezó a recomendar comprarla, con un precio objetivo de US$170.",
+        "La acción tuvo un arranque irregular: después del debut cayó por dudas sobre si se puede financiar la enorme construcción de centros de datos que necesita la IA. La cifra de valor también depende de cómo se cuenten las acciones, por lo que distintos medios dan números algo diferentes."
+      ],
+      "por_que_importa": "El valor de Anthropic en bolsa es un termómetro de cuánto confían los mercados en el negocio de la IA, del que dependen las inversiones en centros de datos y en los modelos que usamos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+          "tipo": "especialista"
+        }
+      ]
+    },
+    {
+      "titulo": "Modelos de OpenAI programaron y aceleraron el software de un chip nuevo que nunca habían visto",
+      "titulo_corto": "OpenAI programa chips Etched",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "OpenAI y Etched contaron que los modelos de OpenAI escribieron y optimizaron kernels (pequeños programas que hacen las cuentas en el chip) para el hardware de Etched, que no estaba en sus datos de entrenamiento. En un caso más que duplicaron la velocidad.",
+      "detalle": [
+        "Etched es una empresa que diseña chips especializados para correr modelos de IA. El 18 de diciembre, OpenAI publicó una prueba conjunta: les dieron a sus modelos la documentación de programación y los detalles de la arquitectura del chip de primera generación de Etched, una arquitectura que los modelos no conocían, y les pidieron escribir y mejorar el software que hace las cuentas.",
+        "Según OpenAI, en 28 horas los modelos escribieron desde cero un kernel para el modelo Kimi-K3 que llegó al 97% del máximo teórico del hardware, con resultados numéricamente casi idénticos al original. En otro caso partieron de un programa ya optimizado por ingenieros y agentes, y en 30 horas mejoraron 14% la velocidad de procesamiento por chip. Al generar texto con DeepSeek-V3.1, la velocidad subió entre 27% y 116% según cuántos usuarios atendiera a la vez.",
+        "Son resultados informados por las propias empresas, sin evaluación independiente, y OpenAI no dice qué modelos usó exactamente. Lo presenta como una señal temprana de que la IA puede acortar un trabajo que a los equipos humanos les lleva semanas o meses."
+      ],
+      "por_que_importa": "Si la IA puede programar hardware que no conoce, se acelera la llegada de chips nuevos y más baratos para IA, y se abre la puerta a que haga lo mismo con otros sistemas técnicos.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "OpenAI",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "titulo": "Anthropic publica Rattle, un lenguaje experimental para demostrar que el código escrito por IA es correcto",
+      "titulo_corto": "Rattle, lenguaje verificado",
+      "categoria": "Herramientas",
+      "veracidad": "oficial",
+      "breve": "Anthropic subió a GitHub Rattle, un lenguaje parecido a Rust que permite demostrar matemáticamente que un programa hace lo que promete. Es una vista previa de investigación: no tiene mantenimiento ni sirve para uso real.",
+      "detalle": [
+        "Anthropic publicó el 17 de diciembre en GitHub, con licencia Apache 2.0, el código de Rattle. Es un lenguaje de programación parecido a Rust en el que cada función lleva un contrato (qué condiciones necesita y qué garantiza), y el programador, o una IA, tiene que demostrar que se cumple. La demostración llega hasta los bytes del programa que corre en la computadora.",
+        "El paquete trae tres partes: el lenguaje con su compilador (el programa que traduce el código a instrucciones de máquina), AnTT, un asistente de demostraciones donde se escriben los contratos, y un modelo formal de los procesadores x86 y de Linux. Incluye ejemplos verificados, como un compresor tipo zlib y un trazador de rayos para gráficos, y dos habilidades para que agentes de IA lo usen.",
+        "Según el texto del proyecto, la idea es que, cuando la mayor parte del código la escriban modelos de lenguaje, la verificación formal va a ser clave para confiar en él. Pero Anthropic advierte que es una vista previa sin mantenimiento, sin auditoría de seguridad y con fallas conocidas, que solo funciona en Linux x86-64 y que no debe usarse en producción."
+      ],
+      "por_que_importa": "Apunta a un problema que crece: cómo confiar en programas que escribió una IA. La respuesta que propone es pedirle a la IA que además demuestre que su código es correcto.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Anthropic (GitHub)",
+          "url": "https://github.com/anthropics/rattle",
+          "tipo": "oficial"
+        }
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "Un instituto coreano premia una plataforma de simulación abierta donde la IA arma y corre los análisis",
+      "titulo_corto": "Simulación con IA de KIMM",
+      "categoria": "Diseño y simulación",
+      "veracidad": "confirmada",
+      "breve": "El KIMM, instituto estatal de investigación en máquinas de Corea del Sur, premió a KIMM Cyber Lab, una plataforma de simulación de código abierto donde una IA interpreta lo que se pide en lenguaje común, configura el ensayo virtual y revisa los resultados.",
+      "detalle": [
+        "El 16 de diciembre, el Instituto Coreano de Maquinaria y Materiales (KIMM) le dio su premio a la mejor investigación de 2026 a Jong-Won Park por KIMM Cyber Lab, una plataforma de CAE (ingeniería asistida por computadora: análisis estructural, de fluidos, térmico y de vibraciones) armada con herramientas de código abierto y en desarrollo desde 2017.",
+        "Este año sumó IA: un modelo de lenguaje entiende un pedido escrito, define las condiciones del ensayo, corre el software de simulación, revisa los resultados y ajusta los parámetros. El ejemplo que dan es verificar si un robot de logística puede cargar 1.800 kg y trabajar siete horas sin recargar. Para el flujo de aire en álabes de turbinas de gas, el mallado (dividir la pieza en pequeños elementos para calcular) se automatizó con aprendizaje por refuerzo y se validó con datos experimentales públicos.",
+        "Según el instituto, ofrece cerca del 80% de las funciones de un programa comercial, que puede costar entre 100 y 300 millones de wones por módulo, con resultados dentro del 5% en los mismos problemas. Tiene 6.711 usuarios activos en Corea y se usó en 15 empresas; en una de ellas, la simulación quedó a 1-3% de las mediciones. Los casos con IA todavía son simulaciones de investigación: la validación física viene después, y el instituto no detalla qué modelo de lenguaje usa."
+      ],
+      "por_que_importa": "Muestra hacia dónde va la simulación: pedir un análisis por elementos finitos o de fluidos con palabras y que la IA prepare el caso. Igual, el criterio para revisar mallas y resultados sigue siendo del ingeniero.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "Open Source For You",
+          "url": "https://www.opensourceforu.com/2026/12/ai-platform-simplifies-mechanical-design-verification/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Cyprus Shipping News (comunicado de KIMM)",
+          "url": "https://cyprusshippingnews.com/2026/12/18/lowering-barriers-to-mechanical-design-verification-kimm-hnors-its-ai-powered-open-source-based-virtual-engineering-platform-with-the-2026-kimm-award-for-best-research",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "titulo": "Path Robotics, que hace robots de soldadura con IA, invertirá US$150 millones y sumará 750 empleos en Ohio",
+      "titulo_corto": "Path Robotics crece en Ohio",
+      "categoria": "Manufactura",
+      "veracidad": "confirmada",
+      "breve": "Anunciado el 14 de diciembre: la empresa de soldadura robótica con IA ampliará su investigación y su fábrica en Columbus (EE. UU.) hasta fines de 2031, y quiere ir más allá de la soldadura.",
+      "detalle": [
+        "Path Robotics, fundada en 2018, fabrica sistemas de soldadura robotizada que combinan visión por computadora y aprendizaje automático: el robot escanea la pieza y se adapta a sus variaciones reales sin que haya que reprogramarlo a mano. Anunció que invertirá US$150 millones y creará 750 puestos de trabajo en la región de Columbus, Ohio, para fines de 2031, lo que más que triplicaría su plantel actual.",
+        "La expansión suma investigación y producción, y apunta a robots de otras formas y a tareas de antes y después de la soldadura dentro de la fábrica. La empresa ya trabaja en construcción naval: en agosto firmó un acuerdo de US$600 millones con el astillero HII para soldar secciones de acero de buques de la Marina de EE. UU., y en noviembre levantó US$300 millones con una valuación de US$2.450 millones.",
+        "La empresa cita una proyección según la cual casi 1,9 millones de puestos industriales de EE. UU. quedarían sin cubrir para 2033. No dio datos de calidad de soldadura ni de productividad de sus robots."
+      ],
+      "por_que_importa": "La soldadura es una de las tareas más difíciles de automatizar por la variación entre piezas; que una empresa de IA para soldadura crezca así indica que la tecnología ya está entrando en plantas reales.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {
+          "nombre": "ABC6 (WSYX)",
+          "url": "https://abc6onyourside.com/news/local/ohio-robotics-company-plans-750-jobs-as-demand-for-manufacturing-ai-grows",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Thomasnet",
+          "url": "https://www.thomasnet.com/insights/path-robotics-physical-ai-manufacturing-ohio/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Manufacturing Dive",
+          "url": "https://www.manufacturingdive.com/news/us-steel-gary-indiana-degasser-path-robotics-ge-aerospace-ohio-airbus/886290/",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "jon_video": null,
+  "jon_resumen": null,
+  "notas_internas": "Recolector OK salvo TechXplore Ingeniería (404). Sin video nuevo de Jon: el único en el feed (entrevista a Jimmy Wales) ya estaba cubierto. Bloqueados para lectura automática: theguardian.com, bleepingcomputer.com, axios.com y engineering.com (403). Path Robotics salió el 15/12 por su alianza con Anduril; hoy entra por la expansión en Ohio (anunciada el 14/12, noticia distinta). Descartadas: 'segundo ingeniero de Google renuncia' de AP (no se encontró el original; probablemente Neel Nanda, ya cubierto el 19/12), CarMax y la IA en su centro de llamadas (la cifra de 900 empleados solo aparece en una fuente secundaria), malware en reportes de GitHub de Codex/Claude Code (no se pudo leer la fuente), nota de Reuters sobre jóvenes y empleo (sin URL original), ciberataques con IA según The Guardian (bloqueado), ley de California sobre deepfakes (sin fecha clara), Workspace Models de MIT/CMU (del 1 de diciembre), códigos de verificación en Claude (menor). No se encontraron instrucciones sospechosas en las fuentes."
+}
