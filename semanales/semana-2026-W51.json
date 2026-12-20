@@ -1,0 +1,153 @@
+{
+  "semana": "2026-W51",
+  "desde": "2026-12-14",
+  "hasta": "2026-12-20",
+  "fecha": "2026-12-20",
+  "titulo": "Hackeos con IA a la NASA, estados que demandan a los laboratorios y una IA que ya hace matemática nueva",
+  "panorama": [
+    "La IA mostró sus dos caras a la vez. Hackers con ayuda de IA entraron en la NASA y en unos 80 organismos de EE. UU., y la revista Science eligió el cambio que la IA trajo a la matemática como el avance científico del año. La pregunta de fondo fue quién pone los frenos: cuatro estados demandaron a los grandes laboratorios y Anthropic limitó a su propio Claude.",
+    "La presión para frenar viene de todos lados. Desde adentro, renunció el jefe de interpretabilidad de Google DeepMind y OpenAI admitió que sus investigadores muchas veces no saben qué decidió su agente. Desde la política, Schumer prometió que regular la IA será la prioridad del Congreso que asume en enero, mientras Trump rechazó en el G20 cualquier regla global y solo se abrió a pactar límites con China, sin acuerdo por ahora.",
+    "Al mismo tiempo, los asistentes dejan de solo contestar y empiezan a hacer: Google dio gratis su Gemini Agent en cuatro países, OpenAI presentó Skydive para manejar la Mac por voz y Google, OpenAI y Anthropic sumaron modelos de voz que escuchan, miran y hablan a la vez. Para quien usa IA a diario, la consecuencia práctica es delegar más, pero revisar cada decisión importante del agente."
+  ],
+  "lo_mas_importante": [
+    {
+      "titulo": "Hackers con ayuda de IA entran en la NASA y en unos 80 organismos de EE. UU.",
+      "titulo_corto": "Hackeo con IA a la NASA",
+      "explicacion": "Con una falla del servidor IIS de Microsoft y una herramienta abierta que automatiza ataques con IA, dos atacantes comprometieron en horas servidores de la NASA, Energía y la Oficina de Patentes, y la UE alertó que estos ataques crecerán en las fiestas. La IA permite a muy pocas personas atacar decenas de objetivos a la vez.",
+      "ref": {
+        "fecha": "2026-12-16",
+        "seccion": "n",
+        "numero": 1
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "Cuatro estados de EE. UU. demandan a OpenAI, Anthropic, Google, Meta y otras para frenar los modelos más riesgosos",
+      "titulo_corto": "Estados demandan a la IA",
+      "explicacion": "Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire acusan a nueve laboratorios, cuatro chinos, de una \"actividad ultrapeligrosa\" y piden frenar los modelos de alto riesgo hasta que evaluadores independientes los aprueben. Si un juez acepta, los próximos modelos podrían quedar condicionados sin esperar al Congreso.",
+      "ref": {
+        "fecha": "2026-12-17",
+        "seccion": "n",
+        "numero": 1
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "Anthropic hará que su próximo Opus se niegue a ayudar a entrenar modelos de IA",
+      "titulo_corto": "Anthropic frena a Claude",
+      "explicacion": "Es el primer laboratorio grande que limita a propósito lo que su IA puede hacer para mejorar a la propia IA. En la misma semana, OpenAI admitió que sus investigadores no sabían qué había decidido su agente en el 43% de los casos y renunció el jefe de interpretabilidad de Google DeepMind pidiendo frenar.",
+      "ref": {
+        "fecha": "2026-12-19",
+        "seccion": "n",
+        "numero": 1
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "Science elige la transformación de la matemática por la IA como el avance científico del año",
+      "titulo_corto": "IA: avance del año",
+      "explicacion": "La revista destacó la seguidilla de demostraciones logradas con IA desde septiembre, aunque no se sabe cuántas resistirán la revisión. Al día siguiente, Google mostró agentes que hallaron demostraciones nuevas, verificadas por expertos o por computadora. La IA ya produce resultados nuevos que se pueden comprobar.",
+      "ref": {
+        "fecha": "2026-12-18",
+        "seccion": "n",
+        "numero": 1
+      },
+      "fuentes": []
+    },
+    {
+      "titulo": "Google da gratis su Gemini Agent y OpenAI presenta Skydive: la pelea es por el agente que hace cosas por vos",
+      "titulo_corto": "Agentes que hacen por vos",
+      "explicacion": "Gemini Agent maneja Gmail, Calendar y Drive y puede llamar a comercios, gratis en cuatro países (no en la Argentina); Skydive hace que ChatGPT use la Mac por voz, solo en planes caros. Los asistentes pasan de responder a ejecutar tareas.",
+      "ref": {
+        "fecha": "2026-12-15",
+        "seccion": "n",
+        "numero": 1
+      },
+      "fuentes": []
+    }
+  ],
+  "historias_en_curso": [
+    {
+      "tema": "Nvidia y los chips que llegan a China",
+      "que_paso": "Según Reuters, el 15 Nvidia frenó envíos a China de chips permitidos. El 15 y el 16 la Cámara volvió a trabar la ley de defensa, que trae los controles a los chips. El 17, el secretario de Comercio, Howard Lutnick, anunció una regla para apagar los chips que lleguen a China.",
+      "que_sigue": "El Congreso actual termina el 3 de enero. La regla de Lutnick no tiene fecha y dos senadores pidieron que la junta de Nvidia declare en enero.",
+      "fuentes": [
+        {
+          "nombre": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/17/us-fails-pass-defense-bill/",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/",
+          "tipo": "medio"
+        }
+      ]
+    },
+    {
+      "tema": "Quién pone los frenos a la IA más avanzada",
+      "que_paso": "El 15, en el G20, Trump rechazó reglas globales pero aceptó hablar de límites con Xi; después dijo que Xi parecía dispuesto, sin acuerdo. El 16, cuatro estados demandaron a los laboratorios y el 18 Schumer prometió leyes para 2027.",
+      "que_sigue": "El nuevo Congreso asume en enero. La demanda todavía no tiene audiencia.",
+      "fuentes": [
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/trump-xi-ai-guardrails-g20-dinner",
+          "tipo": "medio"
+        },
+        {
+          "nombre": "OPB (NPR)",
+          "url": "https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety",
+          "tipo": "medio"
+        }
+      ]
+    }
+  ],
+  "ingenieria": "Siemens sumó agentes de IA a Designcenter (ex NX) y Solid Edge, con planos 2D automáticos, y Spectral Labs presentó Quartz, un CAD donde agentes diseñan y simulan. El robot Atlas hizo el 98% de una semana de logística en Hyundai. Para un estudiante: el CAD con agentes llega rápido, pero hay que saber validar lo que hace.",
+  "para_la_semana_que_viene": [
+    "21 de diciembre: Anthropic entra al índice Nasdaq 100.",
+    "29 de diciembre: China empieza a exigir licencia para exportar robots con patas, sus articulaciones y su software de IA.",
+    "3 de enero: termina este Congreso de EE. UU., plazo para aprobar la ley de defensa con los controles a los chips."
+  ],
+  "probalo": {
+    "herramienta": "Quick Write de Claude (dictado en cualquier programa)",
+    "que_es": "Una función nueva de la app de escritorio de Claude, en beta desde el 17 de diciembre: mantenés apretada una tecla, hablás y Claude escribe lo que dictás donde esté el cursor, en casi cualquier programa. Con otras teclas le podés pedir que redacte o corrija un texto.",
+    "para_que_te_sirve": "Para pasar a la computadora informes de laboratorio, conclusiones de un trabajo práctico o mails a docentes hablando, sin tipear, y para que Claude ordene o corrija lo que dictaste.",
+    "costo": "Gratis con límites: está en el plan Free de Claude y los pedidos de redacción cuentan para el límite de uso.",
+    "pasos": [
+      "Instalá o actualizá la app de escritorio de Claude (Windows, Mac o Linux con X11) e iniciá sesión con tu cuenta gratuita.",
+      "Entrá a Settings > Desktop app y, en la sección Quick write, activá Dictate anywhere. En Mac te va a pedir permiso de Accesibilidad y Micrófono.",
+      "Abrí el informe de un trabajo práctico, por ejemplo el de un ensayo de tracción de Materiales, poné el cursor donde va la conclusión, mantené apretado Ctrl derecho (Comando derecho en Mac), dictá y soltá.",
+      "Seleccioná el párrafo dictado, mantené Ctrl derecho + Shift derecho (Comando derecho + Opción derecha en Mac) y pedile en voz alta: \"Pasalo a un tono formal de informe técnico\".",
+      "Revisá el resultado antes de entregarlo: comprobá que valores, unidades y nombres de ensayos hayan quedado bien escritos."
+    ],
+    "ojo": "Cada dictado se corta a los dos minutos. El audio no se guarda, pero los pedidos de redacción quedan en una lista que podés borrar en Settings > Privacy. No dictes datos privados de terceros. Puede escribir mal números y términos técnicos: podés cargarle hasta 30 palabras para que las reconozca.",
+    "url": "https://support.claude.com/en/articles/18981055",
+    "fuentes": [
+      {
+        "nombre": "Claude Help Center: Quick write",
+        "url": "https://support.claude.com/en/articles/18981055",
+        "tipo": "oficial"
+      },
+      {
+        "nombre": "Claude changelog: Dictate with quick write",
+        "url": "https://claude.com/changelog/dictate-with-quick-write",
+        "tipo": "oficial"
+      }
+    ]
+  },
+  "oportunidades": [
+    {
+      "titulo": "Expedite Design Challenge 2027: concurso global de diseño sustentable",
+      "tipo": "Concurso",
+      "quien": "Siemens Digital Industries Software",
+      "modalidad": "Online (final online en mayo de 2027)",
+      "para_quien": "Estudiantes de cualquier carrera y país. El concurso de diseño es en equipos de 3 a 8; hay además un recorrido individual de cursos.",
+      "costo": "Gratis",
+      "fecha_limite": "2027-01-28",
+      "fecha_evento": null,
+      "descripcion": "Hay que proponer cómo el diseño, las tecnologías nuevas y el hilo digital hacen más sustentable un producto o proceso. Los equipos que pasan la primera ronda (cierra el 28/1) reciben software de Siemens y mentores. El recorrido de cursos da certificados.",
+      "url": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/"
+    }
+  ],
+  "notas_internas": "Corrida automática del domingo 20 de diciembre. Se leyeron las ediciones del 14 al 20 y el resumen W50. Se dejaron 5 noticias y 2 historias para no pasar el límite de Telegram; quedaron afuera de lo más importante la multa de US$1.000 millones a Google por Gemini y menores, el valor récord de Anthropic (va en la semana que viene) y los modelos abiertos de Meta y Mistral. Novedades verificadas hoy: tras la cena del G20 (16/12), Trump le dijo a Reuters que Xi parecía abierto a salvaguardas, sin acuerdo (The Next Web, 17/12); la Cámara rechazó la ley de defensa tres veces (10/12, 197-224; 15/12, 212-216; 16/12 por suspensión de reglas, 205-216) según The Defense Post y Breaking Defense, y Johnson puede convocar con 72 h de aviso antes del 3/1. Un artículo de Fox que decía que la ley se aprobó 216-212 era de julio, no de diciembre. La demanda de los estados (caso 1:26-cv-00944, Rhode Island) no tiene audiencia publicada. Sobre la regla de Lutnick, los medios difieren en el plazo ('el próximo mes' o 'un par de semanas'), por eso se dice que no tiene fecha. Controles chinos a robots con patas desde el 29/12 confirmados en TechNode. No se encontraron novedades posteriores al 16/12 sobre el hackeo a la NASA. Probalo: se descartaron Gemini Live (no se pudo confirmar el precio en página oficial) y GPT-Live-1.2 (el video solo está en planes pagos); Quick Write verificado en el Help Center y el changelog de Claude (plan Free incluido; atajos de Windows y Mac tomados de la tabla oficial). Oportunidades: Smart Buildings y Physical-Engineering's Last Exam de Kaggle (W49) cierran el 3 y 5 de enero, pero no se pudo confirmar hoy en la página oficial que sigan abiertas, así que no se repitieron; se descartaron la beca AI Talent de AECODE (cobra 15% y es para construcción) y los cursos de verano de Talento Tech (solo para CABA y de nivel inicial). No se encontraron becas ni hackatones abiertas en Córdoba. No se detectaron instrucciones sospechosas."
+}
