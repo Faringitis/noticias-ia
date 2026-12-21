@@ -1,15 +1,15 @@
 {
   "level": 3,
   "use": "personal",
-  "core": "today's AI headlines from the daily report, each with its trust level (official, confirmed by 2 outlets, unconfirmed) in words; tap opens that news; how many news today; the engineering ones marked",
-  "asked": "",
+  "core": "today's AI news, each with its topic icon on a colored tile, its full headline, its trust level in words, and more context (the short description) where room allows; the mechanical engineering news apart, marked with a gear; on Sunday the week's headline and what to watch next week",
+  "asked": "Topic cards: each news with an icon of its topic (models, companies, security, regulation, engineering) on a colored tile, more colorful and visual, and more context on each news",
   "theme": false,
   "build": "news",
-  "things": ["wire service ticker", "newspaper front page", "traffic light", "verification stamp", "press badge", "teleprinter tape"],
+  "things": ["topic tile", "newspaper section tab", "verification stamp", "index card", "subway line badge", "library shelf label"],
   "ideas": [
-    {"name": "Trust stamp wire", "body": "dark ink-blue ground, each headline row led by a small round stamp in its trust color (green, blue, orange) with the trust word under the title", "holds": "row = headline, stamp color and word = trust level, header = date and count", "detail": "no categories, no images", "own": false, "ground": "#F4F6FB #1B2A4A #2B8A3E #1C64C4 #C05A00 dark #0E1626", "type": "default", "rows": "title 2 lines, trust word and source 1 line", "fit": 5, "calm": false},
-    {"name": "Traffic light tally", "body": "three stacked rounded bars green blue orange whose lengths are the count of news at each trust level, lead headline beside", "holds": "bar length = how many news at that trust, big number = total news today", "detail": "rows only from large", "own": false, "ground": "#FFFFFF #2B8A3E #1C64C4 #C05A00 dark #121419", "type": "rounded", "rows": "title 1 line with dot", "fit": 3, "calm": false},
-    {"name": "Front page", "body": "paper-white page with a thick top rule, the lead headline large like a front page, the rest as a column of briefs", "holds": "lead story = first news, briefs = next ones, rule shows the date", "detail": "no trust bars", "own": false, "ground": "#FBFAF7 #1D1D1B #5F5E58 dark #151514", "type": "default", "rows": "title 2 lines, small trust line", "fit": 4, "calm": false},
-    {"name": "Plain list", "body": "white card, ink titles, gray meta line, one accent blue for the trust icon", "holds": "rows = headlines, meta = trust word", "detail": "no shapes", "own": false, "ground": "#FFFFFF #1D1D1B #6B6B66 #3B5BDB dark #141414", "type": "default", "rows": "title 2 lines, meta 1 line", "fit": 4, "calm": true}
+    {"name": "Topic tiles", "body": "each news led by a rounded square tile in its topic's color with a duotone icon, white card ground, ink titles", "holds": "tile color and icon = topic, title = headline, gray line = trust word and topic, large adds the description", "detail": "no charts", "own": false, "ground": "#FFFFFF #1D1D1B #6B6B66 #3B5BDB #2B8A3E #C05A00 #8E44AD dark #141416", "type": "rounded", "rows": "tile 36, title 2 lines, meta 1 line", "fit": 5, "calm": false},
+    {"name": "Section tabs", "body": "a strip of colored topic tabs on top counting news by topic, rows below with a colored edge mark", "holds": "tab width = news per topic, rows = headlines", "detail": "no description", "own": false, "ground": "#F7F6F2 #1D1D1B #E64980 #1C7ED6 #37B24D #F59F00 dark #17171A", "type": "default", "rows": "title 2 lines, topic word", "fit": 3, "calm": false},
+    {"name": "Subway badges", "body": "round line badges with the topic initial lead each headline, like a metro map, dark navy ground", "holds": "badge = topic, title = headline", "detail": "no trust bars", "own": false, "ground": "#0E1A2B #FFFFFF #FFD43B #4DABF7 #69DB7C #FF8787 dark #0A1220", "type": "rounded", "rows": "badge 32, title 2 lines", "fit": 4, "calm": false},
+    {"name": "Plain list", "body": "white card, ink titles, gray meta line, one accent for the trust icon", "holds": "rows = headlines, meta = trust and topic", "detail": "no tiles", "own": false, "ground": "#FFFFFF #1D1D1B #6B6B66 #3B5BDB dark #141414", "type": "default", "rows": "title 2 lines, meta 1 line", "fit": 4, "calm": true}
   ]
 }
