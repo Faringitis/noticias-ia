@@ -253,6 +253,8 @@ def enviar_semanales():
         s = leer_json(ruta)
         if (hoy - dt.date.fromisoformat(s.get("hasta", "1900-01-01"))).days > 2:
             continue
+        if {"telegram", "mail"} <= set(registro.get(ruta.stem, {})):
+            continue  # ya se mandó: no hace falta volver a controlarlo
         errores, _ = semanal.validar_semanal(s, ruta.stem)
         if errores:
             print(f"{ruta.name}: no pasó el control de calidad, no se manda:", *errores, sep="\n  ")
