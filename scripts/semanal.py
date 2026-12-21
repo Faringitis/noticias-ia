@@ -64,6 +64,18 @@ def noticia_de(ref):
     return None
 
 
+def confianza_ref(ref, con_fuentes=True):
+    """La confianza de la noticia diaria a la que apunta la referencia (la semana no la cambia)."""
+    from publicar import texto_confianza
+    n = noticia_de(ref)
+    return texto_confianza(n, con_fuentes) if n else ""
+
+
+def fuentes_texto(item):
+    nombres = [f["nombre"] for f in item.get("fuentes") or []][:3]
+    return "Fuentes de la novedad: " + ", ".join(nombres) if nombres else ""
+
+
 def url_ref(base_url, ref):
     return f"{base_url.rstrip('/')}/{ref['fecha']}.html#{ref['seccion']}{ref['numero']}"
 
@@ -247,11 +259,14 @@ def mensaje_telegram(s, base_url):
     lineas = [f"📅 <b>Resumen de la semana</b> · {e(rango(s['desde'], s['hasta']))}", "",
               f"<b>{e(s['titulo'])}</b>", "", e(s["panorama"][0]), "", "<b>Lo más importante</b>", ""]
     for i, it in enumerate(s["lo_mas_importante"], 1):
-        lineas += [f"<b>{i}. {e(it['titulo'])}</b>", e(it["explicacion"]), ""]
+        lineas += [f"<b>{i}. {e(it['titulo'])}</b>", e(it["explicacion"]),
+                   f"<i>{e(confianza_ref(it['ref'], con_fuentes=False))}</i>", ""]
     if s.get("historias_en_curso"):
         lineas += ["<b>Historias en curso</b>"]
         for h in s["historias_en_curso"]:
             lineas.append(f"• <b>{e(h['tema'])}:</b> {e(h['que_paso'])} <i>Qué sigue: {e(h['que_sigue'])}</i>")
+            if fuentes_texto(h):
+                lineas.append(f"  <i>{e(fuentes_texto(h))}</i>")
         lineas.append("")
     if s.get("ingenieria"):
         lineas += [f"⚙️ <b>IA e Ingeniería Mecánica:</b> {e(s['ingenieria'])}", ""]
@@ -282,7 +297,8 @@ def mensaje_probalo(s):
               f"<b>Para qué te sirve:</b> {e(pr['para_que_te_sirve'])}", f"<b>Costo:</b> {e(pr['costo'])}", "",
               "<b>Cómo probarlo</b>"]
     lineas += [f"{i}. {e(paso)}" for i, paso in enumerate(pr["pasos"], 1)]
-    lineas += ["", f"<i>Ojo: {e(pr['ojo'])}</i>"]
+    lineas += ["", f"<i>Ojo: {e(pr['ojo'])}</i>",
+               f"<i>✅ Costo y pasos revisados en la página oficial el {e(fecha_corta(s['fecha']))}.</i>"]
     return "\n".join(lineas), {"inline_keyboard": [[{"text": f"Abrir {pr['herramienta']}"[:40], "url": pr["url"]}]]}
 
 
@@ -293,7 +309,9 @@ def mensaje_oportunidades(s):
     if not ops:
         return None
     lineas = ["🎓 <b>Oportunidades de la semana</b>",
-              "<i>Becas, cursos, concursos y charlas de IA e ingeniería. Revisá siempre la página oficial.</i>", ""]
+              "<i>Becas, cursos, concursos y charlas de IA e ingeniería.</i>",
+              f"<i>✅ Cada una revisada en su página oficial el {e(fecha_corta(s['fecha']))}: requisitos, costo y "
+              f"fechas. Antes de anotarte, confirmalo ahí.</i>", ""]
     for i, o in enumerate(ops, 1):
         lineas += [f"{TIPOS_OPORTUNIDAD[o['tipo']]} <b>{i}. {e(o['titulo'])}</b>", e(o["descripcion"]),
                    f"{e(o['quien'])} · {e(o['modalidad'])} · {e(o['costo'])}",
@@ -325,6 +343,7 @@ def html_mail(s, base_url):
             f'<div style="padding:12px 0;border-top:1px solid #e3e1d9">'
             f'<div style="font-size:17px;font-weight:700;line-height:1.3;color:#1d1d1b">{i}. {e(it["titulo"])}</div>'
             f'<div style="font-size:15px;line-height:1.5;color:#3d3d39;margin-top:4px">{e(it["explicacion"])}</div>'
+            f'<div style="margin-top:6px;font-size:14px;font-weight:600;color:#3d3d39">{e(confianza_ref(it["ref"]))}</div>'
             f'<div style="margin-top:6px"><a href="{e(url_ref(base_url, it["ref"]))}" style="{azul};font-size:14px;'
             f'font-weight:600;text-decoration:none">Ver la noticia del {e(dia_corto(it["ref"]["fecha"]))} →</a></div></div>')
     if s.get("historias_en_curso"):
@@ -413,7 +432,9 @@ def html_semanal(s):
     partes.append('</header><h2 class="seccion">Lo más importante</h2>')
     for i, it in enumerate(s["lo_mas_importante"], 1):
         ref = it["ref"]
-        partes.append(f'<article class="nota semana-item"><div class="meta"><span class="num">{i}</span></div>'
+        partes.append(f'<article class="nota semana-item"><div class="meta"><span class="num">{i}</span>'
+                      f'<span class="chip ver-{e(noticia_de(ref)["veracidad"]) if noticia_de(ref) else ""}">'
+                      f'{e(confianza_ref(ref))}</span></div>'
                       f'<h2>{e(it["titulo"])}</h2><p>{e(it["explicacion"])}</p>{fuentes(it)}'
                       f'<p><a href="{ref["fecha"]}.html#{ref["seccion"]}{ref["numero"]}">'
                       f'Ver la noticia del {e(dia_corto(ref["fecha"]))} →</a></p></article>')

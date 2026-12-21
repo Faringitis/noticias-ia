@@ -65,9 +65,23 @@ def marca(segundo):
 
 # ------------------------------------------------------------------ Telegram
 
+COLOR_CONFIANZA = {"oficial": "#2b8a3e", "confirmada": "#1c64c4", "sin_confirmar": "#c05a00"}
+LEYENDA_CONFIANZA = "🟢 Oficial: lo anunció la propia empresa u organismo · 🔵 Confirmada: lo publican 2 medios serios · 🟠 Sin confirmar: una sola fuente o rumor"
+
+
+def texto_confianza(n, con_fuentes=True):
+    """'🔵 Confirmada por 2 medios · The Verge, TechCrunch': qué tan confiable es y de dónde sale."""
+    emoji, etiqueta, _ = VERACIDAD[n["veracidad"]]
+    texto = f"{emoji} {etiqueta}" + (" por 2 medios" if n["veracidad"] == "confirmada" else "")
+    nombres = [f["nombre"] for f in n.get("fuentes") or [] if f.get("tipo") != "jon"][:2]
+    if con_fuentes and nombres:
+        texto += " · " + ", ".join(nombres)
+    return texto
+
+
 def lineas_noticia(ed, i, n):
-    """Título, descripción y marca de Jon de una noticia en un mensaje de Telegram."""
-    lineas = [f"{VERACIDAD[n['veracidad']][0]} <b>{i}. {e(n['titulo'])}</b>", e(n["breve"])]
+    """Título, descripción, confianza y marca de Jon de una noticia en un mensaje de Telegram."""
+    lineas = [f"<b>{i}. {e(n['titulo'])}</b>", e(n["breve"]), f"<i>{e(texto_confianza(n))}</i>"]
     if viene_de_jon(n):
         if n.get("jon_segundo") is not None and ed.get("jon_video"):
             lineas.append(f"📺 <a href=\"{e(url_jon(ed, n['jon_segundo']))}\">{e(etiqueta_jon(n))}</a>")
@@ -97,7 +111,7 @@ def mensaje_telegram(ed, base_url):
         lineas.append(f"📺 {e(aviso_sin_video(previa))} "
                       f"<a href=\"{base_url.rstrip('/')}/{previa['fecha']}.html#jon\">{e(previa['jon_video']['titulo'])}</a>")
         lineas.append("")
-    lineas.append("🟢 oficial · 🔵 confirmada · 🟠 sin confirmar")
+    lineas.append(f"<i>{e(LEYENDA_CONFIANZA)}</i>")
     texto = "\n".join(lineas)
 
     botones = [{"text": f"{i} · {n['titulo_corto']}", "url": f"{pagina}#n{i}"}

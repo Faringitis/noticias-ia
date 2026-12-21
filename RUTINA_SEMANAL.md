@@ -143,7 +143,8 @@ hace GitHub solo.
      Google Noticias.
    - `tipo` de oportunidad: `Beca`, `Curso`, `Concurso`, `Pasantía`, `Charla` o `Evento`.
    - Cada mensaje de Telegram (resumen, Probalo vos y Oportunidades) tiene un máximo de 4096 caracteres;
-     el control de calidad lo revisa.
+     el control de calidad lo revisa. Cada noticia de "lo más importante" suma una línea con su nivel de
+     confianza, así que apuntá a explicaciones de unos 400 caracteres.
 
 11. **Estilo.** El mismo de RUTINA.md: español rioplatense claro, sin exageraciones ni emojis en el texto,
    explicando los términos técnicos y con tus palabras.

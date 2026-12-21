@@ -24,7 +24,8 @@ import urllib.request
 
 from comun import (CRUDO, EDICIONES, ESTADO, SEMANALES, ahora_ar, consola_utf8, fecha_larga,
                    guardar_json, hoy_ar, leer_json)
-from publicar import (BASE_JON, SECCION_ING, VERACIDAD, aviso_sin_video, e, etiqueta_jon, marca,
+from publicar import (BASE_JON, COLOR_CONFIANZA, LEYENDA_CONFIANZA, SECCION_ING, VERACIDAD,
+                      aviso_sin_video, e, etiqueta_jon, marca, texto_confianza,
                       mensaje_ingenieria, mensaje_jon, mensaje_telegram, ultimo_video_jon, url_jon,
                       viene_de_jon)
 
@@ -90,9 +91,10 @@ def fila_mail(ed, pagina, prefijo, i, n):
         linea_jon = f'<div style="margin-top:6px;font-size:14px;color:#1d1d1b">📺 {texto_jon}</div>'
     return f"""
 <div style="padding:14px 0;border-top:1px solid #e3e1d9">
-  <div style="font-size:12px;color:#5f5e58">{i} · {e(n['categoria'])} · {emoji} {e(etiqueta)}</div>
+  <div style="font-size:12px;color:#5f5e58">{i} · {e(n['categoria'])}</div>
   <div style="font-size:17px;font-weight:700;line-height:1.3;margin:4px 0 6px;color:#1d1d1b">{e(n['titulo'])}</div>
   <div style="font-size:15px;line-height:1.5;color:#3d3d39">{e(n['breve'])}</div>
+  <div style="margin-top:6px;font-size:14px;font-weight:600;color:{COLOR_CONFIANZA[n['veracidad']]}">{e(texto_confianza(n))}</div>
   {linea_jon}
   <div style="margin-top:6px"><a href="{e(pagina)}#{prefijo}{i}" style="color:#3b5bdb;font-size:14px;font-weight:600;text-decoration:none">Ver más →</a></div>
 </div>"""
@@ -143,7 +145,7 @@ def html_mail(ed):
 {''.join(filas)}
 {jon}
 <div style="padding-top:16px;font-size:12px;color:#5f5e58">
-  🟢 oficial · 🔵 confirmada por 2 medios · 🟠 sin confirmar<br>
+  {e(LEYENDA_CONFIANZA)}<br>
   <a href="{e(pagina)}" style="color:#3b5bdb">Ver la edición completa en la web</a>
 </div>
 </td></tr></table></td></tr></table></body></html>"""
