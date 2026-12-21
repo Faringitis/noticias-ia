@@ -4,3 +4,9 @@ datos/crudo/
 __pycache__/
 *.pyc
 .env
+
+# Widget de iPhone: solo se guardan sus fuentes
+widget-iphone/*
+!widget-iphone/widget.js
+!widget-iphone/widget.json
+!widget-iphone/look.json
