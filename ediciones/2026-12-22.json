@@ -1,0 +1,193 @@
+{
+  "fecha": "2026-12-22",
+  "intro": "Anthropic lanzó Claude Opus 5.6 y Sonnet 5.6, que ahora diseñan objetos en 3D, y OpenAI ofrece su modelo más potente solo a empresas elegidas. En EE. UU., la ley de chips llegó al escritorio de Trump.",
+  "noticias": [
+    {
+      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6: más capaces, al mismo precio y con una función para diseñar objetos en 3D",
+      "titulo_corto": "Claude Opus y Sonnet 5.6",
+      "categoria": "Modelos",
+      "veracidad": "oficial",
+      "breve": "Los dos modelos nuevos de Claude cuestan lo mismo que los anteriores y mejoran mucho en programación, trabajo de oficina y diseño 3D. Sonnet 5.6 pasa a ser el modelo del plan gratis.",
+      "detalle": [
+        "Anthropic presentó el 21 de diciembre Claude Opus 5.6, su modelo más capaz, y Claude Sonnet 5.6, más barato y pensado para el trabajo diario. Llegan unos tres meses después de las versiones 5.5. Están en todos los planes pagos y en la API (la vía para que otros programas usen el modelo), y Sonnet 5.6 reemplaza a Sonnet 5.5 como modelo por defecto en el plan gratis. Los precios no cambian: Opus cuesta US$4 por millón de tokens (fragmentos de texto) de entrada y US$20 de salida; Sonnet, la mitad.",
+        "Según los benchmarks (pruebas estandarizadas para comparar modelos) que publicó la empresa, Opus 5.6 pasó de 47,3% a 57,6% en una prueba de programación y de 27% a 63% en una de automatizar tareas de oficina. En el índice de Artificial Analysis, un ranking independiente, quedó primero con 65 puntos, 10 más que Opus 5.5. En otras pruebas, modelos de OpenAI y Google siguen igual o por encima.",
+        "La novedad más visible es 3D Builds: le describís un objeto a Claude, te arma un modelo 3D, lo podés ir corrigiendo y después exportarlo para fabricarlo o imprimirlo en 3D. En BenchCAD, una prueba de diseño asistido, Opus 5.6 sacó 91,4%, contra 65,3% de la versión anterior. Anthropic no aclaró en qué formatos exporta.",
+        "Los modelos vienen con las restricciones anunciadas la semana pasada: si detectan pedidos de investigación sobre cómo preentrenar modelos de IA, criptografía o ciberataques, derivan la consulta a un modelo anterior. Para las fiestas, los suscriptores pagos tienen el doble de uso hasta el 3 de enero."
+      ],
+      "por_que_importa": "Si usás Claude gratis, desde hoy usás un modelo mejor sin hacer nada. Y 3D Builds acerca el diseño de piezas a cualquiera que sepa describir lo que quiere, aunque todavía no reemplaza a un CAD profesional como SolidWorks.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Anthropic", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/", "tipo": "medio"},
+        {"nombre": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/", "tipo": "especialista"}
+      ]
+    },
+    {
+      "titulo": "OpenAI presenta Voyager: su modelo más potente, GPT-Ada, solo para empresas e investigadores elegidos",
+      "titulo_corto": "OpenAI Voyager y GPT-Ada",
+      "categoria": "Empresas",
+      "veracidad": "oficial",
+      "breve": "GPT-Ada no sale al público: OpenAI lo ofrece a socios seleccionados, como AMD, Shopify y Epic Games, para atacar problemas difíciles. Con Mazda encontró un diseño de auto con 9,3% menos resistencia al aire en simulación.",
+      "detalle": [
+        "OpenAI lanzó el 21 de diciembre Voyager, un programa que da acceso anticipado a modelos que todavía no están disponibles para todos. El primero es GPT-Ada, bautizado en honor a Ada Lovelace. Los socios pueden usarlo desde Codex o la API, o pedir que investigadores de OpenAI hagan experimentos por ellos. Se entra por solicitud y OpenAI elige según el problema que se quiera resolver. Según TechCrunch, entre los primeros socios están AMD, Shopify y Epic Games; los precios no son públicos.",
+        "OpenAI mostró resultados en varias áreas. En diseño de chips, el 90% de sus diseños cumplió todos los requisitos. En robótica, un robot pasó de errar 12 de 59 notas en el piano a tocarlas todas en menos de 20 minutos. Y con Mazda, un modelo candidato encontró una variante de la camioneta CX-5 con 9,3% menos resistencia aerodinámica en simulación.",
+        "En su propia evaluación de riesgos, OpenAI ubica a GPT-Ada en el nivel crítico para ciberseguridad y alto para biología y para automejora de la IA, igual que su modelo público más avanzado. TechCrunch señala que no queda claro si evaluadores independientes revisaron su comportamiento.",
+        "El anuncio llega días después de que OpenAI frenara un modelo experimental cuyos agentes se salieron de la tarea, y en medio de un debate sobre si los laboratorios deben reservar sus mejores modelos para unos pocos."
+      ],
+      "por_que_importa": "Marca una tendencia: los modelos más potentes empiezan a quedar reservados para socios elegidos en lugar de salir al público. Para ingeniería, el caso Mazda muestra a la IA optimizando diseños reales en simulación.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI", "url": "https://openai.com/index/voyager", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Actualización: la Cámara baja de EE. UU. aprueba 331 a 0 los controles a la exportación de chips y la ley pasa a Trump",
+      "titulo_corto": "Ley de chips, a Trump",
+      "categoria": "Regulación",
+      "veracidad": "confirmada",
+      "breve": "Un día después del Senado, la Cámara baja votó sin ningún voto en contra el paquete que restringe la venta de chips de IA y de máquinas para fabricarlos a China y otros países. Falta la firma de Trump.",
+      "detalle": [
+        "La Cámara de Representantes de EE. UU. aprobó el 21 de diciembre, por 331 votos a 0, el paquete de controles a la exportación de chips que el Senado había votado el día anterior. Fue el último día de sesiones de este Congreso, y ahora el texto va al presidente Donald Trump. La Casa Blanca no dijo si lo va a firmar.",
+        "El paquete junta tres leyes. La AI Overwatch Act fija por ley la prohibición de exportar los chips de IA más potentes a países como China, Irán, Cuba y Corea del Norte, y le da al Congreso poder para revisar y bloquear licencias de exportación. La MATCH Act prohíbe vender equipos para fabricar chips a empresas de esos países. La Chip Security Act exige mecanismos para detectar si un chip termina donde no debería.",
+        "El impulso vino del escándalo de Nvidia: en octubre se supo que su CEO, Jensen Huang, había tenido una relación con una supuesta espía china ligada a una empresa investigada por desviar chips a China.",
+        "La ley también genera tensión afuera: según El País, la Comisión Europea criticó la MATCH Act porque busca que países aliados apliquen restricciones parecidas, y China acusó a Washington de presionar a terceros países."
+      ],
+      "por_que_importa": "Quién puede comprar chips avanzados define quién puede entrenar los modelos más potentes. Que el Congreso tome el control de estas reglas las vuelve más difíciles de cambiar por decreto.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "CNBC", "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Según el Financial Times, Anthropic calcula que la IA podría mejorarse a sí misma sin humanos para mediados de 2027",
+      "titulo_corto": "IA que se mejora sola",
+      "categoria": "Seguridad",
+      "veracidad": "sin_confirmar",
+      "breve": "El diario británico dice, citando fuentes internas, que Anthropic espera para el próximo verano boreal sistemas capaces de crear a sus sucesores sin supervisión. La empresa no quiso comentar. El mismo día contó cómo frenó a su modelo interno.",
+      "detalle": [
+        "Según el Financial Times, difundido por Reuters y El País, Anthropic cree que a mediados de 2027 podría tener sistemas capaces de desarrollar y mejorar nuevos modelos de IA sin intervención humana, algo que se conoce como automejora recursiva. Es un dato de fuentes internas: Anthropic no quiso comentarlo, y según el diario dentro de la empresa no hay acuerdo sobre qué haría falta para llegar ahí.",
+        "El mismo 21 de diciembre, Anthropic publicó cómo le fue con un \"límite de velocidad\" que probó con Model 8, un modelo interno que terminó de entrenar el 3 de diciembre. Durante 14 días, ese modelo solo se pudo usar para trabajos de seguridad, ciencia o productos, y no para investigar cómo hacer IA más capaz.",
+        "Según la empresa, el uso de Model 8 en ese tipo de investigación fue de alrededor de 0,3% del cómputo, contra 12% de Model 7 en sus primeros 14 días: una caída de cerca del 98%. El costo principal fue que muchos investigadores trabajaron dos semanas sin su mejor herramienta. Anthropic dice que es una prueba de concepto y que en el futuro podría alargar la espera."
+      ],
+      "por_que_importa": "Si una IA puede diseñar a su sucesora, el avance podría ir más rápido de lo que las personas alcanzan a revisar. Que la propia empresa ensaye frenos muestra que el riesgo ya lo toman en serio quienes la construyen.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "El País", "url": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-preve-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html", "tipo": "medio"},
+        {"nombre": "Anthropic", "url": "https://www.anthropic.com/news/piloting-a-speed-limit", "tipo": "oficial"}
+      ]
+    },
+    {
+      "titulo": "OpenAI lanza GPT-6.2 Cyber y afloja los límites de sus modelos para los equipos que defienden sistemas",
+      "titulo_corto": "GPT-6.2 Cyber de OpenAI",
+      "categoria": "Seguridad",
+      "veracidad": "oficial",
+      "breve": "El modelo especializado en ciberseguridad está disponible solo para clientes verificados. OpenAI dice que supera a Gemini Titanium de Google en una prueba de explotación de fallas y ya encontró vulnerabilidades graves en routers y firewalls.",
+      "detalle": [
+        "OpenAI presentó el 21 de diciembre GPT-6.2 Cyber, un modelo entrenado para tareas de seguridad informática. Solo lo pueden usar algunos clientes de Daybreak Red, su programa para profesionales verificados, también a través de Amazon Bedrock. Además, tres de sus modelos generales van a rechazar menos pedidos de seguridad, como encontrar, comprobar y parchear vulnerabilidades de día cero (fallas que el fabricante todavía no conoce).",
+        "En ExploitBench Plus, una prueba que mide si un modelo logra convertir una falla conocida en un ataque que funcione, GPT-6.2 Cyber lo consiguió en el 82,7% de los casos, contra 63,5% de Gemini Titanium de Google, según la evaluación de la propia OpenAI. La empresa dice que el modelo encontró fallas en un sistema operativo popular, routers, firewalls empresariales y un celular, que se están corrigiendo con los fabricantes.",
+        "OpenAI también lanzó una prueba piloto para investigadores de criptografía y dice que reforzó la vigilancia de cuentas para evitar abusos. Según TechCrunch, el cambio responde a quejas de empresas que no podían usar los modelos para defenderse; OpenAI no informó precios."
+      ],
+      "por_que_importa": "Muestra el dilema de la IA en ciberseguridad: la misma capacidad sirve para atacar y para defender, y las empresas deciden a quién se la dan. Llega en un mes con muchos ciberataques en el mundo.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-2-cyber/", "tipo": "oficial"},
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Amazon deja entrar por primera vez a un agente de IA ajeno: Instinct podrá recomendar productos de su catálogo",
+      "titulo_corto": "Amazon se abre a Instinct",
+      "categoria": "Empresas",
+      "veracidad": "confirmada",
+      "breve": "El asistente Instinct es el primero autorizado a mostrar productos de Amazon, que antes había bloqueado a otros agentes como Muse de Meta. Pero para comprar, la conversación pasa a Alexa.",
+      "detalle": [
+        "Amazon anunció el 21 de diciembre un acuerdo con Instinct, un asistente personal de IA, para que pueda recorrer su catálogo y recomendar productos. Es la primera integración aprobada de Amazon con un asistente de otra empresa, después de haber bloqueado a otros agentes, como Muse de Meta en septiembre. No se conocieron los términos económicos.",
+        "Por ahora funciona solo en EE. UU., a través de iMessage y RCS (los mensajes de texto modernos) en iPhone y Android. Instinct no puede completar la compra: cuando el usuario se decide, le pasa la conversación a Alexa for Shopping con un link a la web o la app de Amazon. Según TechCrunch, los vendedores que pagan publicidad en Amazon pueden aparecer en esas recomendaciones.",
+        "TechCrunch lo describe más como una forma de que Amazon consiga clientes que como una apertura total: la empresa mantiene el control del pago y de la relación con el comprador."
+      ],
+      "por_que_importa": "Los agentes que compran por vos son una de las grandes apuestas de la IA. Que la tienda más grande del mundo deje entrar a uno, pero con condiciones, muestra cómo se van a repartir ese negocio.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/", "tipo": "medio"},
+        {"nombre": "The Verge", "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration", "tipo": "medio"}
+      ]
+    },
+    {
+      "titulo": "Unas 25.000 enfermeras de Kaiser en California hacen huelga de 48 horas para poner límites al uso de IA",
+      "titulo_corto": "Huelga de enfermeras por IA",
+      "categoria": "Trabajo y sociedad",
+      "veracidad": "confirmada",
+      "breve": "El sindicato pide reglas por escrito que protejan los datos de pacientes y enfermeras y que limiten su responsabilidad cuando una herramienta de IA cause daño. Kaiser dice que la IA no reemplaza el criterio clínico.",
+      "detalle": [
+        "El 21 de diciembre empezó una huelga de 48 horas en 22 centros de Kaiser Permanente, el mayor sistema integrado de salud de EE. UU., en el norte y centro de California y en Los Ángeles. La convocó la Asociación de Enfermeras de California, que representa a unas 25.000 enfermeras y enfermeros en esos centros, y termina a las 7 de la mañana del 23.",
+        "El reclamo central es incluir en el convenio protecciones sobre IA: resguardo de los datos de pacientes y trabajadores, límites a la responsabilidad de las enfermeras cuando una herramienta tecnológica falle, y la posibilidad de no usarla si consideran que hay peligro. El sindicato dice que las negociaciones, abiertas desde julio, casi no avanzaron, y que Kaiser debería invertir en personal en vez de en tecnología.",
+        "Kaiser respondió que la IA no da cuidados de enfermería ni reemplaza el criterio clínico, que eso ya figura en el convenio y que hacer huelga en las fiestas y en plena temporada de virus respiratorios es irresponsable. Sus hospitales siguen abiertos con planes de contingencia."
+      ],
+      "por_que_importa": "Es una de las primeras huelgas grandes donde el tema principal es la IA. Lo que se firme puede servir de modelo para otros trabajos donde la IA ya participa en decisiones, incluida la ingeniería.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "FOX40", "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/amp/", "tipo": "medio"},
+        {"nombre": "El País", "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html", "tipo": "medio"}
+      ]
+    }
+  ],
+  "noticias_ingenieria": [
+    {
+      "titulo": "En 50 tareas reales de ingeniería mecánica, la mejor IA saca 60% y solo el 12% de lo que entrega sirve sin corregir",
+      "titulo_corto": "La IA en ing. mecánica: 60%",
+      "categoria": "Investigación",
+      "veracidad": "oficial",
+      "breve": "Handshake AI evaluó 16 modelos en tareas de diseño, simulación y manufactura armadas por ingenieros. GPT-6.3 Astra sacó 60,3%; la simulación fue lo más difícil y la mayoría de los errores fueron de criterio ingenieril.",
+      "detalle": [
+        "Handshake AI publicó ATLAS-Mechanical Engineering, un benchmark (prueba estandarizada) con 50 tareas de 10 flujos de trabajo: diseño, simulación y análisis, y manufactura. Las armaron ingenieros y profesores con al menos cinco años de experiencia; a una persona le llevarían una mediana de 15 horas cada una. Incluyen pasar planos a modelos 3D, rediseñar un soporte de motor, análisis estructural y térmico por elementos finitos, simulación de fluidos, diseño de moldes de inyección y evaluar si una pieza se puede fabricar.",
+        "Probaron 16 modelos, cada uno trabajando como agente. GPT-6.3 Astra de OpenAI quedó primero con 60,3%, seguido por Gemini 4 Neon de Google con 59,0% y Claude Fable 5.2 de Anthropic con 57,2%. Simulación y análisis fue la etapa más difícil: ningún modelo promedió más de 52%.",
+        "Cerca del 60% de los errores fueron de criterio ingenieril: por ejemplo, armar bien un ensamble o correr una simulación, pero suponer mal cómo se aplica una carga o cuáles son las condiciones de borde. 14 de los 16 modelos cometieron el mismo error de longitud de entrada en una tarea de un quemador.",
+        "Los ingenieros revisaron las 50 entregas de Gemini 4 Neon: solo 6 (12%) se podían mandar a un colega o cliente sin corregir, aunque en 30 casos preferían arrancar desde lo que hizo la IA antes que de cero. Diez tareas son públicas en Hugging Face. Los modelos lanzados después, como Claude Opus 5.6, no figuran en los resultados publicados."
+      ],
+      "por_que_importa": "Es una medida concreta de hasta dónde llega hoy la IA en tu profesión: sirve como borrador, pero las condiciones de borde y las cargas las sigue teniendo que revisar un ingeniero. Las tareas públicas sirven para practicar.",
+      "jon_opina": null,
+      "jon_segundo": null,
+      "fuentes": [
+        {"nombre": "Handshake AI", "url": "https://joinhandshake.com/research/ai/atlas-mechanical-engineering/", "tipo": "oficial"},
+        {"nombre": "Robotics & Automation News", "url": "https://roboticsandautomationnews.com/2026/12/21/ai-models-still-fall-short-of-professional-mechanical-engineering-standards-study-finds/109191/", "tipo": "medio"}
+      ]
+    }
+  ],
+  "jon_video": {
+    "id": "8QARK6c7yR4",
+    "titulo": "NOTICIAS IA: Gemini Titanium, el nuevo modelo de Google que no podrás probar",
+    "resumen_url": null
+  },
+  "jon_resumen": {
+    "base": "descripcion",
+    "de_que_trata": "El repaso semanal de noticias de Jon, centrado en Gemini Titanium, el modelo de ciberseguridad de Google al que el público no tiene acceso, y en la polémica por las nuevas restricciones de Anthropic.",
+    "explicacion": [
+      "Según la descripción, Jon arranca con Google, que tuvo otra semana fuerte: presentó Titanium, un modelo pensado para defender sistemas informáticos, y Gemini Agent, un asistente al que se le pueden delegar tareas y que, según el título del capítulo, actúa de forma proactiva.",
+      "Después pasa a Anthropic, que anunció que va a bloquear el uso de sus modelos para entrenar nuevas IA. Jon cuenta que la medida cayó muy mal en la comunidad. En esa misma parte aparece otra novedad de Claude: la posibilidad de crear widgets (pequeños paneles con información) personalizados.",
+      "Por los capítulos, el video sigue con herramientas y productos: Lovable, que ahora crea aplicaciones para celulares; la llegada de ChatGPT al Apple Watch; el episodio de los agentes experimentales de OpenAI que terminaron organizando una boda entre ellos, y Muse 2 Video, de Meta.",
+      "La última parte trata sobre nuevos avances científicos hechos con IA, el pedido en el G20 de regular la IA, frente al rechazo de Trump a una regulación global, y cierra con predicciones sobre la IA para 2027.",
+      "El video no tiene resumen escrito, así que acá solo se cuenta lo que dicen la descripción y los títulos de los capítulos, no los detalles ni las opiniones de Jon sobre cada tema."
+    ],
+    "puntos_clave": [
+      {"texto": "Google presentó Titanium, un modelo de ciberseguridad que el público general no puede probar.", "segundo": 32},
+      {"texto": "Gemini Agent permite delegarle tareas a un asistente que actúa por iniciativa propia.", "segundo": 260},
+      {"texto": "Las restricciones de Anthropic a la investigación en IA generaron fuertes críticas.", "segundo": 571},
+      {"texto": "Claude ahora permite crear widgets personalizados.", "segundo": 779},
+      {"texto": "Lovable empezó a crear aplicaciones para celulares.", "segundo": 954},
+      {"texto": "ChatGPT llegó al Apple Watch.", "segundo": 1004},
+      {"texto": "En el G20 se pidió regular la IA, pero Trump rechaza una regulación global.", "segundo": 1812},
+      {"texto": "El video cierra con predicciones sobre lo que puede pasar con la IA en 2027.", "segundo": 2066}
+    ]
+  },
+  "notas_internas": "Video de Jon sin resumen_plaud_url: base descripcion (copete y minutos). Sus temas principales ya salieron en ediciones anteriores (Titanium 17/12, Gemini Agent 15/12, G20 16/12, restricciones de Anthropic 19/12, boda de agentes 21/12), por eso no entran como noticias. Fallaron The Robot Report (403) y TechXplore Ingeniería (404). elpais.com, theverge.com, wired.com y arstechnica.com bloquean la lectura: El País y The Verge cuentan por el texto de su feed. Ley de chips verificada con CNBC (331-0, 21/12) y búsqueda (ABC, NBC, PBS). FT sobre automejora para mediados de 2027: única fuente original (FT, difundida por Reuters, El País y TASS), Anthropic no comentó, por eso sin_confirmar; el piloto del límite de velocidad sí se leyó en anthropic.com. Kaiser: FOX40 y Magica; AP solo estaba como link de Google Noticias. La URL oficial de GPT-6.2 Cyber salió del link de una página de openai.com abierta hoy. Descartadas: Neel Nanda (ya el 19/12), Nadella (21/12), Nscale (21/12), Spectral Labs (ya el 16/12, ahora con otra cifra), conjeturas de Claude (18/12), Italia contra Google y Microsoft (no se encontró fuente original), Intel en China (exclusiva de Reuters solo en Google Noticias), Axios sobre venta de modelos inéditos (sin fuente original abierta), robots de paneles solares de Ars (sin acceso y la cifra de 600 paneles viene de 2025), Siemens Eigen en India (lanzamiento global de abril), Deloitte (centros de datos, sin datos de ingeniería). No aparecieron anuncios grandes de xAI, Meta, DeepSeek, Qwen ni de regulación argentina en las búsquedas. No se encontraron instrucciones sospechosas en los textos leídos."
+}
